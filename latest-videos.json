@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T06:05:24.256+08:00",
+  "updatedAt": "2026-11-29T06:10:26.120+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "FIMHSXAFcJc",
-        "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=FIMHSXAFcJc",
-        "thumbnail": "https://i.ytimg.com/vi/FIMHSXAFcJc/maxresdefault.jpg",
-        "durationSeconds": 221,
-        "publishedAt": "2026-11-28T17:30:30.000+08:00",
-        "fetchedAt": "2026-11-28T20:10:01.402+08:00",
+        "videoId": "rEz--cFOPPM",
+        "title": "房間向南｜房間向南以後，我學會讓日子自己發亮｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=rEz--cFOPPM",
+        "thumbnail": "https://i.ytimg.com/vi/rEz--cFOPPM/maxresdefault.jpg",
+        "durationSeconds": 253,
+        "publishedAt": "2026-11-29T05:30:15.000+08:00",
+        "fetchedAt": "2026-11-29T06:10:01.356+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.86
+        "genreConfidence": 0.39
       }
     },
     {
