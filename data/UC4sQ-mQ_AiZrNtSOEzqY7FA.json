@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-11-29T18:30:03.898+08:00",
+  "lastUpdated": "2026-11-29T18:35:03.076+08:00",
   "latestVideo": {
     "videoId": "K0GHrIMsgWE",
     "title": "好久不見以後｜再見前任時，我們只談今天的天氣｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "K0GHrIMsgWE",
-      "title": "好久不見以後｜重逢後的第一句，竟不是「我想你」｜Yu Stellar｜星語",
+      "title": "好久不見以後｜再見前任時，我們只談今天的天氣｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
     {
       "videoId": "rEz--cFOPPM",
-      "title": "房間向南｜溫暖療癒系華語生活情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "房間向南｜她把舊照片收進相簿，不再藏回箱底｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -46,19 +46,19 @@
     },
     {
       "videoId": "l_RDCscf5iY",
-      "title": "天亮之後｜失戀療癒系華語女聲情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "天亮之後｜夢醒後她沒有再睡，第一次吃完早餐｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.83
     },
     {
       "videoId": "zb2SeHeozrw",
-      "title": "河邊的空位｜放下過去系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "河邊的空位｜三年後回到河岸，她終於不再等誰｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.64
     },
     {
       "videoId": "pKpM39ii-Vk",
-      "title": "把名字還我｜你把名字還我，我把背影還給時間｜Yu Stellar｜星語",
+      "title": "把名字還我｜告別療癒系華語情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.75
     },
@@ -88,7 +88,7 @@
     },
     {
       "videoId": "B_pgjTliqYk",
-      "title": "晚風知道｜我還會想起你，卻不再靠回憶呼吸｜Yu Stellar｜星語",
+      "title": "晚風知道｜放下前任系華語女聲療癒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
@@ -178,7 +178,7 @@
     },
     {
       "videoId": "3bFyZ1276Hg",
-      "title": "反方向的鐘｜回憶可以往回看，人生不能跟著倒走｜Yu Stellar｜星語",
+      "title": "反方向的鐘｜成長系華語電影感情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "流行 Pop",
       "genreConfidence": 0.32
     },
