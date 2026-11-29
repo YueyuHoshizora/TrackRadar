@@ -1,7 +1,7 @@
 {
   "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
   "channelTitle": "Violet 紫羅蘭",
-  "lastUpdated": "2026-11-30T02:10:26.740+08:00",
+  "lastUpdated": "2026-11-30T02:15:28.079+08:00",
   "latestVideo": {
     "videoId": "NbzwFANeiFk",
     "title": "縱使一切化作塵泥 執念依舊不肯遠飛🥀｜原創暗黑系廣東歌《紫瓣沉石》MV🎧｜Violet紫羅蘭",
@@ -136,43 +136,63 @@
     },
     {
       "videoId": "eQdJoh37fLo",
-      "title": "原創粵語歌《深紫色的我》｜就算世界不愛 仍然選擇做我💜｜Violet 紫羅蘭｜暗黑治癒MV🎧"
+      "title": "原創粵語歌《深紫色的我》｜就算世界不愛 仍然選擇做我💜｜Violet 紫羅蘭｜暗黑治癒MV🎧",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.35
     },
     {
       "videoId": "7PsmsSbHLmo",
-      "title": "「原來你寵愛雙魚所有的不對」——獻給所有習慣假裝堅強的你🐟✨原創廣東歌《失重的雨水》MV🎧｜Violet紫羅蘭"
+      "title": "「原來你寵愛雙魚所有的不對」——獻給所有習慣假裝堅強的你🐟✨原創廣東歌《失重的雨水》MV🎧｜Violet紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.88
     },
     {
       "videoId": "6G5pdMUrwtY",
-      "title": "古風原創廣東歌《月本無缺》MV🎧｜月亮從未虧欠誰團圓 只是思念把遺憾看成了殘缺🌙｜ Violet 紫羅蘭"
+      "title": "古風原創廣東歌《月本無缺》MV🎧｜月亮從未虧欠誰團圓 只是思念把遺憾看成了殘缺🌙｜ Violet 紫羅蘭",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "MsroaBHAneA",
-      "title": "獨自穿上婚紗的獨角戲｜原創抒情廣東歌 《幽嫁》MV🎧| Violet 紫羅蘭"
+      "title": "獨自穿上婚紗的獨角戲｜原創抒情廣東歌 《幽嫁》MV🎧| Violet 紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
     },
     {
       "videoId": "crp3qij_MT0",
-      "title": "平行時空原創廣東歌 🌙 《無恙》MV🎧｜交錯的兩個世界 藏著我們未曾抵達的結局｜Violet 紫羅蘭"
+      "title": "平行時空原創廣東歌 🌙 《無恙》MV🎧｜交錯的兩個世界 藏著我們未曾抵達的結局｜Violet 紫羅蘭",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.41
     },
     {
       "videoId": "d_vRExzXBQY",
-      "title": "原創粵語歌《未竟》MV🎧｜有些承諾不必兌現 能在暗處陪著你走完便已足夠🪻｜Violet紫羅蘭"
+      "title": "原創粵語歌《未竟》MV🎧｜有些承諾不必兌現 能在暗處陪著你走完便已足夠🪻｜Violet紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.85
     },
     {
       "videoId": "iT9dcFr47l8",
-      "title": "【貓咪治癒廣東歌🐱】《吞噬黑色的尾巴》MV🎧｜把黑色星期五的疲憊交給貓咪溫柔撫平🐾｜Violet 紫羅蘭"
+      "title": "【貓咪治癒廣東歌🐱】《吞噬黑色的尾巴》MV🎧｜把黑色星期五的疲憊交給貓咪溫柔撫平🐾｜Violet 紫羅蘭",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.35
     },
     {
       "videoId": "m4q4HwryN3E",
-      "title": "古風虐心廣東歌 《星橋》MV🎧｜星橋鵲影下 誰在等待一生的渴望✨| Violet 紫羅蘭"
+      "title": "古風虐心廣東歌 《星橋》MV🎧｜星橋鵲影下 誰在等待一生的渴望✨| Violet 紫羅蘭",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "ao0JBEDQJJA",
-      "title": "星期一症候群專用曲💧原創粵語歌《孤立大氣層》 MV 🎧| Violet 紫羅蘭 | 獻給每一個想和世界隔絕的你✨"
+      "title": "星期一症候群專用曲💧原創粵語歌《孤立大氣層》 MV 🎧| Violet 紫羅蘭 | 獻給每一個想和世界隔絕的你✨",
+      "genre": "獨立音樂 Indie",
+      "genreConfidence": 0.28
     },
     {
       "videoId": "YxJ9JzLoAiQ",
-      "title": "《不解的舞步》奇幻浪漫廣東歌 MV 🎧｜「不分不解這一生傾慕，雙宿雙棲這一雙舞步。」✨｜Violet紫羅蘭"
+      "title": "《不解的舞步》奇幻浪漫廣東歌 MV 🎧｜「不分不解這一生傾慕，雙宿雙棲這一雙舞步。」✨｜Violet紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "5RV3JYzQ1tw",
