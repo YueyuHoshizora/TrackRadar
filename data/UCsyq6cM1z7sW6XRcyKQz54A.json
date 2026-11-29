@@ -1,8 +1,18 @@
 {
   "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
   "channelTitle": "Violet 紫羅蘭",
-  "lastUpdated": "2026-11-30T02:07:25.020+08:00",
-  "latestVideo": null,
+  "lastUpdated": "2026-11-30T02:10:26.740+08:00",
+  "latestVideo": {
+    "videoId": "NbzwFANeiFk",
+    "title": "縱使一切化作塵泥 執念依舊不肯遠飛🥀｜原創暗黑系廣東歌《紫瓣沉石》MV🎧｜Violet紫羅蘭",
+    "url": "https://www.youtube.com/watch?v=NbzwFANeiFk",
+    "thumbnail": "https://i.ytimg.com/vi/NbzwFANeiFk/maxresdefault.jpg",
+    "durationSeconds": 257,
+    "publishedAt": "2026-11-27T08:20:19.000+08:00",
+    "fetchedAt": "2026-11-30T02:10:25.376+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.34
+  },
   "allVideoIds": [
     {
       "videoId": "NbzwFANeiFk",
@@ -66,43 +76,63 @@
     },
     {
       "videoId": "EzwUFvyXvi0",
-      "title": "無恙 🎧 | 平行時空 | 哪怕世界遺落在遠鄉 愛得委屈仍祈求你讚賞"
+      "title": "無恙 🎧 | 平行時空 | 哪怕世界遺落在遠鄉 愛得委屈仍祈求你讚賞",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "iqdZZcTGlEE",
-      "title": "催淚原創廣東歌《名字風化之前》MV🎧｜當記憶褪成空白 身體卻還留著愛你的本能｜Violet 紫羅蘭"
+      "title": "催淚原創廣東歌《名字風化之前》MV🎧｜當記憶褪成空白 身體卻還留著愛你的本能｜Violet 紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.91
     },
     {
       "videoId": "tZKaIlhoGtw",
-      "title": "紫色的潮汐 🎧 | 雙魚之夢 | 越冷越美 越美越飛揚"
+      "title": "紫色的潮汐 🎧 | 雙魚之夢 | 越冷越美 越美越飛揚",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "0gSdPZz6ebQ",
-      "title": "必聽情傷歌🥀｜說穿了我也只是個替代品吧｜原創廣東歌《陌生姓名》MV🎧｜Violet紫羅蘭"
+      "title": "必聽情傷歌🥀｜說穿了我也只是個替代品吧｜原創廣東歌《陌生姓名》MV🎧｜Violet紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "mZpCFcJvX90",
-      "title": "當記憶變成需要被獻祭的奢侈品｜原創廣東歌《記得你的代價》MV🎧| Violet紫羅蘭｜記憶祭品🧬"
+      "title": "當記憶變成需要被獻祭的奢侈品｜原創廣東歌《記得你的代價》MV🎧| Violet紫羅蘭｜記憶祭品🧬",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.32
     },
     {
       "videoId": "GlLk0OzSzOM",
-      "title": "虐心原創廣東歌《缺一個字》MV🎧｜練習過千百遍的對白 走到你面前卻只剩沉默｜Violet 紫羅蘭"
+      "title": "虐心原創廣東歌《缺一個字》MV🎧｜練習過千百遍的對白 走到你面前卻只剩沉默｜Violet 紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.96
     },
     {
       "videoId": "15aMKLR0ux4",
-      "title": "紫色無重狀態 🎧 | 想告白 偏偏勇氣總未夠"
+      "title": "紫色無重狀態 🎧 | 想告白 偏偏勇氣總未夠",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.89
     },
     {
       "videoId": "UvNdTvUcBB4",
-      "title": "暗角手記 🎧| 拒絕獻媚去綻放獨有孤高花瓣 #廣東話歌 #原創"
+      "title": "暗角手記 🎧| 拒絕獻媚去綻放獨有孤高花瓣 #廣東話歌 #原創",
+      "genre": "獨立音樂 Indie",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "k-GXenVjLFE",
-      "title": "潮待ちスミレ | スミレ•うお座MV🎧| Violet"
+      "title": "潮待ちスミレ | スミレ•うお座MV🎧| Violet",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "UWEeyHvlHtY",
-      "title": "藕斷之後 學會不再盼你回航🪷｜原創粵語抒情歌《記得你曾到訪》MV🎧｜Violet 紫羅蘭"
+      "title": "藕斷之後 學會不再盼你回航🪷｜原創粵語抒情歌《記得你曾到訪》MV🎧｜Violet 紫羅蘭",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "eQdJoh37fLo",
