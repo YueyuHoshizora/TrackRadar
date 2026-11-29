@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:05:28.259+08:00",
+  "updatedAt": "2026-11-29T10:10:28.445+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "uPCbCAv3bN0",
-        "title": "台語大帝國｜李多娜《我嘛是人》｜媽媽也會累，她也需要有人照顧｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=uPCbCAv3bN0",
-        "thumbnail": "https://i.ytimg.com/vi/uPCbCAv3bN0/maxresdefault.jpg",
-        "durationSeconds": 217,
-        "publishedAt": "2026-11-28T10:45:02.000+08:00",
-        "fetchedAt": "2026-11-28T10:46:00.653+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.38
+        "videoId": "iy5sgYwhNeM",
+        "title": "台語大帝國｜Asher 凜《選舉了後》｜毋管輸贏，咱攏是台灣人｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=iy5sgYwhNeM",
+        "thumbnail": "https://i.ytimg.com/vi/iy5sgYwhNeM/maxresdefault.jpg",
+        "durationSeconds": 227,
+        "publishedAt": "2026-11-29T09:51:02.000+08:00",
+        "fetchedAt": "2026-11-29T10:10:07.008+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.47
       }
     },
     {
