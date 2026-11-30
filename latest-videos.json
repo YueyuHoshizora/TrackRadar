@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:36:04.509+08:00",
+  "updatedAt": "2026-11-30T23:41:05.534+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -588,7 +588,17 @@
     {
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
-      "latestVideo": null
+      "latestVideo": {
+        "videoId": "dWDuc2RUNGg",
+        "title": "🎵【音樂點點名】70+位AI音樂歌友到齊！魔毯飛過十二星座🎶 你有被點到了嗎？",
+        "url": "https://www.youtube.com/watch?v=dWDuc2RUNGg",
+        "thumbnail": "https://i.ytimg.com/vi/dWDuc2RUNGg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACuAiKAgwIABABGGUgSChRMA8=&rs=AOn4CLDCBQGNvARYkltJ0-4xz_xfSBRdTg",
+        "durationSeconds": 348,
+        "publishedAt": "2026-11-15T23:42:33.000+08:00",
+        "fetchedAt": "2026-11-30T23:40:59.832+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.83
+      }
     }
   ]
 }
