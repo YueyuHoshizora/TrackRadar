@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:50:58.152+08:00",
+  "lastUpdated": "2026-11-30T14:55:55.736+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -862,11 +862,15 @@
     },
     {
       "videoId": "Ej2XmZqE9K0",
-      "title": "Every Small Horizon"
+      "title": "Every Small Horizon",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "uUbS9puZseg",
-      "title": "City of Open Doors"
+      "title": "City of Open Doors",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.64
     }
   ]
 }
