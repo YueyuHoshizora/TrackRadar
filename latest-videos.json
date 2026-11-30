@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:16:00.078+08:00",
+  "updatedAt": "2026-12-01T02:21:00.272+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "MwWrkA3plcw",
-        "title": "愛得有幾深 都不過一場幻｜原創失戀廣東歌 《三九》MV🎧｜Violet 紫羅蘭｜只得我一人未慣",
-        "url": "https://www.youtube.com/watch?v=MwWrkA3plcw",
-        "thumbnail": "https://i.ytimg.com/vi/MwWrkA3plcw/maxresdefault.jpg?v=6b0b4b8a",
-        "durationSeconds": 263,
-        "publishedAt": "2026-11-10T09:02:53.000+08:00",
-        "fetchedAt": "2026-12-01T00:31:00.296+08:00",
+        "videoId": "6Dxiu5I5hm4",
+        "title": "原創粵語歌《幸福細碎》MV🎧| 溫柔守候 難道也是種原罪 | Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=6Dxiu5I5hm4",
+        "thumbnail": "https://i.ytimg.com/vi/6Dxiu5I5hm4/maxresdefault.jpg",
+        "durationSeconds": 235,
+        "publishedAt": "2026-11-14T10:49:52.000+08:00",
+        "fetchedAt": "2026-12-01T02:20:56.060+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.94
+        "genreConfidence": 0.88
       }
     },
     {
