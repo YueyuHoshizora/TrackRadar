@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:30:54.342+08:00",
+  "updatedAt": "2026-11-30T09:35:53.322+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "Mk9MqoN4CqU",
-        "title": "重返1979跳迪斯可 #Gemini超行精采玩大的 #復古音樂 #復古穿搭 #dance #classic #film",
-        "url": "https://www.youtube.com/watch?v=Mk9MqoN4CqU",
-        "thumbnail": "https://i.ytimg.com/vi/Mk9MqoN4CqU/maxresdefault.jpg",
-        "durationSeconds": 66,
-        "publishedAt": "2026-11-26T19:04:42.000+08:00",
-        "fetchedAt": "2026-11-26T19:05:55.129+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.41
+        "videoId": "13vZbspxENE",
+        "title": "《守到雨晴》陪在妳身邊，妳卻不知道我喜歡妳丨原創歌曲",
+        "url": "https://www.youtube.com/watch?v=13vZbspxENE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/13vZbspxENE/maxresdefault.webp",
+        "durationSeconds": 298,
+        "publishedAt": "2026-11-30T08:00:17.000+08:00",
+        "fetchedAt": "2026-11-30T09:35:48.058+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.73
       }
     },
     {
