@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:30:57.363+08:00",
+  "lastUpdated": "2026-11-30T14:35:56.468+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -622,43 +622,63 @@
     },
     {
       "videoId": "PYtkKVvAsEg",
-      "title": "푸른 우편함"
+      "title": "푸른 우편함",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.6
     },
     {
       "videoId": "puZWKMOH8CM",
-      "title": "지도 밖의 농구장"
+      "title": "지도 밖의 농구장",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "laQ81bguRn0",
-      "title": "객석 하나의 노래"
+      "title": "객석 하나의 노래",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.48
     },
     {
       "videoId": "MP2nBvRr2to",
-      "title": "마지막 한 점"
+      "title": "마지막 한 점",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "aI19kqzncUI",
-      "title": "같은 말의 온도"
+      "title": "같은 말의 온도",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.52
     },
     {
       "videoId": "12QSaGo4rqo",
-      "title": "쉼표의 자리"
+      "title": "쉼표의 자리",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.66
     },
     {
       "videoId": "Kw0huILpwVg",
-      "title": "垃圾車沒有安可"
+      "title": "垃圾車沒有安可",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.54
     },
     {
       "videoId": "a1nxphDAulU",
-      "title": "把風收進口袋"
+      "title": "把風收進口袋",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.4
     },
     {
       "videoId": "aXUlUbLxn04",
-      "title": "빈칸의 주인"
+      "title": "빈칸의 주인",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.72
     },
     {
       "videoId": "46kURhpIA_E",
-      "title": "녹는 의자의 전시"
+      "title": "녹는 의자의 전시",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "EoSdj8uXYPg",
