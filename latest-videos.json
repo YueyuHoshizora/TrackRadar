@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:45:56.073+08:00",
+  "updatedAt": "2026-11-30T13:48:36.946+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -568,6 +568,21 @@
         "fetchedAt": "2026-11-30T12:30:51.793+08:00",
         "genre": "抒情/情歌 Ballad",
         "genreConfidence": 0.35
+      }
+    },
+    {
+      "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
+      "channelTitle": "MaiSequence Music",
+      "latestVideo": {
+        "videoId": "sePnPZQG4Mw",
+        "title": "Dead Channel, Dance",
+        "url": "https://www.youtube.com/watch?v=sePnPZQG4Mw",
+        "thumbnail": "https://i.ytimg.com/vi/sePnPZQG4Mw/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgWShyMA8=&rs=AOn4CLBF2r1FZTeTYygWqpfXLbdmI8LHww",
+        "durationSeconds": 174,
+        "publishedAt": "2026-11-28T10:00:03.000+08:00",
+        "fetchedAt": "2026-11-30T13:48:31.633+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.38
       }
     }
   ]
