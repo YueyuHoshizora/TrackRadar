@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T13:48:34.079+08:00",
+  "lastUpdated": "2026-11-30T13:50:56.614+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -82,43 +82,63 @@
     },
     {
       "videoId": "OZW8OCVJFaQ",
-      "title": "橋下的腳步"
+      "title": "橋下的腳步",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
     },
     {
       "videoId": "dWZsFLRv5p4",
-      "title": "寄給未抵達的人"
+      "title": "寄給未抵達的人",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.49
     },
     {
       "videoId": "e-UGYOUhS3I",
-      "title": "다시 만날 신호"
+      "title": "다시 만날 신호",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.36
     },
     {
       "videoId": "vCdX5dcUsEA",
-      "title": "第九局的暗號"
+      "title": "第九局的暗號",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "ErCOoJwCOF4",
-      "title": "證人席上的回聲"
+      "title": "證人席上的回聲",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.44
     },
     {
       "videoId": "oX1V1l_YaT0",
-      "title": "證人席上的回聲"
+      "title": "證人席上的回聲",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.44
     },
     {
       "videoId": "lOUhg1jvvNc",
-      "title": "雨粒のカウント"
+      "title": "雨粒のカウント",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "x_-dMKN7fEg",
-      "title": "The Custody of a Cactus"
+      "title": "The Custody of a Cactus",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "YWC2LTr5aiQ",
-      "title": "名字寫在門上"
+      "title": "名字寫在門上",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "vHkQ52dvmhk",
-      "title": "The Porch We Didn't Paint"
+      "title": "The Porch We Didn't Paint",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.32
     },
     {
       "videoId": "hmhz2qlNNyE",
