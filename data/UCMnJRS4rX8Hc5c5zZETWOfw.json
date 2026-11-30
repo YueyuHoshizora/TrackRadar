@@ -1,7 +1,7 @@
 {
   "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
   "channelTitle": "達絲琪 Dasuki",
-  "lastUpdated": "2026-11-30T12:05:50.979+08:00",
+  "lastUpdated": "2026-11-30T20:00:55.604+08:00",
   "latestVideo": {
     "videoId": "m17GLn9410s",
     "title": "《最難解的謎》破解了所有案件，卻唯獨解不開你的心…🔍 達絲琪｜Jazz Rock 原創音樂【Official Music Video】",
@@ -15,6 +15,12 @@
   },
   "allVideoIds": [
     {
+      "videoId": "gNPKVGp4l80",
+      "title": "《星空下的告別》我們曾並肩，如今走成平行線🎧達絲琪 × Sodamo｜Pop Rock 原創音樂【Official Music Video】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.58
+    },
+    {
       "videoId": "jprvJui_ih4",
       "title": "準時下班是不可能的！😂《達絲琪的辦公室日記 EP.1》 #Shorts #辦公室日常 #上班族 #職場搞笑 #搞笑短劇 #OfficeHumor",
       "genre": "其他/無法判斷 Other",
@@ -25,12 +31,6 @@
       "title": "【LUNARIA 四寶出任務 EP.1】誰偷了我的珍珠奶茶？！結局太荒謬了🤣 #Shorts #搞笑短片 #日常搞笑 #FunnyVideo #Comedy #AIVideo",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.97
-    },
-    {
-      "videoId": "gNPKVGp4l80",
-      "title": "《星空下的告別》我們曾並肩，如今走成平行線🎧達絲琪 × Sodamo｜Pop Rock 原創音樂【Official Music Video】",
-      "genre": "流行 Pop",
-      "genreConfidence": 0.58
     },
     {
       "videoId": "m17GLn9410s",
