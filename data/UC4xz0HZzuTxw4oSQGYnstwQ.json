@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:45:57.193+08:00",
+  "lastUpdated": "2026-11-30T14:50:58.152+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -802,43 +802,63 @@
     },
     {
       "videoId": "cNY2t_2O4LA",
-      "title": "Read Receipts"
+      "title": "Read Receipts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.69
     },
     {
       "videoId": "0chbP6LB7Wg",
-      "title": "The Museum of Misprints"
+      "title": "The Museum of Misprints",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "NpAGPB_78bA",
-      "title": "把空白借給光"
+      "title": "把空白借給光",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.39
     },
     {
       "videoId": "KuJp_es8ExY",
-      "title": "オレンジ色の寄り道"
+      "title": "オレンジ色の寄り道",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.64
     },
     {
       "videoId": "WTQxFdpclWY",
-      "title": "A Place at the Long Table"
+      "title": "A Place at the Long Table",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.66
     },
     {
       "videoId": "lhVH_6WI3QU",
-      "title": "最後一場不散場"
+      "title": "最後一場不散場",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.35
     },
     {
       "videoId": "vTW0q-xC-EU",
-      "title": "바람이 남긴 약속"
+      "title": "바람이 남긴 약속",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "DcnDDOKHqn4",
-      "title": "파란 신호를 따라"
+      "title": "파란 신호를 따라",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.67
     },
     {
       "videoId": "sc4y-V62iRs",
-      "title": "The Day We Leave a Light On"
+      "title": "The Day We Leave a Light On",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.4
     },
     {
       "videoId": "ZDGwFjVxa3c",
-      "title": "A Place for the Morning"
+      "title": "A Place for the Morning",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "Ej2XmZqE9K0",
