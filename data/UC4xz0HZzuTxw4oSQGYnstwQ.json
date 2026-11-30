@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T13:55:56.131+08:00",
+  "lastUpdated": "2026-11-30T14:00:57.401+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -202,43 +202,63 @@
     },
     {
       "videoId": "FdVedL_hnzg",
-      "title": "把窗留給明天"
+      "title": "把窗留給明天",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.28
     },
     {
       "videoId": "botoBK6ii_A",
-      "title": "책갈피 대신 영수증"
+      "title": "책갈피 대신 영수증",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.73
     },
     {
       "videoId": "J6f30eICO54",
-      "title": "서랍 한 칸의 재발견"
+      "title": "서랍 한 칸의 재발견",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
     },
     {
       "videoId": "VxQw2p5kWXk",
-      "title": "午前三時の標本"
+      "title": "午前三時の標本",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.64
     },
     {
       "videoId": "9cvDs4OeJbg",
-      "title": "まだ名前のないチーム"
+      "title": "まだ名前のないチーム",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.75
     },
     {
       "videoId": "6pNGjxk4bGI",
-      "title": "ポケットの設計図"
+      "title": "ポケットの設計図",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "gQQGXkbvIO4",
-      "title": "The List on the Fridge"
+      "title": "The List on the Fridge",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "QrEkU-dplHQ",
-      "title": "Inventory of a Moving Box"
+      "title": "Inventory of a Moving Box",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.64
     },
     {
       "videoId": "EZP_aJOd6xM",
-      "title": "星空接住下一幕"
+      "title": "星空接住下一幕",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "5ZcVueBBPXI",
-      "title": "橋下的腳步"
+      "title": "橋下的腳步",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "YPJ6sZU55Mw",
