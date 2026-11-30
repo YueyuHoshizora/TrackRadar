@@ -1,8 +1,18 @@
 {
   "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
   "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
-  "lastUpdated": "2026-11-30T23:36:02.118+08:00",
-  "latestVideo": null,
+  "lastUpdated": "2026-11-30T23:41:03.092+08:00",
+  "latestVideo": {
+    "videoId": "dWDuc2RUNGg",
+    "title": "🎵【音樂點點名】70+位AI音樂歌友到齊！魔毯飛過十二星座🎶 你有被點到了嗎？",
+    "url": "https://www.youtube.com/watch?v=dWDuc2RUNGg",
+    "thumbnail": "https://i.ytimg.com/vi/dWDuc2RUNGg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACuAiKAgwIABABGGUgSChRMA8=&rs=AOn4CLDCBQGNvARYkltJ0-4xz_xfSBRdTg",
+    "durationSeconds": 348,
+    "publishedAt": "2026-11-15T23:42:33.000+08:00",
+    "fetchedAt": "2026-11-30T23:40:59.832+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.83
+  },
   "allVideoIds": [
     {
       "videoId": "vz4Il3X-qgE",
@@ -1086,43 +1096,63 @@
     },
     {
       "videoId": "VR4tJVh6UO4",
-      "title": "《渣話》詞janjan/曲Suno/圖CW/MV:Groke#好歌分享#療癒 # #療癒系#療癒#情歌"
+      "title": "《渣話》詞janjan/曲Suno/圖CW/MV:Groke#好歌分享#療癒 # #療癒系#療癒#情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.97
     },
     {
       "videoId": "vfBiqMEhq48",
-      "title": "《愛過》女聲/詞janjan128/曲Suno/圖CW/MV：Grok#好歌分享 #療癒 #療癒系 #情歌 #音樂 #美人 #氧氣美人"
+      "title": "《愛過》女聲/詞janjan128/曲Suno/圖CW/MV：Grok#好歌分享 #療癒 #療癒系 #情歌 #音樂 #美人 #氧氣美人",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "ick1qYDItE8",
-      "title": "《渣O語錄》詞janjan曲Sora #好歌分享 #情歌 #療癒 #療癒系"
+      "title": "《渣O語錄》詞janjan曲Sora #好歌分享 #情歌 #療癒 #療癒系",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.85
     },
     {
       "videoId": "5JFeAEmt9Gs",
-      "title": "《緊來慢來》（廣告人生歌）詞janjan曲Suno/MV:Sora2 #好歌分享 #音樂 #療癒系 #療癒"
+      "title": "《緊來慢來》（廣告人生歌）詞janjan曲Suno/MV:Sora2 #好歌分享 #音樂 #療癒系 #療癒",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "8rmllrOadtY",
-      "title": "《吃飯最大》詞janjan128曲Suno/MV:Sora #好歌分享 #療癒 #療癒系 #音樂"
+      "title": "《吃飯最大》詞janjan128曲Suno/MV:Sora #好歌分享 #療癒 #療癒系 #音樂",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
     },
     {
       "videoId": "Wihwq6YQLFA",
-      "title": "《錯錯錯》女聲/詞janjan/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂"
+      "title": "《錯錯錯》女聲/詞janjan/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.98
     },
     {
       "videoId": "2qFKyueDG_0",
-      "title": "《OK 蹦》男聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂"
+      "title": "《OK 蹦》男聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.95
     },
     {
       "videoId": "gduynQdFSUs",
-      "title": "《ok蹦》女聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂"
+      "title": "《ok蹦》女聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.94
     },
     {
       "videoId": "46o_zaOosP0",
-      "title": "《錯錯錯》女聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂"
+      "title": "《錯錯錯》女聲/詞janjan128/曲Suno/MV:Sora2#好歌分享  #療癒 #情歌 #療癒系 #音樂",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.98
     },
     {
       "videoId": "cwc0dpANWhg",
-      "title": "《很暖》詞janjan128/曲Suno/MV：Sora2 #好歌分享 #療癒系 #療癒"
+      "title": "《很暖》詞janjan128/曲Suno/MV：Sora2 #好歌分享 #療癒系 #療癒",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.73
     },
     {
       "videoId": "zaSvf4bOa7Q",
