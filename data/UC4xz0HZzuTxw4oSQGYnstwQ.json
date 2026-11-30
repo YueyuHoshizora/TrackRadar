@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:15:56.828+08:00",
+  "lastUpdated": "2026-11-30T14:20:58.022+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -442,43 +442,63 @@
     },
     {
       "videoId": "-JRmB-_MJhs",
-      "title": "Nobody Brought the Keys"
+      "title": "Nobody Brought the Keys",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "RRetZPr-Z8k",
-      "title": "Nobody Brought the Keys"
+      "title": "Nobody Brought the Keys",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "Ac-QnfZjTck",
-      "title": "A Seat at the Long Table"
+      "title": "A Seat at the Long Table",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.69
     },
     {
       "videoId": "SOnhw9DgE1Q",
-      "title": "금요일은 내가 쏠게"
+      "title": "금요일은 내가 쏠게",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "C4xzBpjZ8Zo",
-      "title": "우리의 차례"
+      "title": "우리의 차례",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.8
     },
     {
       "videoId": "botZoUArgvQ",
-      "title": "우리의 차례"
+      "title": "우리의 차례",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "-qS1vHvl1z4",
-      "title": "사라진 공룡 발자국"
+      "title": "사라진 공룡 발자국",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.69
     },
     {
       "videoId": "624pb_T0-6o",
-      "title": "작은 파도의 밤"
+      "title": "작은 파도의 밤",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.42
     },
     {
       "videoId": "S3dx93VT9CY",
-      "title": "今天剛好夠用"
+      "title": "今天剛好夠用",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.69
     },
     {
       "videoId": "YtQFVsEcW7w",
-      "title": "把凌晨留給我"
+      "title": "把凌晨留給我",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.34
     },
     {
       "videoId": "nqbzGMfQZV4",
