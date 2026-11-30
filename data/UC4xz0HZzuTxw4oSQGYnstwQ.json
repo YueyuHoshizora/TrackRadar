@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:40:57.622+08:00",
+  "lastUpdated": "2026-11-30T14:45:57.193+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -742,43 +742,63 @@
     },
     {
       "videoId": "FnKqu-WU46o",
-      "title": "深海エレベーター"
+      "title": "深海エレベーター",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
     },
     {
       "videoId": "t9-ETcenR-c",
-      "title": "余白を切る"
+      "title": "余白を切る",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "T-hj_A88cXM",
-      "title": "一粒だけの春"
+      "title": "一粒だけの春",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
     },
     {
       "videoId": "yFpZhfggefM",
-      "title": "二人分の目覚まし"
+      "title": "二人分の目覚まし",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.48
     },
     {
       "videoId": "PyZGItCYcy8",
-      "title": "One Bolt Left"
+      "title": "One Bolt Left",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "iLW_rRx7JFA",
-      "title": "Static Has No Alibi"
+      "title": "Static Has No Alibi",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
     },
     {
       "videoId": "Jc_OGwJGu5U",
-      "title": "Floorlight Switch"
+      "title": "Floorlight Switch",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "gHue-KZRo70",
-      "title": "When the Morning Finds Us"
+      "title": "When the Morning Finds Us",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "R76D2vcDv4o",
-      "title": "Static in the Sun"
+      "title": "Static in the Sun",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
     },
     {
       "videoId": "56EUO4AbuKA",
-      "title": "Room for the Morning"
+      "title": "Room for the Morning",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
     },
     {
       "videoId": "cNY2t_2O4LA",
