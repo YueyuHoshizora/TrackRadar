@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-01T03:20:42.036+08:00",
+  "lastUpdated": "2026-12-01T03:25:41.642+08:00",
   "latestVideo": {
     "videoId": "cBFHZHRlapk",
     "title": "你走過的路｜後來我才明白，你也成了不同的人｜Yu Stellar｜星語",
@@ -28,7 +28,7 @@
     },
     {
       "videoId": "K0GHrIMsgWE",
-      "title": "好久不見以後｜再見前任時，我們只談今天的天氣｜Yu Stellar｜星語",
+      "title": "好久不見以後｜重逢後的第一句，竟不是「我想你」｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -52,7 +52,7 @@
     },
     {
       "videoId": "a6kOtgpgWZE",
-      "title": "同一本書｜命運重逢系華語女聲抒情歌｜Yu Stellar｜星語",
+      "title": "同一本書｜他們同時伸手拿書，才看見彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
@@ -76,7 +76,7 @@
     },
     {
       "videoId": "GCmSPIlvD1k",
-      "title": "舊城換了顏色｜她認不得街景，卻認出了那陣風｜Yu Stellar｜星語",
+      "title": "舊城換了顏色｜回到熟悉的地方，才發現我們都變了｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.67
     },
@@ -94,13 +94,13 @@
     },
     {
       "videoId": "MMUsSWuSzhg",
-      "title": "最後一班船｜她買下單程票，不再問有沒有回程｜Yu Stellar｜星語",
+      "title": "最後一班船｜告別系華語抒情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "B_pgjTliqYk",
-      "title": "晚風知道｜放下前任系華語女聲療癒情歌｜Yu Stellar｜星語",
+      "title": "晚風知道｜我還會想起你，卻不再靠回憶呼吸｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
@@ -142,7 +142,7 @@
     },
     {
       "videoId": "kIu0xYKDd80",
-      "title": "兩種後來｜七年後她看見他白了頭，也看見自己長大｜Yu Stellar｜星語",
+      "title": "兩種後來｜我們各自走進後來，才有力氣回頭看｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.87
     },
@@ -166,13 +166,13 @@
     },
     {
       "videoId": "qYRL35j3kDE",
-      "title": "褪色門牌｜失戀釋懷系華語情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "褪色門牌｜回到七年前的家，她才懂分開沒有壞人｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.62
     },
     {
       "videoId": "DNpsc4sa67A",
-      "title": "把名字寫好｜當我不再是「我們」，終於成為自己｜Yu Stellar｜星語",
+      "title": "把名字寫好｜完成第一個專案後，她把名字寫進未來｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
