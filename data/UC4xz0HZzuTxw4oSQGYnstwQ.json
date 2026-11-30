@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:10:57.197+08:00",
+  "lastUpdated": "2026-11-30T14:15:56.828+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -382,43 +382,63 @@
     },
     {
       "videoId": "a2-rKrav3Ck",
-      "title": "세탁이 끝나기 전에"
+      "title": "세탁이 끝나기 전에",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "-0Q3CksFAG8",
-      "title": "각자의 속도"
+      "title": "각자의 속도",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.69
     },
     {
       "videoId": "KXHhJQKriHA",
-      "title": "유리병 속의 여름"
+      "title": "유리병 속의 여름",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.52
     },
     {
       "videoId": "Uzl4ECgNWSg",
-      "title": "열두 시의 종이비행기"
+      "title": "열두 시의 종이비행기",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.38
     },
     {
       "videoId": "vg8v3L-ft38",
-      "title": "We Can Both Be Loud"
+      "title": "We Can Both Be Loud",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "zgEIo4z8Y7Q",
-      "title": "We Can Both Be Loud"
+      "title": "We Can Both Be Loud",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "dhC8NywN3gA",
-      "title": "The Glassblower's Scale"
+      "title": "The Glassblower's Scale",
+      "genre": "純音樂/器樂 Instrumental",
+      "genreConfidence": 0.42
     },
     {
       "videoId": "3l0iHowk-Hw",
-      "title": "After the Last Applause"
+      "title": "After the Last Applause",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "EG0LiSEk_MM",
-      "title": "環状線の向こう"
+      "title": "環状線の向こう",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "DtCLDEIXrcc",
-      "title": "七番目のスパイス"
+      "title": "七番目のスパイス",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.68
     },
     {
       "videoId": "-JRmB-_MJhs",
