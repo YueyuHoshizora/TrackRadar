@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T13:50:56.614+08:00",
+  "lastUpdated": "2026-11-30T13:55:56.131+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -142,43 +142,63 @@
     },
     {
       "videoId": "hmhz2qlNNyE",
-      "title": "The Astronaut's Parking Ticket"
+      "title": "The Astronaut's Parking Ticket",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "8EQGd7Xy1n4",
-      "title": "名字寫在門上"
+      "title": "名字寫在門上",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.6
     },
     {
       "videoId": "EyUKBBcPQ8Q",
-      "title": "把風借給你"
+      "title": "把風借給你",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.29
     },
     {
       "videoId": "7Ttw0JjzzhQ",
-      "title": "The Custody of a Cactus"
+      "title": "The Custody of a Cactus",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "ghLvAMqMVZ8",
-      "title": "The Quiet Shift"
+      "title": "The Quiet Shift",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "tPwR5a7B0gQ",
-      "title": "Read Receipts"
+      "title": "Read Receipts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.68
     },
     {
       "videoId": "53rU4kK3vtE",
-      "title": "Wheels in the Yard"
+      "title": "Wheels in the Yard",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "_bjQXrjpVW0",
-      "title": "角砂糖ひとつぶ"
+      "title": "角砂糖ひとつぶ",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "Y34G4MBV6rM",
-      "title": "把晚風縫進鞋底"
+      "title": "把晚風縫進鞋底",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.21
     },
     {
       "videoId": "9NQFigXHhGQ",
-      "title": "余白を切る"
+      "title": "余白を切る",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "FdVedL_hnzg",
