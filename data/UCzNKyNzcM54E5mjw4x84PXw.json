@@ -1,7 +1,7 @@
 {
   "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
   "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
-  "lastUpdated": "2026-12-01T00:06:02.064+08:00",
+  "lastUpdated": "2026-12-01T00:11:02.990+08:00",
   "latestVideo": {
     "videoId": "dWDuc2RUNGg",
     "title": "🎵【音樂點點名】70+位AI音樂歌友到齊！魔毯飛過十二星座🎶 你有被點到了嗎？",
@@ -1456,43 +1456,63 @@
     },
     {
       "videoId": "3eLfM99KQDs",
-      "title": "好愛/男聲/詞janjan128 #療癒系 #好歌分享 （影片致敬日本漫畫家❤️大和和紀）"
+      "title": "好愛/男聲/詞janjan128 #療癒系 #好歌分享 （影片致敬日本漫畫家❤️大和和紀）",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.51
     },
     {
       "videoId": "3ZS3xPVgS4E",
-      "title": "如果未曾相遇/尼羅河版/歌詞janjan128 (致敬日本漫畫家❤️細川智榮子^_^） #療癒系 #好歌分享"
+      "title": "如果未曾相遇/尼羅河版/歌詞janjan128 (致敬日本漫畫家❤️細川智榮子^_^） #療癒系 #好歌分享",
+      "genre": "動漫/ACG",
+      "genreConfidence": 0.64
     },
     {
       "videoId": "87pgSKkmPOE",
-      "title": "《愛自己》男女對唱/詞janjan"
+      "title": "《愛自己》男女對唱/詞janjan",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "hyry6DwB2tI",
-      "title": "2025年10月19日"
+      "title": "2025年10月19日",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.95
     },
     {
       "videoId": "ra02-5zZTS0",
-      "title": "好愛/傻ㄚ頭香菇頭客串/詞janjan128"
+      "title": "好愛/傻ㄚ頭香菇頭客串/詞janjan128",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.34
     },
     {
       "videoId": "fvERfSI_nxc",
-      "title": "好愛/女聲/詞janjan128"
+      "title": "好愛/女聲/詞janjan128",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "Z5WlFhbngwU",
-      "title": "《光》男聲/詞janjan"
+      "title": "《光》男聲/詞janjan",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.76
     },
     {
       "videoId": "rQuFb1fpl0g",
-      "title": "曙光/男聲/詞janjan"
+      "title": "曙光/男聲/詞janjan",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "cz7ngsQ9LqM",
-      "title": "《一別兩寬》女聲/詞janjan"
+      "title": "《一別兩寬》女聲/詞janjan",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.47
     },
     {
       "videoId": "LCv5RSDtQlo",
-      "title": "《一別兩寬》女聲/詞janjan"
+      "title": "《一別兩寬》女聲/詞janjan",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.48
     },
     {
       "videoId": "riC6lGesHBM",
