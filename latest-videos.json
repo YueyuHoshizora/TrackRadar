@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:25:55.861+08:00",
+  "updatedAt": "2026-11-30T12:30:55.089+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "YTXEaaw9Nbw",
-        "title": "🔥《一起回家》｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影COME HOME TOGETHER｜Tomorrow Frontier 2147｜Original Cinematic",
-        "url": "https://www.youtube.com/watch?v=YTXEaaw9Nbw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/YTXEaaw9Nbw/maxresdefault.webp",
-        "durationSeconds": 297,
-        "publishedAt": "2026-11-12T20:07:52.000+08:00",
-        "fetchedAt": "2026-11-30T12:20:41.053+08:00",
+        "videoId": "K7DOcC1QEsU",
+        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
+        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
+        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CMj3s9gGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLBIx7kVohYMPgLeNJF2FrrjEMFnvg",
+        "durationSeconds": 239,
+        "publishedAt": "2026-11-24T01:10:47.000+08:00",
+        "fetchedAt": "2026-11-30T12:30:41.186+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.36
+        "genreConfidence": 0.34
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "tqtG5pq0eT8",
-        "title": "古風原創廣東歌《宵小之輩》MV🎧｜世人偷名偷利 今生我只偷你一段緣｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=tqtG5pq0eT8",
-        "thumbnail": "https://i.ytimg.com/vi/tqtG5pq0eT8/maxresdefault.jpg",
-        "durationSeconds": 213,
-        "publishedAt": "2026-11-21T09:03:33.000+08:00",
-        "fetchedAt": "2026-11-30T12:25:52.552+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "videoId": "NbzwFANeiFk",
+        "title": "縱使一切化作塵泥 執念依舊不肯遠飛🥀｜原創暗黑系廣東歌《紫瓣沉石》MV🎧｜Violet紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=NbzwFANeiFk",
+        "thumbnail": "https://i.ytimg.com/vi/NbzwFANeiFk/maxresdefault.jpg",
+        "durationSeconds": 257,
+        "publishedAt": "2026-11-27T08:20:19.000+08:00",
+        "fetchedAt": "2026-11-30T12:30:51.793+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.35
       }
     }
   ]
