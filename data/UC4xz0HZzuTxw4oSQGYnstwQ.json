@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:25:57.050+08:00",
+  "lastUpdated": "2026-11-30T14:30:57.363+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -562,43 +562,63 @@
     },
     {
       "videoId": "sA0eJnZ1x1Q",
-      "title": "最後一個紙箱"
+      "title": "最後一個紙箱",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "Ls9NQ3t7Vm8",
-      "title": "取消著陸"
+      "title": "取消著陸",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "WlXFkQ6yHCo",
-      "title": "明日も読んで"
+      "title": "明日も読んで",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
     },
     {
       "videoId": "mGLa739UEgM",
-      "title": "月曜日の屋上庭園"
+      "title": "月曜日の屋上庭園",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "zAw8Rrwy6lA",
-      "title": "重力は午後から"
+      "title": "重力は午後から",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.52
     },
     {
       "videoId": "1lZx93XqJ2U",
-      "title": "Sidewalk Saturday"
+      "title": "Sidewalk Saturday",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "1nEI6KCr01U",
-      "title": "Receipt for the Rain"
+      "title": "Receipt for the Rain",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.47
     },
     {
       "videoId": "n_Fs2-pBJ6Y",
-      "title": "One Night in Bloom"
+      "title": "One Night in Bloom",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
     },
     {
       "videoId": "UAR2GeKqceY",
-      "title": "Where the Suitcase Waits"
+      "title": "Where the Suitcase Waits",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "RDj9v2iyarM",
-      "title": "Borrowed Gravity"
+      "title": "Borrowed Gravity",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "PYtkKVvAsEg",
