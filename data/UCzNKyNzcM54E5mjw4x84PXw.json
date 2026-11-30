@@ -1,7 +1,7 @@
 {
   "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
   "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
-  "lastUpdated": "2026-11-30T23:41:03.092+08:00",
+  "lastUpdated": "2026-11-30T23:46:03.258+08:00",
   "latestVideo": {
     "videoId": "dWDuc2RUNGg",
     "title": "🎵【音樂點點名】70+位AI音樂歌友到齊！魔毯飛過十二星座🎶 你有被點到了嗎？",
@@ -1156,43 +1156,63 @@
     },
     {
       "videoId": "zaSvf4bOa7Q",
-      "title": "《你的笑太甜》詞janjan128/曲Suno/MV：Sora2 #好歌分享 #療癒系 #療癒"
+      "title": "《你的笑太甜》詞janjan128/曲Suno/MV：Sora2 #好歌分享 #療癒系 #療癒",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.45
     },
     {
       "videoId": "aOs0Dlz9G1s",
-      "title": "🎄《Snowflakes》雪花❤️詞janjan128/曲Suno#好歌分享 #音樂 #療癒#療癒系#聖誕歌曲 #愛"
+      "title": "🎄《Snowflakes》雪花❤️詞janjan128/曲Suno#好歌分享 #音樂 #療癒#療癒系#聖誕歌曲 #愛",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.54
     },
     {
       "videoId": "PHDHbkF0Qe0",
-      "title": "《眼淚是珍珠》/女聲/詞janjan128/曲Suno/MV：Sora2 #療癒 #療癒系 #情歌 #好歌分享 #音樂 ❤️歡迎訂閱🔔開啟小鈴噹"
+      "title": "《眼淚是珍珠》/女聲/詞janjan128/曲Suno/MV：Sora2 #療癒 #療癒系 #情歌 #好歌分享 #音樂 ❤️歡迎訂閱🔔開啟小鈴噹",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "hmCJ8l-3kIM",
-      "title": "《不哭》/女聲/詞janjan128/曲Suno/MV：Sora2 #療癒 #療癒系 #情歌 #好歌分享 #音樂"
+      "title": "《不哭》/女聲/詞janjan128/曲Suno/MV：Sora2 #療癒 #療癒系 #情歌 #好歌分享 #音樂",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "6V1Fts8u8LU",
-      "title": "《戒不掉》/詞janjan128/曲Suno/MV：Sora2#好歌分享 #情歌 ##療癒#療癒系"
+      "title": "《戒不掉》/詞janjan128/曲Suno/MV：Sora2#好歌分享 #情歌 ##療癒#療癒系",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "P_zmq_LUxIs",
-      "title": "《生・日日快樂幸福》男聲#好歌分享 #音樂 #療癒 #療癒系 #生命力 #生日快樂"
+      "title": "《生・日日快樂幸福》男聲#好歌分享 #音樂 #療癒 #療癒系 #生命力 #生日快樂",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.35
     },
     {
       "videoId": "yjQPpswC09g",
-      "title": "《生・日日快樂幸福》女聲#好歌分享 #音樂 #療癒 #療癒系 #生命力 #生日快樂"
+      "title": "《生・日日快樂幸福》女聲#好歌分享 #音樂 #療癒 #療癒系 #生命力 #生日快樂",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.35
     },
     {
       "videoId": "G-leVd9xsvw",
-      "title": "❤️〈看著我 Look At Me〉詞janjan128曲Suno影像Sora#好歌分享 #療癒 #療癒系 #情歌 #音樂 #音樂分享"
+      "title": "❤️〈看著我 Look At Me〉詞janjan128曲Suno影像Sora#好歌分享 #療癒 #療癒系 #情歌 #音樂 #音樂分享",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.98
     },
     {
       "videoId": "NpCbHoR-MVw",
-      "title": "《空白》 詞janjan128#好歌分享 #療癒 #療癒系 #情歌"
+      "title": "《空白》 詞janjan128#好歌分享 #療癒 #療癒系 #情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.97
     },
     {
       "videoId": "q6OyrnmE9Ws",
-      "title": "《泡影夢幻》詞:janjan/曲：Suno/影像：Sora2 #好歌分享#音樂#療癒#療癒"
+      "title": "《泡影夢幻》詞:janjan/曲：Suno/影像：Sora2 #好歌分享#音樂#療癒#療癒",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "QrEFGqpDgtk",
