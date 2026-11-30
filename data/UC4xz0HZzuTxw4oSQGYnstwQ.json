@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:20:58.022+08:00",
+  "lastUpdated": "2026-11-30T14:25:57.050+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -502,43 +502,63 @@
     },
     {
       "videoId": "nqbzGMfQZV4",
-      "title": "多擺一雙筷子"
+      "title": "多擺一雙筷子",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.31
     },
     {
       "videoId": "Nh7VSX5ql1k",
-      "title": "A Gate Without a Lock"
+      "title": "A Gate Without a Lock",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
     },
     {
       "videoId": "MQGoBXv5SsY",
-      "title": "把回聲寫進年輪"
+      "title": "把回聲寫進年輪",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.31
     },
     {
       "videoId": "31pvVrFRcyM",
-      "title": "赤い糸をほどいて"
+      "title": "赤い糸をほどいて",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.45
     },
     {
       "videoId": "KayQqU8xj8M",
-      "title": "第九局的暗號"
+      "title": "第九局的暗號",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "x_oOJsagz00",
-      "title": "替身演員的午餐"
+      "title": "替身演員的午餐",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.68
     },
     {
       "videoId": "zsVpwQSWCXQ",
-      "title": "苦味練習"
+      "title": "苦味練習",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "aEmATef9XtA",
-      "title": "星期一翻面"
+      "title": "星期一翻面",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
     },
     {
       "videoId": "POThBlU313U",
-      "title": "把晚風縫進鞋底"
+      "title": "把晚風縫進鞋底",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.21
     },
     {
       "videoId": "AKFJs6CjvyA",
-      "title": "步伐不借位"
+      "title": "步伐不借位",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.52
     },
     {
       "videoId": "sA0eJnZ1x1Q",
