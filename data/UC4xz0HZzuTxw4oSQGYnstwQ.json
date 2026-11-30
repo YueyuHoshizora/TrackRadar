@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:35:56.468+08:00",
+  "lastUpdated": "2026-11-30T14:40:57.622+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -682,43 +682,63 @@
     },
     {
       "videoId": "EoSdj8uXYPg",
-      "title": "사과는 여기까지"
+      "title": "사과는 여기까지",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.67
     },
     {
       "videoId": "hA3bS3gFZIA",
-      "title": "기록 밖에서"
+      "title": "기록 밖에서",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.77
     },
     {
       "videoId": "P2FcmKiF-X0",
-      "title": "관람차의 마지막 점검"
+      "title": "관람차의 마지막 점검",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "cBVDMyHIp_U",
-      "title": "밤의 자전거"
+      "title": "밤의 자전거",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "BxwMOeV_mZ4",
-      "title": "우리의 작은 소란"
+      "title": "우리의 작은 소란",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.68
     },
     {
       "videoId": "yNTNEuUYVNc",
-      "title": "주머니 속의 궤도"
+      "title": "주머니 속의 궤도",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
     },
     {
       "videoId": "hUWV97gYJ4g",
-      "title": "角砂糖ひとつぶ"
+      "title": "角砂糖ひとつぶ",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.58
     },
     {
       "videoId": "75vtcRsDrQ0",
-      "title": "夜明けの余白"
+      "title": "夜明けの余白",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.44
     },
     {
       "videoId": "lniZu9aSOnU",
-      "title": "おばけの採用面接"
+      "title": "おばけの採用面接",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.47
     },
     {
       "videoId": "jQuoA5YrjsA",
-      "title": "鏡を閉じるタンゴ"
+      "title": "鏡を閉じるタンゴ",
+      "genre": "拉丁 Latin",
+      "genreConfidence": 0.38
     },
     {
       "videoId": "FnKqu-WU46o",
