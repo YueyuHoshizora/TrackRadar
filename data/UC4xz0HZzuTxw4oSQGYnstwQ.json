@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:05:56.947+08:00",
+  "lastUpdated": "2026-11-30T14:10:57.197+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -322,43 +322,63 @@
     },
     {
       "videoId": "hMumojnPIQY",
-      "title": "燈塔熄滅時"
+      "title": "燈塔熄滅時",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
     },
     {
       "videoId": "ort8U_ijnoo",
-      "title": "紙の風車が回るまで"
+      "title": "紙の風車が回るまで",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.43
     },
     {
       "videoId": "g4Ye9S8KeFQ",
-      "title": "讓結果先開口"
+      "title": "讓結果先開口",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.76
     },
     {
       "videoId": "ok_sN-rhEds",
-      "title": "把遠方摺成船"
+      "title": "把遠方摺成船",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.31
     },
     {
       "videoId": "-QVb7hUrjNY",
-      "title": "讓王后先走"
+      "title": "讓王后先走",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.48
     },
     {
       "videoId": "9JBTfxhB01s",
-      "title": "二手書裡的海"
+      "title": "二手書裡的海",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.42
     },
     {
       "videoId": "l-B7Gi2PIzw",
-      "title": "當片尾亮起名字"
+      "title": "當片尾亮起名字",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
     },
     {
       "videoId": "u9kaMvq8D3E",
-      "title": "星を映す部屋"
+      "title": "星を映す部屋",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
     },
     {
       "videoId": "2Ee6OfkGza8",
-      "title": "屋上の小さな森"
+      "title": "屋上の小さな森",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.41
     },
     {
       "videoId": "br7aGSGlAkg",
-      "title": "一駅ぶんの勇気"
+      "title": "一駅ぶんの勇気",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.41
     },
     {
       "videoId": "a2-rKrav3Ck",
