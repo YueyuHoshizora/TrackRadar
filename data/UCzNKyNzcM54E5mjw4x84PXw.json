@@ -1,7 +1,7 @@
 {
   "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
   "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
-  "lastUpdated": "2026-11-30T23:51:01.586+08:00",
+  "lastUpdated": "2026-11-30T23:56:01.935+08:00",
   "latestVideo": {
     "videoId": "dWDuc2RUNGg",
     "title": "🎵【音樂點點名】70+位AI音樂歌友到齊！魔毯飛過十二星座🎶 你有被點到了嗎？",
@@ -1276,43 +1276,63 @@
     },
     {
       "videoId": "zqVbA9pBjU8",
-      "title": "❤️〈聽-我心跳的頻率〉告白神曲/詞:janjan128/曲:Suno/MV:sora2/#好歌分享 #情歌 #音樂 #音樂分享#告白"
+      "title": "❤️〈聽-我心跳的頻率〉告白神曲/詞:janjan128/曲:Suno/MV:sora2/#好歌分享 #情歌 #音樂 #音樂分享#告白",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "HRbKDHPsLBU",
-      "title": "《WALK LIKE A WINNER》走得像贏家一樣 lyrics：janjan128/melody：Suno/mv:sora2"
+      "title": "《WALK LIKE A WINNER》走得像贏家一樣 lyrics：janjan128/melody：Suno/mv:sora2",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.66
     },
     {
       "videoId": "G4B8xH215Ww",
-      "title": "《還愛嗎？》詞janjan128/曲Suno/影像Sora2 #好歌分享 #音樂 #療癒 #情歌 #療癒系"
+      "title": "《還愛嗎？》詞janjan128/曲Suno/影像Sora2 #好歌分享 #音樂 #療癒 #情歌 #療癒系",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
     },
     {
       "videoId": "pypAup5gEss",
-      "title": "《戒手機》詞janjan128/曲Suno/影像Sora2#音樂#療癒#好歌分享#音樂分享"
+      "title": "《戒手機》詞janjan128/曲Suno/影像Sora2#音樂#療癒#好歌分享#音樂分享",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
     },
     {
       "videoId": "YK2gTfbReQs",
-      "title": "好說.好說/詞janjan/曲Suno #好歌分享 #音樂 #療癒 #療癒系"
+      "title": "好說.好說/詞janjan/曲Suno #好歌分享 #音樂 #療癒 #療癒系",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.34
     },
     {
       "videoId": "4sZm1EfNUv0",
-      "title": "恆溫/詞janjan128/曲Suno/影像Sora2#好歌分享 #音樂 #療癒 #情歌"
+      "title": "恆溫/詞janjan128/曲Suno/影像Sora2#好歌分享 #音樂 #療癒 #情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.95
     },
     {
       "videoId": "zsW2WG9Gfys",
-      "title": "翻篇/詞janjan128/曲Suno/影像Sora2#好歌分享 #音樂 #療癒 #情歌"
+      "title": "翻篇/詞janjan128/曲Suno/影像Sora2#好歌分享 #音樂 #療癒 #情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.91
     },
     {
       "videoId": "TO5DJ2VPd0w",
-      "title": "❤️《你還記得嗎》男女對唱/詞janjan/曲Suno/MV sora2 #音樂 #音樂分享 #好歌分享 #療癒 #療癒系 #情歌"
+      "title": "❤️《你還記得嗎》男女對唱/詞janjan/曲Suno/MV sora2 #音樂 #音樂分享 #好歌分享 #療癒 #療癒系 #情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "em_6_EYYfhk",
-      "title": "《看見你》女聲/詞janjan128.曲Suno#好歌分享 #療癒系 #療癒"
+      "title": "《看見你》女聲/詞janjan128.曲Suno#好歌分享 #療癒系 #療癒",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "qdCWKnJJq78",
-      "title": "《夜宴未央》女聲詞janjan128曲Suno#藝術史 #繪畫 #好歌分享 #音樂分享 #療癒 #療癒系"
+      "title": "《夜宴未央》女聲詞janjan128曲Suno#藝術史 #繪畫 #好歌分享 #音樂分享 #療癒 #療癒系",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.94
     },
     {
       "videoId": "85x0hvwN4A4",
