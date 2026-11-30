@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-11-30T14:00:57.401+08:00",
+  "lastUpdated": "2026-11-30T14:05:56.947+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -262,43 +262,63 @@
     },
     {
       "videoId": "YPJ6sZU55Mw",
-      "title": "寄給未抵達的人"
+      "title": "寄給未抵達的人",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "wC1xd7iTiXg",
-      "title": "다시 만날 신호"
+      "title": "다시 만날 신호",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.37
     },
     {
       "videoId": "LKCsuFCNZzo",
-      "title": "把光留給明天"
+      "title": "把光留給明天",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.37
     },
     {
       "videoId": "vddn9up7QIc",
-      "title": "シャッターの向こうで"
+      "title": "シャッターの向こうで",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.68
     },
     {
       "videoId": "S-XM8sl4xpA",
-      "title": "지도 밖의 하루"
+      "title": "지도 밖의 하루",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.6
     },
     {
       "videoId": "14ARJayIl4M",
-      "title": "The Last Train Carries Stars"
+      "title": "The Last Train Carries Stars",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.54
     },
     {
       "videoId": "XQH9sShxUSA",
-      "title": "느린 문을 열면"
+      "title": "느린 문을 열면",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.53
     },
     {
       "videoId": "sc3pDcH3z30",
-      "title": "沿著雨聲追上你"
+      "title": "沿著雨聲追上你",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.52
     },
     {
       "videoId": "_8B2-sSFd1o",
-      "title": "售票窗裡的晨光"
+      "title": "售票窗裡的晨光",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.32
     },
     {
       "videoId": "n05R8BTyPE8",
-      "title": "讓潮汐把名字帶走"
+      "title": "讓潮汐把名字帶走",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.34
     },
     {
       "videoId": "hMumojnPIQY",
