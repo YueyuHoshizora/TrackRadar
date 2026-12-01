@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-01T11:35:55.822+08:00",
+  "lastUpdated": "2026-12-01T18:01:00.067+08:00",
   "latestVideo": {
     "videoId": "SVZoXGw9-BU",
     "title": "Keep the Change",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.69
   },
   "allVideoIds": [
+    {
+      "videoId": "kd78lDyNSV4",
+      "title": "Keep the Change",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.67
+    },
     {
       "videoId": "SVZoXGw9-BU",
       "title": "Keep the Change",
