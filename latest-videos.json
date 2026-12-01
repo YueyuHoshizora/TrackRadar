@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:00:57.063+08:00",
+  "updatedAt": "2026-12-01T09:05:54.013+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -304,15 +304,15 @@
       "channelId": "UCfHGjnH3G-Gwjh9kj281FZQ",
       "channelTitle": "Savage Canary Nova ",
       "latestVideo": {
-        "videoId": "eiH1JfcJqQ4",
-        "title": "「月光能照亮長街，卻未必能照透人心。」｜影渡町傳說 — 月有盲處｜Original Song ｜ Savage Canary Nova",
-        "url": "https://www.youtube.com/watch?v=eiH1JfcJqQ4",
-        "thumbnail": "https://i.ytimg.com/vi/eiH1JfcJqQ4/maxresdefault.jpg",
-        "durationSeconds": 310,
-        "publishedAt": "2026-12-01T00:00:27.000+08:00",
-        "fetchedAt": "2026-12-01T02:35:46.671+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.49
+        "videoId": "iHVCWDP7lyA",
+        "title": "影渡町異聞VI : 黑笠藏月 旋律珍藏版  Savage Canary Nova",
+        "url": "https://www.youtube.com/watch?v=iHVCWDP7lyA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/iHVCWDP7lyA/maxresdefault.webp",
+        "durationSeconds": 394,
+        "publishedAt": "2026-11-25T21:28:28.000+08:00",
+        "fetchedAt": "2026-12-01T09:05:44.168+08:00",
+        "genre": "動漫/ACG",
+        "genreConfidence": 0.35
       }
     },
     {
