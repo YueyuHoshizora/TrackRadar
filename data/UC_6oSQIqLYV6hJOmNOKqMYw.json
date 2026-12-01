@@ -1,7 +1,7 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-11-27T15:01:07.009+08:00",
+  "lastUpdated": "2026-12-01T11:30:44.839+08:00",
   "latestVideo": {
     "videoId": "REeeyIaTHuE",
     "title": "《不捨的愛》｜有些人，明明已經離開了，心卻始終放不下｜催淚女聲情歌｜2026 華語流行情歌｜EIRYN",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "Q1SGBmdE9TU",
+      "title": "《如果還有如果》｜如果當初沒有放手，我們現在會不會還在一起？｜華語流行情歌・失戀必聽・催淚抒情歌曲",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "REeeyIaTHuE",
       "title": "《不捨的愛》｜有些人，明明已經離開了，心卻始終放不下｜催淚女聲情歌｜2026 華語流行情歌｜EIRYN",
