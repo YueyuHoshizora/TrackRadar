@@ -1,7 +1,7 @@
 {
   "channelId": "UCO8HFoUmglawehAj2u8j7AA",
   "channelTitle": "玥小岑Yueh-tsen",
-  "lastUpdated": "2026-11-28T20:10:14.941+08:00",
+  "lastUpdated": "2026-12-01T13:20:53.654+08:00",
   "latestVideo": {
     "videoId": "wHpln0_rElQ",
     "title": "【特別版】玥小岑鋼琴演奏畫面｜原創音樂合作《你ㄧ開口》Vicky #鋼琴演奏 #心動旋律 #浪漫情歌 #雙人默契 #甜蜜告白",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.91
   },
   "allVideoIds": [
+    {
+      "videoId": "hfbexhMnRoo",
+      "title": "【原聲版】玥小岑本人原聲唱一首歌#華語抒情 #華語經典 #本人原聲 #原創圖片 #原創設計",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.98
+    },
     {
       "videoId": "wHpln0_rElQ",
       "title": "【特別版】玥小岑鋼琴演奏畫面｜原創音樂合作《你ㄧ開口》Vicky #鋼琴演奏 #心動旋律 #浪漫情歌 #雙人默契 #甜蜜告白",
