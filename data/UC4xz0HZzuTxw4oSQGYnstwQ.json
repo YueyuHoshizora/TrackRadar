@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-01T09:25:52.865+08:00",
+  "lastUpdated": "2026-12-01T10:00:54.892+08:00",
   "latestVideo": {
     "videoId": "sePnPZQG4Mw",
     "title": "Dead Channel, Dance",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.37
   },
   "allVideoIds": [
+    {
+      "videoId": "SVZoXGw9-BU",
+      "title": "Keep the Change",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.65
+    },
     {
       "videoId": "r6xC_k2Oc6g",
       "title": "Dead Channel, Dance",
