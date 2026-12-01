@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-02T06:10:48.054+08:00",
+  "updatedAt": "2026-12-02T06:15:44.517+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "35N-0MysZIc",
-        "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=35N-0MysZIc",
-        "thumbnail": "https://i.ytimg.com/vi/35N-0MysZIc/maxresdefault.jpg",
-        "durationSeconds": 217,
-        "publishedAt": "2026-12-01T17:30:03.000+08:00",
-        "fetchedAt": "2026-12-01T20:15:29.168+08:00",
+        "videoId": "TvHH_QOrWCQ",
+        "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=TvHH_QOrWCQ",
+        "thumbnail": "https://i.ytimg.com/vi/TvHH_QOrWCQ/maxresdefault.jpg",
+        "durationSeconds": 269,
+        "publishedAt": "2026-12-02T05:30:10.000+08:00",
+        "fetchedAt": "2026-12-02T06:15:29.090+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.69
+        "genreConfidence": 0.74
       }
     },
     {
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K7DOcC1QEsU",
-        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
-        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
-        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CPyhvNgGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLCIel99RmV3qJcg_7v_NDyariWrZw",
-        "durationSeconds": 239,
-        "publishedAt": "2026-11-24T01:10:47.000+08:00",
-        "fetchedAt": "2026-12-02T02:25:31.690+08:00",
+        "videoId": "YTXEaaw9Nbw",
+        "title": "🔥《一起回家》｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影COME HOME TOGETHER｜Tomorrow Frontier 2147｜Original Cinematic",
+        "url": "https://www.youtube.com/watch?v=YTXEaaw9Nbw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/YTXEaaw9Nbw/maxresdefault.webp",
+        "durationSeconds": 297,
+        "publishedAt": "2026-11-12T20:07:52.000+08:00",
+        "fetchedAt": "2026-12-02T06:15:30.954+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.36
+        "genreConfidence": 0.38
       }
     },
     {
@@ -589,15 +589,15 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "lWxRdiuTdwA",
-        "title": "等敲磚 🧱｜寫給等都更的你的歌｜溫暖 療癒｜ AI 原創歌 MV 🎬珈珈漫劇院工具製作（測試中）",
-        "url": "https://www.youtube.com/watch?v=lWxRdiuTdwA",
-        "thumbnail": "https://i.ytimg.com/vi/lWxRdiuTdwA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUChEMA8=&rs=AOn4CLChjshf4qOtCvSRj7CHUIGer26AuA",
-        "durationSeconds": 221,
-        "publishedAt": "2026-12-02T02:51:13.000+08:00",
-        "fetchedAt": "2026-12-02T02:55:41.276+08:00",
+        "videoId": "vz0IN0-tSzA",
+        "title": "🍰🧋《偷吃》🙏感恩CW群夢遊大大出借模特兒💓｜偷吃一次就好「最後一口」說了第九十九次😂｜AI 搞笑情歌",
+        "url": "https://www.youtube.com/watch?v=vz0IN0-tSzA",
+        "thumbnail": "https://i.ytimg.com/vi/vz0IN0-tSzA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-BIACgAqKAgwIABABGGUgTyhKMA8=&rs=AOn4CLAC_qRZLI-RSNXLsfjFAXnUiLwnOQ",
+        "durationSeconds": 203,
+        "publishedAt": "2026-12-02T04:35:36.000+08:00",
+        "fetchedAt": "2026-12-02T06:15:40.988+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.79
+        "genreConfidence": 0.43
       }
     }
   ]
