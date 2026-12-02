@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-02T14:15:39.621+08:00",
+  "lastUpdated": "2026-12-02T22:15:43.144+08:00",
   "latestVideo": {
     "videoId": "zsHCeGVRxWs",
     "title": "【霧月詞】妳愛上她，我還跟著妳笑《and i》｜霧月 Xiaoloulou【Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.46
   },
   "allVideoIds": [
+    {
+      "videoId": "QfqjqhH2wIo",
+      "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.75
+    },
     {
       "videoId": "zsHCeGVRxWs",
       "title": "【霧月詞】妳愛上她，我還跟著妳笑《and i》｜霧月 Xiaoloulou【Lyric Video】",
@@ -1963,12 +1969,6 @@
       "title": "《雨下，我們散落》霧月 Xiaoloulou｜在愛與痛之間，雨為我們落下。  #霧月詞",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.87
-    },
-    {
-      "videoId": "Zl6WN-e5szs",
-      "title": "《寂靜墜成雨》每一滴，都像妳的聲音...｜雨天專屬 傷感原創｜霧月 Xiaoloulou｜當妳離去，天空替我說。 #霧月詞",
-      "genre": "抒情/情歌 Ballad",
-      "genreConfidence": 0.98
     },
     {
       "videoId": "jFf84_Hyv3Q",
