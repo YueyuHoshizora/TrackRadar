@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:00:44.648+08:00",
+  "updatedAt": "2026-12-02T12:05:43.414+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -274,13 +274,13 @@
       "channelId": "UCP7vt7hh_7k9iSk1cNu9DsQ",
       "channelTitle": "洛陽-Luo Sequence ",
       "latestVideo": {
-        "videoId": "6xegiAom5XI",
-        "title": "古風情歌《狐仙》｜不求成仙，願與你白首",
-        "url": "https://www.youtube.com/watch?v=6xegiAom5XI",
-        "thumbnail": "https://i.ytimg.com/vi_webp/6xegiAom5XI/maxresdefault.webp",
-        "durationSeconds": 240,
-        "publishedAt": "2026-11-25T12:12:23.000+08:00",
-        "fetchedAt": "2026-11-25T12:15:15.163+08:00",
+        "videoId": "4g1nZ0Vg_v0",
+        "title": "《長門賦》改編｜長門宮·月鎖相思｜陳皇后對漢武帝的思念",
+        "url": "https://www.youtube.com/watch?v=4g1nZ0Vg_v0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/4g1nZ0Vg_v0/maxresdefault.webp",
+        "durationSeconds": 213,
+        "publishedAt": "2026-12-02T12:03:11.000+08:00",
+        "fetchedAt": "2026-12-02T12:05:34.902+08:00",
         "genre": "古風/國風 Chinese Style",
         "genreConfidence": 1
       }
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "NsUIfSCTBUM",
-        "title": "【霧月詞】願你再遇見誰，比我更愛你《Maybe Someday》雙語版｜深夜爵士R&B｜Xiaoloulou【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=NsUIfSCTBUM",
-        "thumbnail": "https://i.ytimg.com/vi/NsUIfSCTBUM/maxresdefault.jpg?v=6b0bfac7",
-        "durationSeconds": 305,
-        "publishedAt": "2026-11-30T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-02T02:25:37.235+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 0.59
+        "videoId": "zsHCeGVRxWs",
+        "title": "【霧月詞】妳愛上她，我還跟著妳笑《and i》｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=zsHCeGVRxWs",
+        "thumbnail": "https://i.ytimg.com/vi_webp/zsHCeGVRxWs/maxresdefault.webp?v=6b0f2c42",
+        "durationSeconds": 199,
+        "publishedAt": "2026-12-02T12:00:08.000+08:00",
+        "fetchedAt": "2026-12-02T12:05:37.630+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.46
       }
     },
     {
