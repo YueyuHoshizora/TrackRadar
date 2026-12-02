@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-03T05:25:41.630+08:00",
+  "updatedAt": "2026-12-03T05:30:44.425+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "r7yY4MBDUJk",
-        "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=r7yY4MBDUJk",
-        "thumbnail": "https://i.ytimg.com/vi/r7yY4MBDUJk/maxresdefault.jpg",
-        "durationSeconds": 186,
-        "publishedAt": "2026-12-02T17:30:09.000+08:00",
-        "fetchedAt": "2026-12-02T17:30:29.373+08:00",
+        "videoId": "-zET8uMw7IA",
+        "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=-zET8uMw7IA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/-zET8uMw7IA/maxresdefault.webp",
+        "durationSeconds": 204,
+        "publishedAt": "2026-12-03T05:30:05.000+08:00",
+        "fetchedAt": "2026-12-03T05:30:29.513+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.84
+        "genreConfidence": 0.76
       }
     },
     {
