@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:40:44.556+08:00",
+  "updatedAt": "2026-12-02T08:45:47.314+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "IPPR6SEJCXY",
-        "title": "台語大帝國｜Aurora 葵《阿嬤，你敢有聽見》｜你忘了我，我卻一輩子記得你｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=IPPR6SEJCXY",
-        "thumbnail": "https://i.ytimg.com/vi/IPPR6SEJCXY/maxresdefault.jpg",
+        "videoId": "LY7uBddqZfE",
+        "title": "台語大帝國｜懷舊台語金曲系列《阿母寄來的衫》｜一針一線攏是情意｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=LY7uBddqZfE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/LY7uBddqZfE/maxresdefault.webp",
         "durationSeconds": 226,
-        "publishedAt": "2026-12-01T15:45:38.000+08:00",
-        "fetchedAt": "2026-12-01T20:15:32.106+08:00",
+        "publishedAt": "2026-12-02T08:44:07.000+08:00",
+        "fetchedAt": "2026-12-02T08:45:32.659+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.8
+        "genreConfidence": 0.78
       }
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria艾莉亞",
+      "channelTitle": "Aria",
       "latestVideo": {
         "videoId": "1GnVEVfsJRQ",
         "title": "各取所需，誰也別假裝委屈｜《平替關係》Aria艾莉亞 Official Lyric Video",
