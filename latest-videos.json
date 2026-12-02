@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:10:42.632+08:00",
+  "updatedAt": "2026-12-02T18:15:44.158+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -184,15 +184,15 @@
       "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
       "channelTitle": "ChillVibes",
       "latestVideo": {
-        "videoId": "XMKI2yMlYN4",
-        "title": "餘溫未散｜不是把你忘記，只是輪到我照顧自己【華語抒情 R&B｜Official Music Video】｜深夜・回憶・療癒",
-        "url": "https://www.youtube.com/watch?v=XMKI2yMlYN4",
-        "thumbnail": "https://i.ytimg.com/vi_webp/XMKI2yMlYN4/maxresdefault.webp",
-        "durationSeconds": 225,
-        "publishedAt": "2026-12-01T21:00:25.000+08:00",
-        "fetchedAt": "2026-12-02T13:25:32.562+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 0.89
+        "videoId": "dnAfcy0LvTw",
+        "title": "你教我的，都還在｜如果時間能倒流，我還是會牽著你的手【華語抒情 × Chill Pop｜Official Music Video】｜深夜・思念・療癒",
+        "url": "https://www.youtube.com/watch?v=dnAfcy0LvTw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/dnAfcy0LvTw/maxresdefault.webp",
+        "durationSeconds": 202,
+        "publishedAt": "2026-11-24T21:00:32.000+08:00",
+        "fetchedAt": "2026-12-02T18:15:32.534+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.92
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "SVZoXGw9-BU",
-        "title": "Keep the Change",
-        "url": "https://www.youtube.com/watch?v=SVZoXGw9-BU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/SVZoXGw9-BU/maxresdefault.webp",
-        "durationSeconds": 124,
-        "publishedAt": "2026-12-01T10:00:08.000+08:00",
-        "fetchedAt": "2026-12-02T17:25:41.521+08:00",
+        "videoId": "9gMPkf-QN44",
+        "title": "Keep Both Receipts",
+        "url": "https://www.youtube.com/watch?v=9gMPkf-QN44",
+        "thumbnail": "https://i.ytimg.com/vi/9gMPkf-QN44/maxresdefault.jpg",
+        "durationSeconds": 162,
+        "publishedAt": "2026-11-27T10:55:40.000+08:00",
+        "fetchedAt": "2026-12-02T18:15:41.544+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.67
+        "genreConfidence": 0.71
       }
     },
     {
