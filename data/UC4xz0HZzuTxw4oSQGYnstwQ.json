@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-02T02:25:41.942+08:00",
+  "lastUpdated": "2026-12-02T16:25:43.530+08:00",
   "latestVideo": {
     "videoId": "SVZoXGw9-BU",
     "title": "Keep the Change",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.69
   },
   "allVideoIds": [
+    {
+      "videoId": "GTJvFx4SLKg",
+      "title": "Did That Corgi Really Make That Shot? 🐶🏀 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.94
+    },
     {
       "videoId": "kd78lDyNSV4",
       "title": "Keep the Change",
