@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04T00:15:56.392+08:00",
+  "updatedAt": "2026-12-04T00:20:55.532+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "vlAF6iC8UDE",
-        "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=vlAF6iC8UDE",
-        "thumbnail": "https://i.ytimg.com/vi/vlAF6iC8UDE/maxresdefault.jpg",
-        "durationSeconds": 284,
-        "publishedAt": "2026-12-01T05:30:29.000+08:00",
-        "fetchedAt": "2026-12-04T00:05:31.468+08:00",
+        "videoId": "w4p1ftk8t9Q",
+        "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=w4p1ftk8t9Q",
+        "thumbnail": "https://i.ytimg.com/vi/w4p1ftk8t9Q/maxresdefault.jpg",
+        "durationSeconds": 236,
+        "publishedAt": "2026-12-03T17:30:34.000+08:00",
+        "fetchedAt": "2026-12-04T00:20:30.542+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.58
+        "genreConfidence": 0.51
       }
     },
     {
