@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:25:52.002+08:00",
+  "updatedAt": "2026-12-03T16:30:54.267+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "3UHj6WFAZCM",
-        "title": "台語大帝國｜《唱歌的人》｜80年代懷舊台語金曲・唱盡歌者的心聲｜｜台上唱給別人聽，台下卻只剩自己｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=3UHj6WFAZCM",
-        "thumbnail": "https://i.ytimg.com/vi/3UHj6WFAZCM/maxresdefault.jpg",
-        "durationSeconds": 211,
-        "publishedAt": "2026-12-03T08:43:06.000+08:00",
-        "fetchedAt": "2026-12-03T10:15:33.647+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.67
+        "videoId": "iF3YynsIo-g",
+        "title": "台語大帝國｜Asher 凜《徛咧轉去》｜就算一路站著，也要返鄉投票｜選前之夜的台語民謠搖滾｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=iF3YynsIo-g",
+        "thumbnail": "https://i.ytimg.com/vi/iF3YynsIo-g/maxresdefault.jpg",
+        "durationSeconds": 254,
+        "publishedAt": "2026-11-27T09:12:19.000+08:00",
+        "fetchedAt": "2026-12-03T16:30:36.473+08:00",
+        "genre": "搖滾 Rock",
+        "genreConfidence": 0.87
       }
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria",
+      "channelTitle": "Aria艾莉亞",
       "latestVideo": {
         "videoId": "1GnVEVfsJRQ",
         "title": "各取所需，誰也別假裝委屈｜《平替關係》Aria艾莉亞 Official Lyric Video",
