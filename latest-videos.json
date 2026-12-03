@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:10:43.308+08:00",
+  "updatedAt": "2026-12-03T08:15:42.308+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "NbzwFANeiFk",
-        "title": "縱使一切化作塵泥 執念依舊不肯遠飛🥀｜原創暗黑系廣東歌《紫瓣沉石》MV🎧｜Violet紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=NbzwFANeiFk",
-        "thumbnail": "https://i.ytimg.com/vi/NbzwFANeiFk/maxresdefault.jpg",
-        "durationSeconds": 257,
-        "publishedAt": "2026-11-27T08:20:19.000+08:00",
-        "fetchedAt": "2026-12-02T18:25:41.420+08:00",
+        "videoId": "TjBrgFMBwAo",
+        "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=TjBrgFMBwAo",
+        "thumbnail": "https://i.ytimg.com/vi/TjBrgFMBwAo/maxresdefault.jpg",
+        "durationSeconds": 299,
+        "publishedAt": "2026-12-03T07:23:25.000+08:00",
+        "fetchedAt": "2026-12-03T08:15:39.771+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.35
+        "genreConfidence": 0.64
       }
     },
     {
