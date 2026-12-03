@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:25:52.943+08:00",
+  "updatedAt": "2026-12-03T22:30:56.721+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -364,15 +364,15 @@
       "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
       "channelTitle": "迷路的宇宙人",
       "latestVideo": {
-        "videoId": "eThegsgcWkE",
-        "title": "像從沒被愛｜迷宇 Lost Alien《等你一句話》Official Video",
-        "url": "https://www.youtube.com/watch?v=eThegsgcWkE",
-        "thumbnail": "https://i.ytimg.com/vi/eThegsgcWkE/maxresdefault.jpg",
-        "durationSeconds": 230,
-        "publishedAt": "2026-11-08T18:14:45.000+08:00",
-        "fetchedAt": "2026-11-08T18:15:40.201+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.69
+        "videoId": "KManuWoTYJA",
+        "title": "尬電天尊、用電無量、冷氣一開、電錶起乩｜迷宇 Lost Alien《尬電天尊》Official Lyric Video",
+        "url": "https://www.youtube.com/watch?v=KManuWoTYJA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/KManuWoTYJA/maxresdefault.webp",
+        "durationSeconds": 201,
+        "publishedAt": "2026-07-02T17:23:13.000+08:00",
+        "fetchedAt": "2026-12-03T22:30:44.721+08:00",
+        "genre": "獨立音樂 Indie",
+        "genreConfidence": 0.32
       }
     },
     {
