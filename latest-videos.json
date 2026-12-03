@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:05:53.683+08:00",
+  "updatedAt": "2026-12-03T20:10:53.116+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "1NCrf4Ny2Jc",
-        "title": "「我是捨不得妳走。」《我們的邊緣》｜雙女主百合｜原創 GL 微電影・霧月 Xiaoloulou",
-        "url": "https://www.youtube.com/watch?v=1NCrf4Ny2Jc",
-        "thumbnail": "https://i.ytimg.com/vi_webp/1NCrf4Ny2Jc/maxresdefault.webp?v=6b08227d",
-        "durationSeconds": 230,
-        "publishedAt": "2026-11-27T12:00:07.000+08:00",
-        "fetchedAt": "2026-12-03T10:15:39.251+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.78
+        "videoId": "k7MShvN_Ydc",
+        "title": "【霧月詞。問】未得見一面，卻已別一生｜古風抒情｜Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=k7MShvN_Ydc",
+        "thumbnail": "https://i.ytimg.com/vi_webp/k7MShvN_Ydc/maxresdefault.webp?v=6b0b7806",
+        "durationSeconds": 226,
+        "publishedAt": "2026-11-29T12:00:06.000+08:00",
+        "fetchedAt": "2026-12-03T20:10:43.755+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 1
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "W2lOA8YIadA",
-        "title": "我哭著微笑(玥小岑Yueh-tsen)#華語流行 #華語抒情 #催淚情歌 #心碎女聲 #悲傷抒情 #華語流行音樂 #失戀必聽 #失戀抒情 #心碎治癒",
-        "url": "https://www.youtube.com/watch?v=W2lOA8YIadA",
-        "thumbnail": "https://i.ytimg.com/vi/W2lOA8YIadA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGEUgTyhlMA8=&rs=AOn4CLDljvJspFnzxtiGqBQiNkXNn1jMgQ",
-        "durationSeconds": 90,
-        "publishedAt": "2026-11-25T20:10:09.000+08:00",
-        "fetchedAt": "2026-12-03T10:15:41.091+08:00",
+        "videoId": "6Su0ihC83Tg",
+        "title": "【完整版】我哭著微笑(玥小岑Yueh-tsen)｜無聲的崩潰只有自己聽到 #華語流行 #華語抒情 #催淚情歌 #心碎女聲 #悲傷抒情 #華語流行音樂 #失戀必聽 #失戀抒情 #心碎治癒",
+        "url": "https://www.youtube.com/watch?v=6Su0ihC83Tg",
+        "thumbnail": "https://i.ytimg.com/vi/6Su0ihC83Tg/maxresdefault.jpg?v=6b0639d3",
+        "durationSeconds": 249,
+        "publishedAt": "2026-11-25T19:30:06.000+08:00",
+        "fetchedAt": "2026-12-03T20:10:47.889+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "genreConfidence": 1
       }
     },
     {
