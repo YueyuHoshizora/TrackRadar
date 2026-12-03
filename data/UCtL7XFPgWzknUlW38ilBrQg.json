@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-03T20:10:47.105+08:00",
+  "lastUpdated": "2026-12-03T21:05:49.830+08:00",
   "latestVideo": {
     "videoId": "k7MShvN_Ydc",
     "title": "【霧月詞。問】未得見一面，卻已別一生｜古風抒情｜Xiaoloulou【Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "tX3BXjgMdjY",
+      "title": "【霧月詞】妳和我在一起，卻不如妳在心裡《倦鳥》｜新國風傷感抒情｜霧月 Xiaoloulou【Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.98
+    },
     {
       "videoId": "QfqjqhH2wIo",
       "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
