@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04T06:30:47.413+08:00",
+  "updatedAt": "2026-12-04T06:35:49.369+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "w4p1ftk8t9Q",
-        "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=w4p1ftk8t9Q",
-        "thumbnail": "https://i.ytimg.com/vi/w4p1ftk8t9Q/maxresdefault.jpg",
-        "durationSeconds": 236,
-        "publishedAt": "2026-12-03T17:30:34.000+08:00",
-        "fetchedAt": "2026-12-04T00:20:30.542+08:00",
+        "videoId": "DIkMD9RCGco",
+        "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=DIkMD9RCGco",
+        "thumbnail": "https://i.ytimg.com/vi_webp/DIkMD9RCGco/maxresdefault.webp",
+        "durationSeconds": 212,
+        "publishedAt": "2026-12-04T05:30:02.000+08:00",
+        "fetchedAt": "2026-12-04T06:35:30.405+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.51
+        "genreConfidence": 0.97
       }
     },
     {
@@ -184,15 +184,15 @@
       "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
       "channelTitle": "ChillVibes",
       "latestVideo": {
-        "videoId": "cihYwKDXQcE",
-        "title": "先去看海｜今天想不通的，明天再說【華語 Indie Pop × 輕搖滾｜Official Music Video】｜下班・兜風・釋放壓力",
-        "url": "https://www.youtube.com/watch?v=cihYwKDXQcE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/cihYwKDXQcE/maxresdefault.webp",
-        "durationSeconds": 206,
-        "publishedAt": "2026-11-20T21:00:06.000+08:00",
-        "fetchedAt": "2026-12-04T03:15:36.057+08:00",
-        "genre": "獨立音樂 Indie",
-        "genreConfidence": 0.98
+        "videoId": "XMKI2yMlYN4",
+        "title": "餘溫未散｜不是把你忘記，只是輪到我照顧自己【華語抒情 R&B｜Official Music Video】｜深夜・回憶・療癒",
+        "url": "https://www.youtube.com/watch?v=XMKI2yMlYN4",
+        "thumbnail": "https://i.ytimg.com/vi_webp/XMKI2yMlYN4/maxresdefault.webp",
+        "durationSeconds": 225,
+        "publishedAt": "2026-12-01T21:00:25.000+08:00",
+        "fetchedAt": "2026-12-04T06:35:34.378+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.86
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "HAWA6mv3l4U",
+        "videoId": "SVZoXGw9-BU",
         "title": "Keep the Change",
-        "url": "https://www.youtube.com/watch?v=HAWA6mv3l4U",
-        "thumbnail": "https://i.ytimg.com/vi/HAWA6mv3l4U/maxresdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=SVZoXGw9-BU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/SVZoXGw9-BU/maxresdefault.webp",
         "durationSeconds": 124,
-        "publishedAt": "2026-11-27T10:53:33.000+08:00",
-        "fetchedAt": "2026-12-04T04:00:49.863+08:00",
+        "publishedAt": "2026-12-01T10:00:08.000+08:00",
+        "fetchedAt": "2026-12-04T06:35:45.630+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.66
+        "genreConfidence": 0.69
       }
     },
     {
