@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:55:49.247+08:00",
+  "updatedAt": "2026-12-04T15:00:51.024+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "D1cFbspjxwE",
-        "title": "空音 x 橙雨「スワイプしないで」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=D1cFbspjxwE",
-        "thumbnail": "https://i.ytimg.com/vi/D1cFbspjxwE/maxresdefault.jpg",
-        "durationSeconds": 202,
-        "publishedAt": "2026-12-02T10:33:21.000+08:00",
-        "fetchedAt": "2026-12-02T10:35:39.604+08:00",
+        "videoId": "APIJbAACiVE",
+        "title": "空音「借你一筆♡寫成雙」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=APIJbAACiVE",
+        "thumbnail": "https://i.ytimg.com/vi/APIJbAACiVE/maxresdefault.jpg",
+        "durationSeconds": 300,
+        "publishedAt": "2026-11-14T12:33:40.000+08:00",
+        "fetchedAt": "2026-12-04T15:00:47.056+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.42
+        "genreConfidence": 0.38
       }
     },
     {
