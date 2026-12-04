@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:15:54.431+08:00",
+  "updatedAt": "2026-12-05T00:20:52.030+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "YTXEaaw9Nbw",
-        "title": "🔥《一起回家》｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影COME HOME TOGETHER｜Tomorrow Frontier 2147｜Original Cinematic",
-        "url": "https://www.youtube.com/watch?v=YTXEaaw9Nbw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/YTXEaaw9Nbw/maxresdefault.webp",
-        "durationSeconds": 297,
-        "publishedAt": "2026-11-12T20:07:52.000+08:00",
-        "fetchedAt": "2026-12-04T19:05:34.121+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.41
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」原來我的深情/對你而言只是遊戲/留下的/只有我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLAONxkh-HYkvgNU-ge3XKhapg69_A",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-05T00:20:33.448+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.93
       }
     },
     {
