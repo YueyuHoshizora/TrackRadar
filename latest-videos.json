@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:00:56.029+08:00",
+  "updatedAt": "2026-12-04T23:05:58.337+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -80,15 +80,15 @@
       "channelId": "UCa_pscMvUHKyWOSyRPocS9g",
       "channelTitle": "予棠 Lumiora",
       "latestVideo": {
-        "videoId": "5PXB_rPaibM",
-        "title": "《死神請假中》｜死神罷工了！她撿到鐮刀就得上班【萬聖節奇幻・Official MV】",
-        "url": "https://www.youtube.com/watch?v=5PXB_rPaibM",
-        "thumbnail": "https://i.ytimg.com/vi/5PXB_rPaibM/maxresdefault.jpg",
-        "durationSeconds": 244,
-        "publishedAt": "2026-10-23T09:06:33.000+08:00",
-        "fetchedAt": "2026-12-04T21:10:32.404+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.47
+        "videoId": "ByFZisX39aE",
+        "title": "《嫁金釵》｜替千金出嫁的貧女，原來她才是真千金【古風歌曲・真假千金・Official MV】",
+        "url": "https://www.youtube.com/watch?v=ByFZisX39aE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/ByFZisX39aE/maxresdefault.webp",
+        "durationSeconds": 218,
+        "publishedAt": "2026-10-30T10:48:33.000+08:00",
+        "fetchedAt": "2026-12-04T23:05:32.418+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 1
       }
     },
     {
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "IPPR6SEJCXY",
-        "title": "台語大帝國｜Aurora 葵《阿嬤，你敢有聽見》｜你忘了我，我卻一輩子記得你｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=IPPR6SEJCXY",
-        "thumbnail": "https://i.ytimg.com/vi/IPPR6SEJCXY/maxresdefault.jpg",
-        "durationSeconds": 226,
-        "publishedAt": "2026-12-01T15:45:38.000+08:00",
-        "fetchedAt": "2026-12-04T20:00:36.911+08:00",
+        "videoId": "3UHj6WFAZCM",
+        "title": "台語大帝國｜《唱歌的人》｜80年代懷舊台語金曲・唱盡歌者的心聲｜｜台上唱給別人聽，台下卻只剩自己｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=3UHj6WFAZCM",
+        "thumbnail": "https://i.ytimg.com/vi/3UHj6WFAZCM/maxresdefault.jpg",
+        "durationSeconds": 211,
+        "publishedAt": "2026-12-03T08:43:06.000+08:00",
+        "fetchedAt": "2026-12-04T23:05:36.132+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.82
+        "genreConfidence": 0.61
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "sFwUArpYzrE",
-        "title": "나만의 한 시간",
-        "url": "https://www.youtube.com/watch?v=sFwUArpYzrE",
-        "thumbnail": "https://i.ytimg.com/vi/sFwUArpYzrE/maxresdefault.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-04T17:00:04.000+08:00",
-        "fetchedAt": "2026-12-04T21:55:50.067+08:00",
+        "videoId": "SVZoXGw9-BU",
+        "title": "Keep the Change",
+        "url": "https://www.youtube.com/watch?v=SVZoXGw9-BU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/SVZoXGw9-BU/maxresdefault.webp",
+        "durationSeconds": 124,
+        "publishedAt": "2026-12-01T10:00:08.000+08:00",
+        "fetchedAt": "2026-12-04T23:05:50.793+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.77
+        "genreConfidence": 0.68
       }
     },
     {
