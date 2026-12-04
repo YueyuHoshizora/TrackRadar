@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:10:54.776+08:00",
+  "updatedAt": "2026-12-05T02:16:24.059+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "_g4J9N3x2AI",
-        "title": "台語大帝國｜李多娜《會使？袂使？》｜台語電音舞曲 Tech House｜姊姊的台語電音誘惑｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=_g4J9N3x2AI",
-        "thumbnail": "https://i.ytimg.com/vi_webp/_g4J9N3x2AI/maxresdefault.webp",
-        "durationSeconds": 210,
-        "publishedAt": "2026-12-02T15:45:19.000+08:00",
-        "fetchedAt": "2026-12-05T01:50:35.563+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 1
+        "videoId": "1QU1oVQkDjQ",
+        "title": "台語大帝國｜Aurora 葵《無人疼的心》｜台語失戀療癒情歌｜愛到忘了自己，才懂得疼惜自己｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=1QU1oVQkDjQ",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1QU1oVQkDjQ/maxresdefault.webp",
+        "durationSeconds": 245,
+        "publishedAt": "2026-12-04T16:45:22.000+08:00",
+        "fetchedAt": "2026-12-05T02:15:58.277+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.99
       }
     },
     {
@@ -184,15 +184,15 @@
       "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
       "channelTitle": "ChillVibes",
       "latestVideo": {
-        "videoId": "dnAfcy0LvTw",
-        "title": "你教我的，都還在｜如果時間能倒流，我還是會牽著你的手【華語抒情 × Chill Pop｜Official Music Video】｜深夜・思念・療癒",
-        "url": "https://www.youtube.com/watch?v=dnAfcy0LvTw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/dnAfcy0LvTw/maxresdefault.webp",
-        "durationSeconds": 202,
-        "publishedAt": "2026-11-24T21:00:32.000+08:00",
-        "fetchedAt": "2026-12-04T21:40:36.417+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.93
+        "videoId": "mJssV9t9PTo",
+        "title": "訊號收不到的地方｜今晚先不回答，讓自己安靜一下【華語電子 Chill Pop｜Official Music Video】｜兜風・獨處・放空",
+        "url": "https://www.youtube.com/watch?v=mJssV9t9PTo",
+        "thumbnail": "https://i.ytimg.com/vi_webp/mJssV9t9PTo/maxresdefault.webp",
+        "durationSeconds": 233,
+        "publishedAt": "2026-12-04T21:00:39.000+08:00",
+        "fetchedAt": "2026-12-05T02:15:59.732+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.95
       }
     },
     {
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "l6Ve3qjQaOQ",
-        "title": "《忘了怎麼愛》｜原來失去你以後，連幸福都變得陌生了… 💔｜EIRYN",
-        "url": "https://www.youtube.com/watch?v=l6Ve3qjQaOQ",
-        "thumbnail": "https://i.ytimg.com/vi/l6Ve3qjQaOQ/maxresdefault.jpg",
-        "durationSeconds": 238,
-        "publishedAt": "2026-11-06T10:30:37.000+08:00",
-        "fetchedAt": "2026-12-05T02:00:39.857+08:00",
+        "videoId": "UavCUsn3FOo",
+        "title": "《半熟人生》｜我們都在學著長大，有些辛苦只有自己知道 🥺｜療癒系華語抒情歌曲｜EIRYN",
+        "url": "https://www.youtube.com/watch?v=UavCUsn3FOo",
+        "thumbnail": "https://i.ytimg.com/vi/UavCUsn3FOo/maxresdefault.jpg",
+        "durationSeconds": 270,
+        "publishedAt": "2026-12-04T11:30:32.000+08:00",
+        "fetchedAt": "2026-12-05T02:16:00.109+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.98
+        "genreConfidence": 1
       }
     },
     {
@@ -484,15 +484,15 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "m17GLn9410s",
-        "title": "《最難解的謎》破解了所有案件，卻唯獨解不開你的心…🔍 達絲琪｜Jazz Rock 原創音樂【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=m17GLn9410s",
-        "thumbnail": "https://i.ytimg.com/vi/m17GLn9410s/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-11-26T19:00:16.000+08:00",
-        "fetchedAt": "2026-12-04T19:25:46.647+08:00",
-        "genre": "爵士 Jazz",
-        "genreConfidence": 0.53
+        "videoId": "gNPKVGp4l80",
+        "title": "《星空下的告別》我們曾並肩，如今走成平行線🎧達絲琪 × Sodamo｜Pop Rock 原創音樂【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=gNPKVGp4l80",
+        "thumbnail": "https://i.ytimg.com/vi/gNPKVGp4l80/maxresdefault.jpg?v=6b0833fc",
+        "durationSeconds": 213,
+        "publishedAt": "2026-11-30T20:00:06.000+08:00",
+        "fetchedAt": "2026-12-05T02:16:14.129+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.61
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "kFrRR5ZjTfU",
-        "title": "空音 x 橙雨「靜默深處」Official Music Video ｜可能是世界上第一首脈輪睡眠粵語音樂",
-        "url": "https://www.youtube.com/watch?v=kFrRR5ZjTfU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/kFrRR5ZjTfU/maxresdefault.webp",
-        "durationSeconds": 224,
-        "publishedAt": "2026-11-27T14:47:33.000+08:00",
-        "fetchedAt": "2026-12-05T01:55:49.358+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.42
+        "videoId": "6dDhPkv_1is",
+        "title": "空音 x 橙雨《失重的擁抱》｜23:40，兩個人赴同一個約｜粵語劇情 OFFICIAL MUSIC VIDEO",
+        "url": "https://www.youtube.com/watch?v=6dDhPkv_1is",
+        "thumbnail": "https://i.ytimg.com/vi/6dDhPkv_1is/maxresdefault.jpg",
+        "durationSeconds": 335,
+        "publishedAt": "2026-12-04T08:23:20.000+08:00",
+        "fetchedAt": "2026-12-05T02:16:14.312+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.6
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "sFwUArpYzrE",
-        "title": "나만의 한 시간",
-        "url": "https://www.youtube.com/watch?v=sFwUArpYzrE",
-        "thumbnail": "https://i.ytimg.com/vi/sFwUArpYzrE/maxresdefault.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-04T17:00:04.000+08:00",
-        "fetchedAt": "2026-12-05T00:10:49.805+08:00",
+        "videoId": "q7h8YrSNe-Y",
+        "title": "내일 얘긴 내일",
+        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
+        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
+        "durationSeconds": 172,
+        "publishedAt": "2026-12-04T17:00:19.000+08:00",
+        "fetchedAt": "2026-12-05T02:16:16.120+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.73
+        "genreConfidence": 0.67
       }
     },
     {
@@ -604,15 +604,15 @@
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
       "channelTitle": "夜霓裳",
       "latestVideo": {
-        "videoId": "KT92K1mdcwE",
-        "title": "【🌙夜霓裳 - 狐火 官方MV】拍掉手上的殘灰笑你太笨，轉過身卻嚥下那口灼心的血。古風R&B原創 【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=KT92K1mdcwE",
-        "thumbnail": "https://i.ytimg.com/vi/KT92K1mdcwE/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-11-18T12:30:23.000+08:00",
-        "fetchedAt": "2026-12-05T00:55:51.798+08:00",
+        "videoId": "awyjs0WwMyg",
+        "title": "【🌙夜霓裳 - 月下辭】碎丹渡你只為算清舊帳，本夜兔從不稀罕施捨的溫柔｜中華風R&B原創 【Official Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=awyjs0WwMyg",
+        "thumbnail": "https://i.ytimg.com/vi/awyjs0WwMyg/maxresdefault.jpg",
+        "durationSeconds": 241,
+        "publishedAt": "2026-12-04T16:30:18.000+08:00",
+        "fetchedAt": "2026-12-05T02:16:16.861+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.91
+        "genreConfidence": 0.48
       }
     }
   ]
