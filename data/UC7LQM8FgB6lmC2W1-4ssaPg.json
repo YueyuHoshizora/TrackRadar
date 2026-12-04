@@ -1,7 +1,7 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-04T21:40:54.384+08:00",
+  "lastUpdated": "2026-12-04T21:45:55.464+08:00",
   "latestVideo": null,
   "allVideoIds": [
     {
@@ -246,43 +246,63 @@
     },
     {
       "videoId": "-33PcB1weQM",
-      "title": "【古風R&B - 月下斧聲長】以為是無期的苦刑，原來桂樹倒下的那刻才是死局。🌙夜霓裳 【動態歌詞】"
+      "title": "【古風R&B - 月下斧聲長】以為是無期的苦刑，原來桂樹倒下的那刻才是死局。🌙夜霓裳 【動態歌詞】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.72
     },
     {
       "videoId": "pEYrkLlsF8Y",
-      "title": "【古風R&B - 更不盡】我把這一更還你，百年夠不夠自己慢慢等？🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 更不盡】我把這一更還你，百年夠不夠自己慢慢等？🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.86
     },
     {
       "videoId": "MqIcVenQbqg",
-      "title": "【🌙夜霓裳 - 御鬼行】你們走你們的百鬼夜行，但這領頭的轎子，本夜兔坐定了！東方R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 御鬼行】你們走你們的百鬼夜行，但這領頭的轎子，本夜兔坐定了！東方R&B原創 【Official Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.87
     },
     {
       "videoId": "tGe9hx7l0As",
-      "title": "【🌙夜霓裳 - 鬼門開】世人求陰陽重逢，我守著一盞永遠不會有人赴約的空燈。｜東方R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 鬼門開】世人求陰陽重逢，我守著一盞永遠不會有人赴約的空燈。｜東方R&B原創 【Official Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.93
     },
     {
       "videoId": "J4SK96kGRyQ",
-      "title": "【🌙夜霓裳 - 騙天明】滿樹繁花不過一場荒唐執念，天明後連痛都顯得多餘。｜古風流行原創 【動態歌詞】"
+      "title": "【🌙夜霓裳 - 騙天明】滿樹繁花不過一場荒唐執念，天明後連痛都顯得多餘。｜古風流行原創 【動態歌詞】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "weO_scDDHTA",
-      "title": "【新國風 - 滄海還年】那些借來的繁華歲月，終究要隨潮水還給人間。🌙夜霓裳 【動態歌詞】"
+      "title": "【新國風 - 滄海還年】那些借來的繁華歲月，終究要隨潮水還給人間。🌙夜霓裳 【動態歌詞】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "EiXT8HAU148",
-      "title": "【新國風 - 紅綾鬧海】千年傳唱的抽龍筋，原來只是海上一場順水推舟的鬧劇。🌙夜霓裳【Official Lyric Video】"
+      "title": "【新國風 - 紅綾鬧海】千年傳唱的抽龍筋，原來只是海上一場順水推舟的鬧劇。🌙夜霓裳【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "hcv9gmisubo",
-      "title": "《夜霓裳🐰Playlist 縛夢成陣》- 執念畫陣，痴妄成縛，既然世人不願醒，本夜兔便陪你們大夢一場。✨｜原創中國風合輯"
+      "title": "《夜霓裳🐰Playlist 縛夢成陣》- 執念畫陣，痴妄成縛，既然世人不願醒，本夜兔便陪你們大夢一場。✨｜原創中國風合輯",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "Rkpn-ZnllNA",
-      "title": "【古風R&B - 山未移】本夜兔沒移山，只嫌那壺酒來得太慢🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 山未移】本夜兔沒移山，只嫌那壺酒來得太慢🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.84
     },
     {
       "videoId": "_xUl_yPBcg8",
-      "title": "【🌙夜霓裳 - 狐火】拍掉手上的殘灰笑你太笨，轉過身卻嚥下那口灼心的血。古風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 狐火】拍掉手上的殘灰笑你太笨，轉過身卻嚥下那口灼心的血。古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.79
     },
     {
       "videoId": "ydKO4M3yuXU",
