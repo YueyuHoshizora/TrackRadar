@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:35:57.277+08:00",
+  "updatedAt": "2026-12-05T01:40:56.621+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -80,15 +80,15 @@
       "channelId": "UCa_pscMvUHKyWOSyRPocS9g",
       "channelTitle": "予棠 Lumiora",
       "latestVideo": {
-        "videoId": "RFLLIe2Rz8Q",
-        "title": "《天下第二》｜天下第一女劍客只想退休，沒想到賣麵老婆婆竟是絕世高手！【國風歌曲・武俠劇・Official MV】",
-        "url": "https://www.youtube.com/watch?v=RFLLIe2Rz8Q",
-        "thumbnail": "https://i.ytimg.com/vi_webp/RFLLIe2Rz8Q/maxresdefault.webp",
-        "durationSeconds": 214,
-        "publishedAt": "2026-10-17T10:00:11.000+08:00",
-        "fetchedAt": "2026-12-05T00:30:33.773+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "videoId": "8bNctTtPF2c",
+        "title": "媽祖 × 八家將《開臉》｜扛旗十年，她為守住神轎親手開臉【神性電音・國風電音・Official MV】",
+        "url": "https://www.youtube.com/watch?v=8bNctTtPF2c",
+        "thumbnail": "https://i.ytimg.com/vi_webp/8bNctTtPF2c/maxresdefault.webp",
+        "durationSeconds": 222,
+        "publishedAt": "2026-11-10T17:00:29.000+08:00",
+        "fetchedAt": "2026-12-05T01:40:31.912+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.55
       }
     },
     {
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "REeeyIaTHuE",
-        "title": "《不捨的愛》｜有些人，明明已經離開了，心卻始終放不下｜催淚女聲情歌｜2026 華語流行情歌｜EIRYN",
-        "url": "https://www.youtube.com/watch?v=REeeyIaTHuE",
-        "thumbnail": "https://i.ytimg.com/vi/REeeyIaTHuE/maxresdefault.jpg",
-        "durationSeconds": 221,
-        "publishedAt": "2026-11-27T11:30:14.000+08:00",
-        "fetchedAt": "2026-12-05T01:10:37.305+08:00",
+        "videoId": "QBduofZ4kEo",
+        "title": "《誰不是過來人》｜有些苦只能自己吞，有些路只能自己走…｜人生感悟歌曲｜EIRYN",
+        "url": "https://www.youtube.com/watch?v=QBduofZ4kEo",
+        "thumbnail": "https://i.ytimg.com/vi/QBduofZ4kEo/maxresdefault.jpg",
+        "durationSeconds": 222,
+        "publishedAt": "2026-11-17T11:30:31.000+08:00",
+        "fetchedAt": "2026-12-05T01:40:38.110+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.98
+        "genreConfidence": 0.94
       }
     },
     {
