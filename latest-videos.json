@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:15:56.270+08:00",
+  "updatedAt": "2026-12-04T21:20:55.250+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -184,15 +184,15 @@
       "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
       "channelTitle": "ChillVibes",
       "latestVideo": {
-        "videoId": "cihYwKDXQcE",
-        "title": "先去看海｜今天想不通的，明天再說【華語 Indie Pop × 輕搖滾｜Official Music Video】｜下班・兜風・釋放壓力",
-        "url": "https://www.youtube.com/watch?v=cihYwKDXQcE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/cihYwKDXQcE/maxresdefault.webp",
-        "durationSeconds": 206,
-        "publishedAt": "2026-11-20T21:00:06.000+08:00",
-        "fetchedAt": "2026-12-04T20:40:36.979+08:00",
+        "videoId": "QV_H2kTfeng",
+        "title": "慢半拍｜晚一點抵達，也有屬於你的風景【華語 Indie Pop × Chill Pop｜Official Music Video】｜通勤・散步・午後放空・放鬆",
+        "url": "https://www.youtube.com/watch?v=QV_H2kTfeng",
+        "thumbnail": "https://i.ytimg.com/vi_webp/QV_H2kTfeng/maxresdefault.webp",
+        "durationSeconds": 205,
+        "publishedAt": "2026-11-17T21:00:50.000+08:00",
+        "fetchedAt": "2026-12-04T21:20:38.340+08:00",
         "genre": "獨立音樂 Indie",
-        "genreConfidence": 0.99
+        "genreConfidence": 0.95
       }
     },
     {
