@@ -1,7 +1,7 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-04T21:35:54.853+08:00",
+  "lastUpdated": "2026-12-04T21:40:54.384+08:00",
   "latestVideo": null,
   "allVideoIds": [
     {
@@ -186,43 +186,63 @@
     },
     {
       "videoId": "6PZ0rZBG7hw",
-      "title": "【🌙夜霓裳 - 鍾馗真相】我只改了一硯墨，滿朝便照見自己的鬼｜東方潮流原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 鍾馗真相】我只改了一硯墨，滿朝便照見自己的鬼｜東方潮流原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "x-GCN7C0A18",
-      "title": "【🌙夜霓裳 - 雪囚】姑射山沒有仙境只有死局，我守望著你那永遠不會歸來的靈魂。｜東方搖滾神曲 【動態歌詞】"
+      "title": "【🌙夜霓裳 - 雪囚】姑射山沒有仙境只有死局，我守望著你那永遠不會歸來的靈魂。｜東方搖滾神曲 【動態歌詞】",
+      "genre": "搖滾 Rock",
+      "genreConfidence": 0.75
     },
     {
       "videoId": "OwQHLMuNYZQ",
-      "title": "【🌙夜霓裳 - 天岩戶之鏡】我不勸天照出門，只讓眾神認回自己的黑｜中華R&B神曲 【動態歌詞】"
+      "title": "【🌙夜霓裳 - 天岩戶之鏡】我不勸天照出門，只讓眾神認回自己的黑｜中華R&B神曲 【動態歌詞】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.98
     },
     {
       "videoId": "Ct5VD6dPhJ4",
-      "title": "【🌙夜霓裳 - 光未回眸】本夜兔沒救夸父，只替他聽完那些名字｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 光未回眸】本夜兔沒救夸父，只替他聽完那些名字｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.57
     },
     {
       "videoId": "qJZewa8U0Rw",
-      "title": "【古風R&B - 埋名】我讓城牆倒下，只因萬骨吵著要回家🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 埋名】我讓城牆倒下，只因萬骨吵著要回家🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.85
     },
     {
       "videoId": "fD91WNrPskE",
-      "title": "🌙《東方合輯 - 幽途狂歌》- 踏碎地獄階，舞亂滄海水，管他什麼黑白無常，今夜我偏要痛快一場。夜霓裳 🐰✨｜PlayList"
+      "title": "🌙《東方合輯 - 幽途狂歌》- 踏碎地獄階，舞亂滄海水，管他什麼黑白無常，今夜我偏要痛快一場。夜霓裳 🐰✨｜PlayList",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.41
     },
     {
       "videoId": "-hRbYZmDVwE",
-      "title": "【中國風R&B - 地獄階】我碎得了百階，卻碎不了你心裡那句若當初🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【中國風R&B - 地獄階】我碎得了百階，卻碎不了你心裡那句若當初🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.6
     },
     {
       "videoId": "IMEkooN6GPE",
-      "title": "【國風R&B - 黑白無常】鎖魂鏈打成了死結，陰間最可怕的搭檔就此誕生。🌙夜霓裳｜國風R&B原創 【Official Lyric Video】"
+      "title": "【國風R&B - 黑白無常】鎖魂鏈打成了死結，陰間最可怕的搭檔就此誕生。🌙夜霓裳｜國風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "9xD94p4kvws",
-      "title": "【🌙夜霓裳 - 閻王不眠】我看閻王判盡眾生，卻判不了自己｜新國風原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 閻王不眠】我看閻王判盡眾生，卻判不了自己｜新國風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "pc2_jyJx4vA",
-      "title": "【🌙夜霓裳 - 天地始一瞑】本夜兔才不是救他，只嫌永晝把清醒熬成酷刑｜古風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 天地始一瞑】本夜兔才不是救他，只嫌永晝把清醒熬成酷刑｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.77
     },
     {
       "videoId": "-33PcB1weQM",
