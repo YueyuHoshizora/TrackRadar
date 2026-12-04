@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-05T03:05:57.942+08:00",
+  "lastUpdated": "2026-12-05T03:10:57.840+08:00",
   "latestVideo": {
     "videoId": "DIkMD9RCGco",
     "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
@@ -40,13 +40,13 @@
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜釋懷系華語愛情歌・夢迴夢終章｜Yu Stellar｜星語",
+      "title": "人群那一邊｜再次夢見他，兩人卻走向不同方向｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "那晚你淋濕半邊，才說起外地的工作｜《傘下多一寸》｜Yu Stellar｜星語",
+      "title": "《傘下多一寸》華語女聲抒情｜相愛，也為彼此的夢留位置｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
@@ -82,13 +82,13 @@
     },
     {
       "videoId": "rEz--cFOPPM",
-      "title": "房間向南｜她把舊照片收進相簿，不再藏回箱底｜Yu Stellar｜星語",
+      "title": "房間向南｜溫暖療癒系華語生活情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜久別重逢系華語女聲抒情歌｜Yu Stellar｜星語",
+      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -100,13 +100,13 @@
     },
     {
       "videoId": "a6kOtgpgWZE",
-      "title": "同一本書｜他們同時伸手拿書，才看見彼此｜Yu Stellar｜星語",
+      "title": "同一本書｜命運重逢系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "l_RDCscf5iY",
-      "title": "天亮之後｜夢醒後她沒有再睡，第一次吃完早餐｜Yu Stellar｜星語",
+      "title": "天亮之後｜失戀療癒系華語女聲情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.83
     },
@@ -142,7 +142,7 @@
     },
     {
       "videoId": "MMUsSWuSzhg",
-      "title": "最後一班船｜最後一班船，只載我們把那天走完｜Yu Stellar｜星語",
+      "title": "最後一班船｜她買下單程票，不再問有沒有回程｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
@@ -154,7 +154,7 @@
     },
     {
       "videoId": "kwjB141imOQ",
-      "title": "城市熄燈｜電影感華語夢境情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "城市熄燈｜當整座夢城熄滅，我才懂你不要我留下｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
