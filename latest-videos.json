@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:55:55.412+08:00",
+  "updatedAt": "2026-12-05T00:00:59.209+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "IPPR6SEJCXY",
-        "title": "台語大帝國｜Aurora 葵《阿嬤，你敢有聽見》｜你忘了我，我卻一輩子記得你｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=IPPR6SEJCXY",
-        "thumbnail": "https://i.ytimg.com/vi/IPPR6SEJCXY/maxresdefault.jpg",
-        "durationSeconds": 226,
-        "publishedAt": "2026-12-01T15:45:38.000+08:00",
-        "fetchedAt": "2026-12-04T23:50:35.894+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.82
+        "videoId": "_g4J9N3x2AI",
+        "title": "台語大帝國｜李多娜《會使？袂使？》｜台語電音舞曲 Tech House｜姊姊的台語電音誘惑｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=_g4J9N3x2AI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/_g4J9N3x2AI/maxresdefault.webp",
+        "durationSeconds": 210,
+        "publishedAt": "2026-12-02T15:45:19.000+08:00",
+        "fetchedAt": "2026-12-05T00:00:39.910+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 1
       }
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "channelId": "UCZVT570EWJ64ibL-re9CFpQ",
-      "channelTitle": "jiuliyue",
+      "channelTitle": "九黎月",
       "latestVideo": {
         "videoId": "NCQnPrgDO0s",
         "title": "【華語流行 - 帶刺】帶刺的嫵媚是我盛開的鮮豔 🎧 －九黎月｜Dark Electro Pop原創【Official Lyric Video】",
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "APIJbAACiVE",
-        "title": "空音「借你一筆♡寫成雙」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=APIJbAACiVE",
-        "thumbnail": "https://i.ytimg.com/vi/APIJbAACiVE/maxresdefault.jpg",
-        "durationSeconds": 300,
-        "publishedAt": "2026-11-14T12:33:40.000+08:00",
-        "fetchedAt": "2026-12-04T15:00:47.056+08:00",
+        "videoId": "D1cFbspjxwE",
+        "title": "空音 x 橙雨「スワイプしないで」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=D1cFbspjxwE",
+        "thumbnail": "https://i.ytimg.com/vi/D1cFbspjxwE/maxresdefault.jpg",
+        "durationSeconds": 202,
+        "publishedAt": "2026-12-02T10:33:21.000+08:00",
+        "fetchedAt": "2026-12-05T00:00:53.050+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.38
+        "genreConfidence": 0.43
       }
     },
     {
