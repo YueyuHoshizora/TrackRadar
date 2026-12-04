@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-04T20:30:32.578+08:00",
+  "lastUpdated": "2026-12-04T20:35:32.203+08:00",
   "latestVideo": {
     "videoId": "DIkMD9RCGco",
     "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
@@ -16,19 +16,19 @@
   "allVideoIds": [
     {
       "videoId": "DIkMD9RCGco",
-      "title": "送你上車後，我照常去上那堂課｜《你先鬆的手》｜Yu Stellar｜星語",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜走過三世重逢後，他們選擇理解而非復合｜Yu Stellar｜星語",
+      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "你帶來外地聘書，我卻決定留下｜《週六留白》｜Yu Stellar｜星語",
+      "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -58,7 +58,7 @@
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜睡前療癒系華語女聲歌曲・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -106,7 +106,7 @@
     },
     {
       "videoId": "l_RDCscf5iY",
-      "title": "天亮之後｜失戀療癒系華語女聲情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "天亮之後｜夢醒後她沒有再睡，第一次吃完早餐｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.83
     },
@@ -160,7 +160,7 @@
     },
     {
       "videoId": "rEMze84l3wE",
-      "title": "改過的窗簾｜放下不是忘記，是讓生活重新有光｜Yu Stellar｜星語",
+      "title": "改過的窗簾｜重建生活系華語女聲療癒歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
@@ -172,7 +172,7 @@
     },
     {
       "videoId": "LCGHuGlIjjM",
-      "title": "遠行的週末｜獨旅成長系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "遠行的週末｜她獨自上路，把遠方帶回日常｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.51
     },
