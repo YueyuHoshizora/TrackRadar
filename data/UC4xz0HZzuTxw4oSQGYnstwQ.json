@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-04T07:55:46.765+08:00",
+  "lastUpdated": "2026-12-04T17:00:50.987+08:00",
   "latestVideo": {
     "videoId": "SVZoXGw9-BU",
     "title": "Keep the Change",
@@ -14,6 +14,36 @@
     "genreConfidence": 0.65
   },
   "allVideoIds": [
+    {
+      "videoId": "q7h8YrSNe-Y",
+      "title": "내일 얘긴 내일",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.66
+    },
+    {
+      "videoId": "RJEA5rDY0UI",
+      "title": "막차 말고 걸어",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.36
+    },
+    {
+      "videoId": "GghZWqhO16I",
+      "title": "집이 된 네 번의 만남",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.41
+    },
+    {
+      "videoId": "s9m7dh51GJY",
+      "title": "앞치마를 벗으면",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.57
+    },
+    {
+      "videoId": "sFwUArpYzrE",
+      "title": "나만의 한 시간",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.73
+    },
     {
       "videoId": "GTJvFx4SLKg",
       "title": "Did That Corgi Really Make That Shot? 🐶🏀 #Shorts",
