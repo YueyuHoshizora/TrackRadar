@@ -1,7 +1,7 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-01T11:35:44.126+08:00",
+  "lastUpdated": "2026-12-04T11:30:36.274+08:00",
   "latestVideo": {
     "videoId": "Q1SGBmdE9TU",
     "title": "《如果還有如果》｜如果當初沒有放手，我們現在會不會還在一起？｜華語流行情歌・失戀必聽・催淚抒情歌曲",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "UavCUsn3FOo",
+      "title": "《半熟人生》｜我們都在學著長大，有些辛苦只有自己知道 🥺｜療癒系華語抒情歌曲｜EIRYN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "Q1SGBmdE9TU",
       "title": "《如果還有如果》｜如果當初沒有放手，我們現在會不會還在一起？｜華語流行情歌・失戀必聽・催淚抒情歌曲",
