@@ -1,7 +1,7 @@
 {
   "channelId": "UCa_pscMvUHKyWOSyRPocS9g",
   "channelTitle": "予棠 Lumiora",
-  "lastUpdated": "2026-11-28T11:05:59.251+08:00",
+  "lastUpdated": "2026-12-04T12:00:32.729+08:00",
   "latestVideo": {
     "videoId": "Gw2zgHYOwBo",
     "title": "《水官》｜她和一隻貓走進海底尋寶，最想帶回的卻是一只銀環【水官大帝・東方神話・Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "tTjVKPZCNs8",
+      "title": "雨神《犯規》｜她走到哪雨就下到哪，偏偏愛上最怕下雨的染坊少年｜雙向奔赴的甜甜戀愛【國風歌曲・華語情歌・Official MV】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "Gw2zgHYOwBo",
       "title": "《水官》｜水官大帝解的不是災厄，是她說不出口的想念【東方神話・國風音樂・Official MV】",
