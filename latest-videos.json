@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:16:24.059+08:00",
+  "updatedAt": "2026-12-05T02:21:17.111+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -80,15 +80,15 @@
       "channelId": "UCa_pscMvUHKyWOSyRPocS9g",
       "channelTitle": "予棠 Lumiora",
       "latestVideo": {
-        "videoId": "8bNctTtPF2c",
-        "title": "媽祖 × 八家將《開臉》｜扛旗十年，她為守住神轎親手開臉【神性電音・國風電音・Official MV】",
-        "url": "https://www.youtube.com/watch?v=8bNctTtPF2c",
-        "thumbnail": "https://i.ytimg.com/vi_webp/8bNctTtPF2c/maxresdefault.webp",
-        "durationSeconds": 222,
-        "publishedAt": "2026-11-10T17:00:29.000+08:00",
-        "fetchedAt": "2026-12-05T01:40:31.912+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.55
+        "videoId": "tTjVKPZCNs8",
+        "title": "雨神《犯規》｜她走到哪雨就下到哪，偏偏愛上最怕下雨的染坊少年｜雙向奔赴的甜甜戀愛【國風歌曲・華語情歌・Official MV】",
+        "url": "https://www.youtube.com/watch?v=tTjVKPZCNs8",
+        "thumbnail": "https://i.ytimg.com/vi/tTjVKPZCNs8/maxresdefault.jpg",
+        "durationSeconds": 198,
+        "publishedAt": "2026-12-04T11:56:44.000+08:00",
+        "fetchedAt": "2026-12-05T02:20:56.735+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 0.99
       }
     },
     {
