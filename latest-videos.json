@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:30:54.037+08:00",
+  "updatedAt": "2026-12-05T00:35:52.384+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "QBduofZ4kEo",
-        "title": "《誰不是過來人》｜有些苦只能自己吞，有些路只能自己走…｜人生感悟歌曲｜EIRYN",
-        "url": "https://www.youtube.com/watch?v=QBduofZ4kEo",
-        "thumbnail": "https://i.ytimg.com/vi/QBduofZ4kEo/maxresdefault.jpg",
-        "durationSeconds": 222,
-        "publishedAt": "2026-11-17T11:30:31.000+08:00",
-        "fetchedAt": "2026-12-05T00:05:36.574+08:00",
+        "videoId": "Q1SGBmdE9TU",
+        "title": "《如果還有如果》｜如果當初沒有放手，我們現在會不會還在一起？｜華語流行情歌・失戀必聽・催淚抒情歌曲",
+        "url": "https://www.youtube.com/watch?v=Q1SGBmdE9TU",
+        "thumbnail": "https://i.ytimg.com/vi/Q1SGBmdE9TU/maxresdefault.jpg",
+        "durationSeconds": 233,
+        "publishedAt": "2026-12-01T11:30:08.000+08:00",
+        "fetchedAt": "2026-12-05T00:35:35.530+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.94
+        "genreConfidence": 0.99
       }
     },
     {
