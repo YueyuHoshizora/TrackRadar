@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:50:54.574+08:00",
+  "updatedAt": "2026-12-05T00:55:55.451+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -604,15 +604,15 @@
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
       "channelTitle": "夜霓裳",
       "latestVideo": {
-        "videoId": "tQGBqWfldqU",
-        "title": "【🌙夜霓裳 - 鬼打牆】以為走得夠遠就能忘記，天亮卻發現鞋印全停在道別那夜｜中華風 原創 【Official Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=tQGBqWfldqU",
-        "thumbnail": "https://i.ytimg.com/vi/tQGBqWfldqU/maxresdefault.jpg",
-        "durationSeconds": 229,
-        "publishedAt": "2026-11-20T16:30:27.000+08:00",
-        "fetchedAt": "2026-12-05T00:10:51.526+08:00",
+        "videoId": "KT92K1mdcwE",
+        "title": "【🌙夜霓裳 - 狐火 官方MV】拍掉手上的殘灰笑你太笨，轉過身卻嚥下那口灼心的血。古風R&B原創 【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=KT92K1mdcwE",
+        "thumbnail": "https://i.ytimg.com/vi/KT92K1mdcwE/maxresdefault.jpg",
+        "durationSeconds": 223,
+        "publishedAt": "2026-11-18T12:30:23.000+08:00",
+        "fetchedAt": "2026-12-05T00:55:51.798+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "genreConfidence": 0.91
       }
     }
   ]
