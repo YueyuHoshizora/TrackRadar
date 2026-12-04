@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:55:49.476+08:00",
+  "updatedAt": "2026-12-04T08:00:48.444+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -33,7 +33,7 @@
     },
     {
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
-      "channelTitle": "COYA可夜",
+      "channelTitle": "COYA",
       "latestVideo": {
         "videoId": "gWlpKnfzH9A",
         "title": "千般權勢，難出阿鼻｜《平等王》｜Official MV｜可夜｜新國風・民俗 | 神鬼誌 EP2・十殿閻羅・九幽定報",
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "pisxUAvEnDY",
-        "title": "藏紅妝｜第43集：師姐，別捏了！",
-        "url": "https://www.youtube.com/watch?v=pisxUAvEnDY",
-        "thumbnail": "https://i.ytimg.com/vi/pisxUAvEnDY/maxresdefault.jpg",
-        "durationSeconds": 144,
-        "publishedAt": "2026-12-02T17:31:43.000+08:00",
-        "fetchedAt": "2026-12-02T17:35:37.224+08:00",
+        "videoId": "zoAN2HsBKdY",
+        "title": "倦了便靠著我肩頭歇｜《餘生伴相守》｜古風原創曲・藏紅妝餘生",
+        "url": "https://www.youtube.com/watch?v=zoAN2HsBKdY",
+        "thumbnail": "https://i.ytimg.com/vi_webp/zoAN2HsBKdY/maxresdefault.webp",
+        "durationSeconds": 253,
+        "publishedAt": "2026-12-04T08:00:08.000+08:00",
+        "fetchedAt": "2026-12-04T08:00:41.140+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.75
+        "genreConfidence": 1
       }
     },
     {
