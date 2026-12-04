@@ -1,7 +1,7 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-04T21:25:26.397+08:00",
+  "lastUpdated": "2026-12-04T21:30:55.361+08:00",
   "latestVideo": null,
   "allVideoIds": [
     {
@@ -66,43 +66,63 @@
     },
     {
       "videoId": "_GlAfWUbG_Q",
-      "title": "【🌙夜霓裳 - 一尺秋江】寧願隨波逐流，也不敢越界牽你的手｜中華風 R&B 原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 一尺秋江】寧願隨波逐流，也不敢越界牽你的手｜中華風 R&B 原創 【Official Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.53
     },
     {
       "videoId": "W5Kl1CC9VQU",
-      "title": "【🌙夜霓裳 - 紅顏搏命】借你腰間三尺霜換你萬里山河，從此你閉眼只看得見我｜古風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 紅顏搏命】借你腰間三尺霜換你萬里山河，從此你閉眼只看得見我｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.84
     },
     {
       "videoId": "u21M4VwJHB8",
-      "title": "【🌙夜霓裳 - 無名潮】潮水年年守信，我卻忘了自己在等誰｜新國風原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 無名潮】潮水年年守信，我卻忘了自己在等誰｜新國風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "lBsMufbsgCg",
-      "title": "【🌙夜霓裳 - 殘燈雪】假裝看不見滿城繁華，只因眼底再無那個人｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 殘燈雪】假裝看不見滿城繁華，只因眼底再無那個人｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.49
     },
     {
       "videoId": "NtY6mTvWPHg",
-      "title": "【🌙夜霓裳 - 嘲情劫】我親手遞的毒，看你忘了我，當真有趣。｜古風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 嘲情劫】我親手遞的毒，看你忘了我，當真有趣。｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.81
     },
     {
       "videoId": "VJjhbehr-_4",
-      "title": "【🌙夜霓裳 - 杜鵑啼血】你喊了三千年不如歸去，我陪你回去，故國只剩一張青銅臉｜新國風原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 杜鵑啼血】你喊了三千年不如歸去，我陪你回去，故國只剩一張青銅臉｜新國風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "wChw0BTFA-c",
-      "title": "【🌙夜霓裳 - 萬鬼節】整條街都在扮鬼，只有我們是真的；點名時，卻多了一個你｜中國風原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 萬鬼節】整條街都在扮鬼，只有我們是真的；點名時，卻多了一個你｜中國風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "PLIBCaM8uZQ",
-      "title": "【🌙夜霓裳 - 幽冥改命 MV】隨手一筆塗掉你的死期，別謝我，純粹是那紙白得讓本夜兔眼疼。｜官方音樂影片 【Official Music Video】"
+      "title": "【🌙夜霓裳 - 幽冥改命 MV】隨手一筆塗掉你的死期，別謝我，純粹是那紙白得讓本夜兔眼疼。｜官方音樂影片 【Official Music Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "O2GUzmGFiEk",
-      "title": "【東方潮流 - 銜石】我替你一夜填平東海，你卻在泥灘上啄出新的海🌙夜霓裳｜古風原創 【Official Lyric Video】"
+      "title": "【東方潮流 - 銜石】我替你一夜填平東海，你卻在泥灘上啄出新的海🌙夜霓裳｜古風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "MAsLwBcDaAs",
-      "title": "【東方潮流 - 閃身步】你偷畫本夜兔閃雨賣三兩？不燒你的書，教全江湖蹦成兔子🌙夜霓裳｜中國風原創 【Official Lyric Video】"
+      "title": "【東方潮流 - 閃身步】你偷畫本夜兔閃雨賣三兩？不燒你的書，教全江湖蹦成兔子🌙夜霓裳｜中國風原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.99
     },
     {
       "videoId": "eUqQb8jBxoc",
