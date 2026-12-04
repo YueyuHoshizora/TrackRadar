@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:40:51.377+08:00",
+  "updatedAt": "2026-12-04T16:45:52.439+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "29PschBcPDE",
-        "title": "《後來的我們》｜終究還是走散了…💔 一首唱給有遺憾的人聽的歌｜予安YUAN 原創歌曲",
-        "url": "https://www.youtube.com/watch?v=29PschBcPDE",
-        "thumbnail": "https://i.ytimg.com/vi/29PschBcPDE/maxresdefault.jpg",
-        "durationSeconds": 256,
-        "publishedAt": "2026-12-01T11:00:29.000+08:00",
-        "fetchedAt": "2026-12-01T11:35:43.428+08:00",
+        "videoId": "USJoAegTQcM",
+        "title": "《如果當時牽了你的手》｜青梅竹馬最遺憾的愛情…如果能重來，我還會選擇你嗎？💔｜華語抒情歌曲",
+        "url": "https://www.youtube.com/watch?v=USJoAegTQcM",
+        "thumbnail": "https://i.ytimg.com/vi/USJoAegTQcM/maxresdefault.jpg",
+        "durationSeconds": 247,
+        "publishedAt": "2026-12-04T11:00:25.000+08:00",
+        "fetchedAt": "2026-12-04T16:45:36.213+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "genreConfidence": 1
       }
     },
     {
