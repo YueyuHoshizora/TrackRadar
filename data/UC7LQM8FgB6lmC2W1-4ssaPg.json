@@ -1,8 +1,18 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-04T21:55:55.541+08:00",
-  "latestVideo": null,
+  "lastUpdated": "2026-12-04T22:00:55.468+08:00",
+  "latestVideo": {
+    "videoId": "qtLi7tKBNDs",
+    "title": "【🌙夜霓裳 - 無聲縛 MV】沉入井底不發一語，是我用血肉溫養你殘劍的最後方式。｜中華古風原創 【官方MV】",
+    "url": "https://www.youtube.com/watch?v=qtLi7tKBNDs",
+    "thumbnail": "https://i.ytimg.com/vi/qtLi7tKBNDs/maxresdefault.jpg",
+    "durationSeconds": 237,
+    "publishedAt": "2026-11-29T13:30:17.000+08:00",
+    "fetchedAt": "2026-12-04T22:00:52.115+08:00",
+    "genre": "古風/國風 Chinese Style",
+    "genreConfidence": 1
+  },
   "allVideoIds": [
     {
       "videoId": "awyjs0WwMyg",
@@ -426,43 +436,63 @@
     },
     {
       "videoId": "jYeB_x2U4xU",
-      "title": "【國風R&B - 枕曇】隔著散不去的蜃氣，我終究織不出自欺欺人的故夢🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【國風R&B - 枕曇】隔著散不去的蜃氣，我終究織不出自欺欺人的故夢🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "IZ1xYSsAV14",
-      "title": "【古風R&B - 裂玉寒】逆雪長夜裡，我握緊殘破的玉，假裝你從未魂飛魄散。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 裂玉寒】逆雪長夜裡，我握緊殘破的玉，假裝你從未魂飛魄散。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.88
     },
     {
       "videoId": "l3D_VKv98wA",
-      "title": "【中華風R&B - 戲東風】不過是本姑娘隨手的一個惡作劇，竟成了你們口中的天命🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【中華風R&B - 戲東風】不過是本姑娘隨手的一個惡作劇，竟成了你們口中的天命🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.55
     },
     {
       "videoId": "oUJT2mDjZlQ",
-      "title": "【古風R&B - 啞琴】我寧願這把琴永遠啞著，也不想聽見任何變了調的回憶。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 啞琴】我寧願這把琴永遠啞著，也不想聽見任何變了調的回憶。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.87
     },
     {
       "videoId": "Jb4ZhVAxW5U",
-      "title": "🌙《中國風 playlist 霓裳醉月》- 夜霓裳 🐰 月入杯中，夢落弦上，今夜且隨我醉過一場人間風雅。✨｜原創合輯"
+      "title": "🌙《中國風 playlist 霓裳醉月》- 夜霓裳 🐰 月入杯中，夢落弦上，今夜且隨我醉過一場人間風雅。✨｜原創合輯",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
     },
     {
       "videoId": "FIlhNhGUY7M",
-      "title": "【國風R&B - 斬緣】斬斷你的死劫，代價是將你的模樣從我腦海生生剮去｜🌙夜霓裳｜國風R&B原創 【Official Lyric Video】"
+      "title": "【國風R&B - 斬緣】斬斷你的死劫，代價是將你的模樣從我腦海生生剮去｜🌙夜霓裳｜國風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.83
     },
     {
       "videoId": "RpszeWgjyMQ",
-      "title": "【中國風R&B - 眼紗】你眼裡的星辰是我燃盡的魂，而我只能隔著薄紗說這日光太燙🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】"
+      "title": "【中國風R&B - 眼紗】你眼裡的星辰是我燃盡的魂，而我只能隔著薄紗說這日光太燙🌙夜霓裳｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.62
     },
     {
       "videoId": "LYVRSA3X7p4",
-      "title": "【古風R&B - 鴆桃】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】"
+      "title": "【古風R&B - 鴆桃】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.79
     },
     {
       "videoId": "KOjJDqZTBPA",
-      "title": "【🌙夜霓裳 - 未嫁衣】我要你成佛後的萬世孤獨裡，閉上眼全是我當初未穿上的那身紅妝｜中國風R&B原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 未嫁衣】我要你成佛後的萬世孤獨裡，閉上眼全是我當初未穿上的那身紅妝｜中國風R&B原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.78
     },
     {
       "videoId": "uOJm1qyN8Ds",
-      "title": "【🌙夜霓裳 - 奈何羹】喝了能失憶？明明是被那股怪味毒暈了，一群蠢凡人。｜古風輕搖滾原創 【Official Lyric Video】"
+      "title": "【🌙夜霓裳 - 奈何羹】喝了能失憶？明明是被那股怪味毒暈了，一群蠢凡人。｜古風輕搖滾原創 【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.87
     },
     {
       "videoId": "8JFIxVFZSBM",
