@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:20:55.250+08:00",
+  "updatedAt": "2026-12-04T21:25:29.844+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -599,6 +599,11 @@
         "genre": "其他/無法判斷 Other",
         "genreConfidence": 0.8
       }
+    },
+    {
+      "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
+      "channelTitle": "夜霓裳",
+      "latestVideo": null
     }
   ]
 }
