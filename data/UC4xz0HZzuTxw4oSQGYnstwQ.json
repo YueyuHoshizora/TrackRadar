@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-04T17:00:50.987+08:00",
+  "lastUpdated": "2026-12-04T17:30:51.015+08:00",
   "latestVideo": {
     "videoId": "SVZoXGw9-BU",
     "title": "Keep the Change",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.65
   },
   "allVideoIds": [
+    {
+      "videoId": "-MHS2NDiwcA",
+      "title": "내일 얘긴 내일",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
+    },
     {
       "videoId": "q7h8YrSNe-Y",
       "title": "내일 얘긴 내일",
