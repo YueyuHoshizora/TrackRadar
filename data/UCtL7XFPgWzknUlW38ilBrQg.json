@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-05T06:26:12.517+08:00",
+  "lastUpdated": "2026-12-05T06:31:12.125+08:00",
   "latestVideo": {
     "videoId": "tX3BXjgMdjY",
     "title": "【霧月詞】妳和我在一起，卻不如妳在心裡《倦鳥》｜傷感抒情｜霧月 Xiaoloulou【Lyric Video】",
@@ -14,6 +14,18 @@
     "genreConfidence": 0.98
   },
   "allVideoIds": [
+    {
+      "videoId": "26qs7jytCQc",
+      "title": "讓悲傷停佇於夜，夜過便是天晴｜《悲傷停佇之夜》純音樂樹洞電台・豎琴×古箏｜霧月 Xiaoloulou",
+      "genre": "純音樂/器樂 Instrumental",
+      "genreConfidence": 0.94
+    },
+    {
+      "videoId": "fQdTuW4FAAM",
+      "title": "讓悲傷停佇於夜，夜過便是天晴｜《悲傷停佇之夜》純音樂樹洞電台・豎琴×古箏｜霧月 Xiaoloulou",
+      "genre": "純音樂/器樂 Instrumental",
+      "genreConfidence": 0.94
+    },
     {
       "videoId": "tX3BXjgMdjY",
       "title": "【霧月詞】妳和我在一起，卻不如妳在心裡《倦鳥》｜傷感抒情｜霧月 Xiaoloulou【Lyric Video】",
