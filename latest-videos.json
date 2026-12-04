@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:55:57.578+08:00",
+  "updatedAt": "2026-12-04T22:00:57.917+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -603,7 +603,17 @@
     {
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
       "channelTitle": "夜霓裳",
-      "latestVideo": null
+      "latestVideo": {
+        "videoId": "qtLi7tKBNDs",
+        "title": "【🌙夜霓裳 - 無聲縛 MV】沉入井底不發一語，是我用血肉溫養你殘劍的最後方式。｜中華古風原創 【官方MV】",
+        "url": "https://www.youtube.com/watch?v=qtLi7tKBNDs",
+        "thumbnail": "https://i.ytimg.com/vi/qtLi7tKBNDs/maxresdefault.jpg",
+        "durationSeconds": 237,
+        "publishedAt": "2026-11-29T13:30:17.000+08:00",
+        "fetchedAt": "2026-12-04T22:00:52.115+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 1
+      }
     }
   ]
 }
