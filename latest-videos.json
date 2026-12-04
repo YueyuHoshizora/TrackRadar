@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T21:05:53.364+08:00",
+  "updatedAt": "2026-12-04T21:10:53.687+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
-      "channelTitle": "語音星空",
+      "channelTitle": "Yu Starry Music",
       "latestVideo": {
         "videoId": "DIkMD9RCGco",
         "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
@@ -80,15 +80,15 @@
       "channelId": "UCa_pscMvUHKyWOSyRPocS9g",
       "channelTitle": "予棠 Lumiora",
       "latestVideo": {
-        "videoId": "8bNctTtPF2c",
-        "title": "媽祖 × 八家將《開臉》｜扛旗十年，她為守住神轎親手開臉【神性電音・國風電音・Official MV】",
-        "url": "https://www.youtube.com/watch?v=8bNctTtPF2c",
-        "thumbnail": "https://i.ytimg.com/vi_webp/8bNctTtPF2c/maxresdefault.webp",
-        "durationSeconds": 222,
-        "publishedAt": "2026-11-10T17:00:29.000+08:00",
-        "fetchedAt": "2026-12-04T20:40:32.594+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.54
+        "videoId": "5PXB_rPaibM",
+        "title": "《死神請假中》｜死神罷工了！她撿到鐮刀就得上班【萬聖節奇幻・Official MV】",
+        "url": "https://www.youtube.com/watch?v=5PXB_rPaibM",
+        "thumbnail": "https://i.ytimg.com/vi/5PXB_rPaibM/maxresdefault.jpg",
+        "durationSeconds": 244,
+        "publishedAt": "2026-10-23T09:06:33.000+08:00",
+        "fetchedAt": "2026-12-04T21:10:32.404+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.47
       }
     },
     {
