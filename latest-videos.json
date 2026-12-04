@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:40:52.949+08:00",
+  "updatedAt": "2026-12-04T20:45:54.373+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "QfqjqhH2wIo",
-        "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
-        "url": "https://www.youtube.com/watch?v=QfqjqhH2wIo",
-        "thumbnail": "https://i.ytimg.com/vi/QfqjqhH2wIo/maxresdefault.jpg?v=6b1024b6",
-        "durationSeconds": 209,
-        "publishedAt": "2026-12-03T12:00:10.000+08:00",
-        "fetchedAt": "2026-12-04T07:50:41.380+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.76
+        "videoId": "k7MShvN_Ydc",
+        "title": "【霧月詞。問】未得見一面，卻已別一生｜古風抒情｜Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=k7MShvN_Ydc",
+        "thumbnail": "https://i.ytimg.com/vi_webp/k7MShvN_Ydc/maxresdefault.webp?v=6b0b7806",
+        "durationSeconds": 226,
+        "publishedAt": "2026-11-29T12:00:06.000+08:00",
+        "fetchedAt": "2026-12-04T20:45:44.948+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 1
       }
     },
     {
