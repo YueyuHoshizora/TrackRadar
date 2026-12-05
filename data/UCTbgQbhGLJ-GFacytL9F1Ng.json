@@ -1,19 +1,25 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-05T02:16:15.347+08:00",
+  "lastUpdated": "2026-12-05T08:41:14.448+08:00",
   "latestVideo": {
-    "videoId": "6dDhPkv_1is",
-    "title": "空音 x 橙雨《失重的擁抱》｜23:40，兩個人赴同一個約｜粵語劇情 OFFICIAL MUSIC VIDEO",
-    "url": "https://www.youtube.com/watch?v=6dDhPkv_1is",
-    "thumbnail": "https://i.ytimg.com/vi/6dDhPkv_1is/maxresdefault.jpg",
-    "durationSeconds": 335,
-    "publishedAt": "2026-12-04T08:23:20.000+08:00",
-    "fetchedAt": "2026-12-05T02:16:14.312+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.6
+    "videoId": "Bg97iuHQcoc",
+    "title": "達絲琪 feat. LUNARIA「銀河冒險日記」Official Music Video",
+    "url": "https://www.youtube.com/watch?v=Bg97iuHQcoc",
+    "thumbnail": "https://i.ytimg.com/vi/Bg97iuHQcoc/maxresdefault.jpg",
+    "durationSeconds": 269,
+    "publishedAt": "2026-12-05T08:40:36.000+08:00",
+    "fetchedAt": "2026-12-05T08:41:13.287+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.42
   },
   "allVideoIds": [
+    {
+      "videoId": "Bg97iuHQcoc",
+      "title": "達絲琪 feat. LUNARIA「銀河冒險日記」Official Music Video",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.42
+    },
     {
       "videoId": "6dDhPkv_1is",
       "title": "空音 x 橙雨《失重的擁抱》｜23:40，兩個人赴同一個約｜粵語劇情 OFFICIAL MUSIC VIDEO",
