@@ -1,22 +1,28 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-06T05:25:57.788+08:00",
+  "lastUpdated": "2026-12-06T05:30:58.431+08:00",
   "latestVideo": {
-    "videoId": "o3yy6KVn0nA",
-    "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
-    "url": "https://www.youtube.com/watch?v=o3yy6KVn0nA",
-    "thumbnail": "https://i.ytimg.com/vi_webp/o3yy6KVn0nA/maxresdefault.webp",
-    "durationSeconds": 204,
-    "publishedAt": "2026-12-05T05:30:04.000+08:00",
-    "fetchedAt": "2026-12-05T05:30:55.282+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.77
+    "videoId": "1QObP3Qqpwg",
+    "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+    "url": "https://www.youtube.com/watch?v=1QObP3Qqpwg",
+    "thumbnail": "https://i.ytimg.com/vi_webp/1QObP3Qqpwg/maxresdefault.webp",
+    "durationSeconds": 216,
+    "publishedAt": "2026-12-06T05:30:15.000+08:00",
+    "fetchedAt": "2026-12-06T05:30:55.325+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.44
   },
   "allVideoIds": [
     {
+      "videoId": "1QObP3Qqpwg",
+      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.44
+    },
+    {
       "videoId": "o3yy6KVn0nA",
-      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
+      "title": "《缺角白杯》鋼琴抒情歌｜分手後，不必逼自己立刻放下｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
@@ -160,7 +166,7 @@
     },
     {
       "videoId": "kwjB141imOQ",
-      "title": "城市熄燈｜電影感華語夢境情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "城市熄燈｜城市一盞盞消失，他卻只指向出口｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
