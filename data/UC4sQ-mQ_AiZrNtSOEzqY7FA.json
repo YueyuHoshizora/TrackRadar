@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-06T07:15:57.662+08:00",
+  "lastUpdated": "2026-12-06T07:20:58.173+08:00",
   "latestVideo": {
     "videoId": "1QObP3Qqpwg",
     "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "差點丟掉的那只杯子，後來種了薄荷｜《缺角白杯》｜Yu Stellar｜星語",
+      "title": "《缺角白杯》鋼琴抒情歌｜分手後，不必逼自己立刻放下｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
@@ -58,13 +58,13 @@
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "《傘下多一寸》華語女聲抒情｜相愛，也為彼此的夢留位置｜Yu Stellar｜星語",
+      "title": "愛你，也不想你為我放棄夢想｜《傘下多一寸》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜成熟釋然系華語女聲療癒情歌｜Yu Stellar｜星語",
+      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
@@ -82,7 +82,7 @@
     },
     {
       "videoId": "MA447lMmjSk",
-      "title": "不再查天氣｜看見他正在笑，她沒再點開那座城市｜Yu Stellar｜星語",
+      "title": "不再查天氣｜放下執念的華語療癒情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.81
     },
@@ -100,7 +100,7 @@
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
+      "title": "門口的風｜書店門口那陣風，把他的名字吹了回來｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -130,7 +130,7 @@
     },
     {
       "videoId": "pKpM39ii-Vk",
-      "title": "把名字還我｜你把名字還我，我把背影還給時間｜Yu Stellar｜星語",
+      "title": "把名字還我｜七年後，她終於把那句保重說完｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.75
     },
@@ -148,25 +148,25 @@
     },
     {
       "videoId": "iQcAd0LITK8",
-      "title": "三年後的車票｜離開三年後，我終於敢回到原點｜Yu Stellar｜星語",
+      "title": "三年後的車票｜一張沒有誰名字的車票，帶她回到舊城｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.72
     },
     {
       "videoId": "MMUsSWuSzhg",
-      "title": "最後一班船｜她買下單程票，不再問有沒有回程｜Yu Stellar｜星語",
+      "title": "最後一班船｜告別系華語抒情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "B_pgjTliqYk",
-      "title": "晚風知道｜放下前任系華語女聲療癒情歌｜Yu Stellar｜星語",
+      "title": "晚風知道｜我還會想起你，卻不再靠回憶呼吸｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "kwjB141imOQ",
-      "title": "城市熄燈｜當整座夢城熄滅，我才懂你不要我留下｜Yu Stellar｜星語",
+      "title": "城市熄燈｜城市一盞盞消失，他卻只指向出口｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
