@@ -1,7 +1,7 @@
 {
   "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
   "channelTitle": "Breathe And Be",
-  "lastUpdated": "2026-12-05T23:06:03.943+08:00",
+  "lastUpdated": "2026-12-05T23:11:05.628+08:00",
   "latestVideo": {
     "videoId": "9a7OEE22f5U",
     "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
@@ -15,8 +15,14 @@
   },
   "allVideoIds": [
     {
+      "videoId": "8XjFi9mZFsA",
+      "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.6
+    },
+    {
       "videoId": "9a7OEE22f5U",
-      "title": "\"Ali-Abba!\" & \"Land on the Sun at Night?!\" — Jensen Huang U.S. Senate Hearing Remix",
+      "title": "He Came to Talk AI Chips... They Asked About \"Ali-Abba\" & Elvis — Senate Hearing Meme Song",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.61
     },
