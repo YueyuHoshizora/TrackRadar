@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-05T11:46:02.938+08:00",
+  "lastUpdated": "2026-12-05T15:46:03.298+08:00",
   "latestVideo": {
-    "videoId": "PJ73xWYwey8",
-    "title": "台語大帝國｜李多娜《毋通甲我當憨人》｜我肯做，不代表我應該！職場台語Rap｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=PJ73xWYwey8",
-    "thumbnail": "https://i.ytimg.com/vi/PJ73xWYwey8/maxresdefault.jpg",
-    "durationSeconds": 200,
-    "publishedAt": "2026-12-05T11:45:33.000+08:00",
-    "fetchedAt": "2026-12-05T11:46:00.177+08:00",
-    "genre": "嘻哈/饒舌 Hip-Hop/Rap",
-    "genreConfidence": 1
+    "videoId": "nLIIaze7h_c",
+    "title": "台語大帝國｜《媽祖帶路，咱作伙行》｜白沙屯媽祖・一路有愛一路同行｜白沙屯媽祖進香歌曲・粉紅超跑｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=nLIIaze7h_c",
+    "thumbnail": "https://i.ytimg.com/vi_webp/nLIIaze7h_c/maxresdefault.webp",
+    "durationSeconds": 178,
+    "publishedAt": "2026-12-05T15:45:37.000+08:00",
+    "fetchedAt": "2026-12-05T15:46:01.054+08:00",
+    "genre": "流行 Pop",
+    "genreConfidence": 0.52
   },
   "allVideoIds": [
+    {
+      "videoId": "nLIIaze7h_c",
+      "title": "台語大帝國｜《媽祖帶路，咱作伙行》｜白沙屯媽祖・一路有愛一路同行｜白沙屯媽祖進香歌曲・粉紅超跑｜筠芙得利【Official MV】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.52
+    },
     {
       "videoId": "PJ73xWYwey8",
       "title": "台語大帝國｜李多娜《毋通甲我當憨人》｜我肯做，不代表我應該！職場台語Rap｜筠芙得利【Official MV】",
