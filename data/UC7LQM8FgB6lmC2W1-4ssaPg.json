@@ -1,19 +1,25 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-05T02:16:17.963+08:00",
+  "lastUpdated": "2026-12-05T18:01:20.429+08:00",
   "latestVideo": {
-    "videoId": "awyjs0WwMyg",
-    "title": "【🌙夜霓裳 - 月下辭】碎丹渡你只為算清舊帳，本夜兔從不稀罕施捨的溫柔｜中華風R&B原創 【Official Lyric Video】",
-    "url": "https://www.youtube.com/watch?v=awyjs0WwMyg",
-    "thumbnail": "https://i.ytimg.com/vi/awyjs0WwMyg/maxresdefault.jpg",
-    "durationSeconds": 241,
-    "publishedAt": "2026-12-04T16:30:18.000+08:00",
-    "fetchedAt": "2026-12-05T02:16:16.861+08:00",
+    "videoId": "6yf3ApcXMLU",
+    "title": "【🌙夜霓裳 - 鴆桃 官方MV】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。｜古風R&B原創 【Official Music Video】",
+    "url": "https://www.youtube.com/watch?v=6yf3ApcXMLU",
+    "thumbnail": "https://i.ytimg.com/vi/6yf3ApcXMLU/maxresdefault.jpg",
+    "durationSeconds": 172,
+    "publishedAt": "2026-12-05T18:00:22.000+08:00",
+    "fetchedAt": "2026-12-05T18:01:18.995+08:00",
     "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 0.48
+    "genreConfidence": 0.88
   },
   "allVideoIds": [
+    {
+      "videoId": "6yf3ApcXMLU",
+      "title": "【🌙夜霓裳 - 鴆桃 官方MV】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。｜古風R&B原創 【Official Music Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.88
+    },
     {
       "videoId": "awyjs0WwMyg",
       "title": "【🌙夜霓裳 - 月下辭】碎丹渡你只為算清舊帳，本夜兔從不稀罕施捨的溫柔｜中華風R&B原創 【Official Lyric Video】",
