@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:11:23.645+08:00",
+  "updatedAt": "2026-12-05T17:16:22.311+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "s9m7dh51GJY",
-        "title": "앞치마를 벗으면",
-        "url": "https://www.youtube.com/watch?v=s9m7dh51GJY",
-        "thumbnail": "https://i.ytimg.com/vi/s9m7dh51GJY/maxresdefault.jpg",
+        "videoId": "sFwUArpYzrE",
+        "title": "나만의 한 시간",
+        "url": "https://www.youtube.com/watch?v=sFwUArpYzrE",
+        "thumbnail": "https://i.ytimg.com/vi/sFwUArpYzrE/maxresdefault.jpg",
         "durationSeconds": 180,
         "publishedAt": "2026-12-04T17:00:04.000+08:00",
-        "fetchedAt": "2026-12-05T16:31:17.198+08:00",
+        "fetchedAt": "2026-12-05T17:16:18.166+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.56
+        "genreConfidence": 0.74
       }
     },
     {
