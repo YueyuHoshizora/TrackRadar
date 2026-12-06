@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-05T15:46:03.298+08:00",
+  "lastUpdated": "2026-12-06T11:46:03.763+08:00",
   "latestVideo": {
-    "videoId": "nLIIaze7h_c",
-    "title": "台語大帝國｜《媽祖帶路，咱作伙行》｜白沙屯媽祖・一路有愛一路同行｜白沙屯媽祖進香歌曲・粉紅超跑｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=nLIIaze7h_c",
-    "thumbnail": "https://i.ytimg.com/vi_webp/nLIIaze7h_c/maxresdefault.webp",
-    "durationSeconds": 178,
-    "publishedAt": "2026-12-05T15:45:37.000+08:00",
-    "fetchedAt": "2026-12-05T15:46:01.054+08:00",
-    "genre": "流行 Pop",
-    "genreConfidence": 0.52
+    "videoId": "mX9ZV_y2BgE",
+    "title": "台語大帝國｜《無你嘛會過》｜經典懷舊台語恰恰｜婚前被背叛，照樣跳恰恰！｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=mX9ZV_y2BgE",
+    "thumbnail": "https://i.ytimg.com/vi_webp/mX9ZV_y2BgE/maxresdefault.webp",
+    "durationSeconds": 211,
+    "publishedAt": "2026-12-06T11:45:32.000+08:00",
+    "fetchedAt": "2026-12-06T11:46:01.144+08:00",
+    "genre": "拉丁 Latin",
+    "genreConfidence": 0.81
   },
   "allVideoIds": [
+    {
+      "videoId": "mX9ZV_y2BgE",
+      "title": "台語大帝國｜《無你嘛會過》｜經典懷舊台語恰恰｜婚前被背叛，照樣跳恰恰！｜筠芙得利【Official MV】",
+      "genre": "拉丁 Latin",
+      "genreConfidence": 0.81
+    },
     {
       "videoId": "nLIIaze7h_c",
       "title": "台語大帝國｜《媽祖帶路，咱作伙行》｜白沙屯媽祖・一路有愛一路同行｜白沙屯媽祖進香歌曲・粉紅超跑｜筠芙得利【Official MV】",
