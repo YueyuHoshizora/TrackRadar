@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:56:16.178+08:00",
+  "updatedAt": "2026-12-06T08:01:14.683+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "zoAN2HsBKdY",
-        "title": "倦了便靠著我肩頭歇｜《餘生伴相守》｜古風原創曲・藏紅妝餘生",
-        "url": "https://www.youtube.com/watch?v=zoAN2HsBKdY",
-        "thumbnail": "https://i.ytimg.com/vi_webp/zoAN2HsBKdY/maxresdefault.webp",
-        "durationSeconds": 253,
-        "publishedAt": "2026-12-04T08:00:08.000+08:00",
-        "fetchedAt": "2026-12-04T08:00:41.140+08:00",
+        "videoId": "VWUEROPGqck",
+        "title": "這一次，換我伴妳左右｜《為妳卸紅妝》｜古風原創曲・緋雪 × 徵羽",
+        "url": "https://www.youtube.com/watch?v=VWUEROPGqck",
+        "thumbnail": "https://i.ytimg.com/vi_webp/VWUEROPGqck/maxresdefault.webp",
+        "durationSeconds": 244,
+        "publishedAt": "2026-12-06T08:00:05.000+08:00",
+        "fetchedAt": "2026-12-06T08:01:06.626+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "genreConfidence": 0.99
       }
     },
     {
