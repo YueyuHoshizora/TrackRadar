@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-06T11:46:03.763+08:00",
+  "lastUpdated": "2026-12-07T11:45:55.236+08:00",
   "latestVideo": {
-    "videoId": "mX9ZV_y2BgE",
-    "title": "台語大帝國｜《無你嘛會過》｜經典懷舊台語恰恰｜婚前被背叛，照樣跳恰恰！｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=mX9ZV_y2BgE",
-    "thumbnail": "https://i.ytimg.com/vi_webp/mX9ZV_y2BgE/maxresdefault.webp",
-    "durationSeconds": 211,
-    "publishedAt": "2026-12-06T11:45:32.000+08:00",
-    "fetchedAt": "2026-12-06T11:46:01.144+08:00",
-    "genre": "拉丁 Latin",
-    "genreConfidence": 0.81
+    "videoId": "1YVvST798b8",
+    "title": "台語大帝國｜Aurora 葵《彼年的初戀》｜日系懷舊台語情歌，唱給回不去的青春｜重回90年代經典台語情歌｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=1YVvST798b8",
+    "thumbnail": "https://i.ytimg.com/vi_webp/1YVvST798b8/maxresdefault.webp",
+    "durationSeconds": 242,
+    "publishedAt": "2026-12-07T11:45:32.000+08:00",
+    "fetchedAt": "2026-12-07T11:45:52.255+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.97
   },
   "allVideoIds": [
+    {
+      "videoId": "1YVvST798b8",
+      "title": "台語大帝國｜Aurora 葵《彼年的初戀》｜日系懷舊台語情歌，唱給回不去的青春｜重回90年代經典台語情歌｜筠芙得利【Official MV】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.97
+    },
     {
       "videoId": "mX9ZV_y2BgE",
       "title": "台語大帝國｜《無你嘛會過》｜經典懷舊台語恰恰｜婚前被背叛，照樣跳恰恰！｜筠芙得利【Official MV】",
