@@ -1,7 +1,7 @@
 {
   "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
   "channelTitle": "修卡迪特AI_創作",
-  "lastUpdated": "2026-11-21T01:10:33.995+08:00",
+  "lastUpdated": "2026-12-07T21:55:42.048+08:00",
   "latestVideo": {
     "videoId": "T-3ePaOC_Nw",
     "title": "A4URA–Make It Move (Official Music Video)",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.52
   },
   "allVideoIds": [
+    {
+      "videoId": "RkWiuU_HTc4",
+      "title": "能量水晶之戰EP06｜七彩能量的起源｜歌曲:UNTIL I COUNT TO ZERO&Your Move My Move",
+      "genre": "動漫/ACG",
+      "genreConfidence": 0.38
+    },
     {
       "videoId": "T-3ePaOC_Nw",
       "title": "A4URA–Make It Move (Official Music Video)",
