@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-08T05:26:00.668+08:00",
+  "updatedAt": "2026-12-08T05:30:58.922+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "6OzcMpOQWr8",
-        "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=6OzcMpOQWr8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/6OzcMpOQWr8/maxresdefault.webp",
-        "durationSeconds": 213,
-        "publishedAt": "2026-12-07T05:30:35.000+08:00",
-        "fetchedAt": "2026-12-07T05:30:42.575+08:00",
+        "videoId": "C-zaYRkGNW0",
+        "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/C-zaYRkGNW0/maxresdefault.webp",
+        "durationSeconds": 154,
+        "publishedAt": "2026-12-08T05:30:23.000+08:00",
+        "fetchedAt": "2026-12-08T05:30:41.775+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.74
+        "genreConfidence": 0.38
       }
     },
     {
