@@ -1,19 +1,25 @@
 {
   "channelId": "UCQOPNojFmmirTrJj7Uy_YpA",
   "channelTitle": "浣月Huanyue",
-  "lastUpdated": "2026-12-02T14:20:29.969+08:00",
+  "lastUpdated": "2026-12-07T17:45:42.300+08:00",
   "latestVideo": {
-    "videoId": "T6ymW_NExlY",
-    "title": "若你也在天涯，可曾望見同一輪明月？｜《一夜相思天涯遠》｜古風中國風歌曲—浣月・【Official Lyric video】",
-    "url": "https://www.youtube.com/watch?v=T6ymW_NExlY",
-    "thumbnail": "https://i.ytimg.com/vi_webp/T6ymW_NExlY/maxresdefault.webp",
-    "durationSeconds": 302,
-    "publishedAt": "2026-12-01T17:45:14.000+08:00",
-    "fetchedAt": "2026-12-01T20:15:29.276+08:00",
+    "videoId": "Qrtn0jeU_4c",
+    "title": "明知不能相守，卻偏偏愛你一生｜古風虐戀《偏偏為你》｜🎧浣月—中國風歌曲【Official Lyric Video】",
+    "url": "https://www.youtube.com/watch?v=Qrtn0jeU_4c",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Qrtn0jeU_4c/maxresdefault.webp",
+    "durationSeconds": 248,
+    "publishedAt": "2026-12-07T17:45:05.000+08:00",
+    "fetchedAt": "2026-12-07T17:45:41.723+08:00",
     "genre": "古風/國風 Chinese Style",
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "Qrtn0jeU_4c",
+      "title": "明知不能相守，卻偏偏愛你一生｜古風虐戀《偏偏為你》｜🎧浣月—中國風歌曲【Official Lyric Video】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
+    },
     {
       "videoId": "T6ymW_NExlY",
       "title": "若你也在天涯，可曾望見同一輪明月？｜《一夜相思天涯遠》｜古風中國風歌曲—浣月・【Official Lyric video】",
