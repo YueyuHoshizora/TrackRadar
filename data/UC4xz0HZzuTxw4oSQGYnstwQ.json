@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-05T17:41:18.288+08:00",
+  "lastUpdated": "2026-12-07T16:05:58.384+08:00",
   "latestVideo": {
     "videoId": "q7h8YrSNe-Y",
     "title": "내일 얘긴 내일",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.64
   },
   "allVideoIds": [
+    {
+      "videoId": "Bu_jGnbDXk0",
+      "title": "Light It Up",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.6
+    },
     {
       "videoId": "-MHS2NDiwcA",
       "title": "내일 얘긴 내일",
