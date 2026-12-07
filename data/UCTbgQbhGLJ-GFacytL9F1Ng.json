@@ -1,7 +1,7 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-07T11:21:24.172+08:00",
+  "lastUpdated": "2026-12-07T12:36:17.921+08:00",
   "latestVideo": {
     "videoId": "BYLApq6PnNI",
     "title": "空音「你隻貓好似我」Official Music Video",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.56
   },
   "allVideoIds": [
+    {
+      "videoId": "s64PsCSVmwE",
+      "title": "我講緊我呀 🐾｜空音 Sorane《你隻貓好似我》",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.34
+    },
     {
       "videoId": "BYLApq6PnNI",
       "title": "空音「你隻貓好似我」Official Music Video",
