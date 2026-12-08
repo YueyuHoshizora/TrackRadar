@@ -1,19 +1,25 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-04T16:45:37.107+08:00",
+  "lastUpdated": "2026-12-08T11:00:33.991+08:00",
   "latestVideo": {
-    "videoId": "USJoAegTQcM",
-    "title": "《如果當時牽了你的手》｜青梅竹馬最遺憾的愛情…如果能重來，我還會選擇你嗎？💔｜華語抒情歌曲",
-    "url": "https://www.youtube.com/watch?v=USJoAegTQcM",
-    "thumbnail": "https://i.ytimg.com/vi/USJoAegTQcM/maxresdefault.jpg",
-    "durationSeconds": 247,
-    "publishedAt": "2026-12-04T11:00:25.000+08:00",
-    "fetchedAt": "2026-12-04T16:45:36.213+08:00",
+    "videoId": "IsiJHRW3acc",
+    "title": "《差一句告白》｜明明兩個人都喜歡，卻誰也不敢先開口…💔｜2026華語抒情情歌｜予安YUAN 原創歌曲",
+    "url": "https://www.youtube.com/watch?v=IsiJHRW3acc",
+    "thumbnail": "https://i.ytimg.com/vi/IsiJHRW3acc/maxresdefault.jpg",
+    "durationSeconds": 258,
+    "publishedAt": "2026-12-08T11:00:25.000+08:00",
+    "fetchedAt": "2026-12-08T11:00:33.159+08:00",
     "genre": "抒情/情歌 Ballad",
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "IsiJHRW3acc",
+      "title": "《差一句告白》｜明明兩個人都喜歡，卻誰也不敢先開口…💔｜2026華語抒情情歌｜予安YUAN 原創歌曲",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "USJoAegTQcM",
       "title": "《如果當時牽了你的手》｜青梅竹馬最遺憾的愛情…如果能重來，我還會選擇你嗎？💔｜華語抒情歌曲",
