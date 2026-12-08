@@ -1,19 +1,25 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-08T11:10:43.825+08:00",
+  "lastUpdated": "2026-12-08T16:30:42.270+08:00",
   "latestVideo": {
-    "videoId": "6yf3ApcXMLU",
-    "title": "【🌙夜霓裳 - 鴆桃 官方MV】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。｜古風R&B原創 【Official Music Video】",
-    "url": "https://www.youtube.com/watch?v=6yf3ApcXMLU",
-    "thumbnail": "https://i.ytimg.com/vi/6yf3ApcXMLU/maxresdefault.jpg",
-    "durationSeconds": 172,
-    "publishedAt": "2026-12-05T18:00:22.000+08:00",
-    "fetchedAt": "2026-12-05T18:01:18.995+08:00",
-    "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 0.88
+    "videoId": "iv_0KLBxJ1E",
+    "title": "【🌙夜霓裳 - 孤山月】江湖夜話｜繁華散盡誰還留？泥濘裡爬起的醜俠，比誰都像個英雄｜中華風R&B原創 【Official Lyric Video】",
+    "url": "https://www.youtube.com/watch?v=iv_0KLBxJ1E",
+    "thumbnail": "https://i.ytimg.com/vi/iv_0KLBxJ1E/maxresdefault.jpg",
+    "durationSeconds": 232,
+    "publishedAt": "2026-12-08T16:30:34.000+08:00",
+    "fetchedAt": "2026-12-08T16:30:41.536+08:00",
+    "genre": "R&B/Soul",
+    "genreConfidence": 0.56
   },
   "allVideoIds": [
+    {
+      "videoId": "iv_0KLBxJ1E",
+      "title": "【🌙夜霓裳 - 孤山月】江湖夜話｜繁華散盡誰還留？泥濘裡爬起的醜俠，比誰都像個英雄｜中華風R&B原創 【Official Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.56
+    },
     {
       "videoId": "6yf3ApcXMLU",
       "title": "【🌙夜霓裳 - 鴆桃 官方MV】三年死寂，是我咽下蝕骨咒毒，換你們一場荒唐太平。｜古風R&B原創 【Official Music Video】",
