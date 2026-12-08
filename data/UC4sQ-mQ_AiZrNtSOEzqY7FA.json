@@ -1,19 +1,25 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-09T05:30:29.904+08:00",
+  "lastUpdated": "2026-12-09T05:35:30.100+08:00",
   "latestVideo": {
-    "videoId": "C-zaYRkGNW0",
-    "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
-    "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0",
-    "thumbnail": "https://i.ytimg.com/vi_webp/C-zaYRkGNW0/maxresdefault.webp",
-    "durationSeconds": 154,
-    "publishedAt": "2026-12-08T05:30:23.000+08:00",
-    "fetchedAt": "2026-12-08T05:30:41.775+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.38
+    "videoId": "X2rMWS0WxdE",
+    "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
+    "url": "https://www.youtube.com/watch?v=X2rMWS0WxdE",
+    "thumbnail": "https://i.ytimg.com/vi_webp/X2rMWS0WxdE/maxresdefault.webp",
+    "durationSeconds": 194,
+    "publishedAt": "2026-12-09T05:30:37.000+08:00",
+    "fetchedAt": "2026-12-09T05:35:27.780+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.46
   },
   "allVideoIds": [
+    {
+      "videoId": "X2rMWS0WxdE",
+      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
+    },
     {
       "videoId": "C-zaYRkGNW0",
       "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -34,13 +40,13 @@
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "差點丟掉的那只杯子，後來種了薄荷｜《缺角白杯》｜Yu Stellar｜星語",
+      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "《你先鬆的手》分手情歌｜不挽留，也不代表不心痛｜Yu Stellar｜星語",
+      "title": "送你上車後，我照常去上那堂課｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
@@ -52,7 +58,7 @@
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "《週六留白》華語抒情歌｜還相愛，未來卻走向不同方向｜Yu Stellar｜星語",
+      "title": "你帶來外地聘書，我卻決定留下｜《週六留白》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -70,7 +76,7 @@
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "《傘下多一寸》華語女聲抒情｜相愛，也為彼此的夢留位置｜Yu Stellar｜星語",
+      "title": "那晚你淋濕半邊，才說起外地的工作｜《傘下多一寸》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
@@ -112,7 +118,7 @@
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
+      "title": "門口的風｜久別重逢系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -148,7 +154,7 @@
     },
     {
       "videoId": "GCmSPIlvD1k",
-      "title": "舊城換了顏色｜回到熟悉的地方，才發現我們都變了｜Yu Stellar｜星語",
+      "title": "舊城換了顏色｜返鄉回憶系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.67
     },
