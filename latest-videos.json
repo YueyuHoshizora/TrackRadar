@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:35:57.900+08:00",
+  "updatedAt": "2026-12-08T09:40:57.196+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -110,15 +110,15 @@
       "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
       "channelTitle": "Zoe. G",
       "latestVideo": {
-        "videoId": "xGNgiDVqgO4",
-        "title": "最靡麗的病態愛情情歌｜《鴆毒》- Zoe. G - 我是ZOE｜暗黑華語情歌-醒不來的，就不醒了｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
-        "url": "https://www.youtube.com/watch?v=xGNgiDVqgO4",
-        "thumbnail": "https://i.ytimg.com/vi/xGNgiDVqgO4/maxresdefault.jpg?v=6b124ff5",
-        "durationSeconds": 297,
-        "publishedAt": "2026-12-05T08:16:01.000+08:00",
-        "fetchedAt": "2026-12-05T08:25:58.382+08:00",
+        "videoId": "9siohScYUso",
+        "title": "我是你手裡，只燒三秒的火光｜《花火》- Zoe. G - 我是ZOE｜卑微的愛｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+        "url": "https://www.youtube.com/watch?v=9siohScYUso",
+        "thumbnail": "https://i.ytimg.com/vi/9siohScYUso/maxresdefault.jpg",
+        "durationSeconds": 208,
+        "publishedAt": "2026-12-08T09:35:44.000+08:00",
+        "fetchedAt": "2026-12-08T09:40:43.169+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.98
+        "genreConfidence": 0.89
       }
     },
     {
