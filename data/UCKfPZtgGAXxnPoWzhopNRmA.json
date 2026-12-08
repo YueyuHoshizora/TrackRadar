@@ -1,17 +1,17 @@
 {
   "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
   "channelTitle": "Breathe And Be",
-  "lastUpdated": "2026-12-09T00:45:51.050+08:00",
+  "lastUpdated": "2026-12-09T00:50:45.656+08:00",
   "latestVideo": {
-    "videoId": "etrxB0RbwMM",
-    "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
-    "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
-    "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
-    "durationSeconds": 224,
-    "publishedAt": "2026-12-02T23:00:20.000+08:00",
-    "fetchedAt": "2026-12-09T00:45:49.707+08:00",
-    "genre": "民謠/Acoustic",
-    "genreConfidence": 0.91
+    "videoId": "uoEQnBQ5o8w",
+    "title": "Rynn《不值得》｜明明不值得，為什麼還捨不得？｜歇斯底里的心碎女聲",
+    "url": "https://www.youtube.com/watch?v=uoEQnBQ5o8w",
+    "thumbnail": "https://i.ytimg.com/vi/uoEQnBQ5o8w/maxresdefault.jpg",
+    "durationSeconds": 250,
+    "publishedAt": "2026-11-28T00:27:28.000+08:00",
+    "fetchedAt": "2026-12-09T00:50:44.769+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.89
   },
   "allVideoIds": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "videoId": "9a7OEE22f5U",
-      "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+      "title": "\"Ali-Abba!\" & \"Land on the Sun at Night?!\" — Jensen Huang U.S. Senate Hearing Remix",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.61
     },
@@ -34,7 +34,7 @@
     },
     {
       "videoId": "uoEQnBQ5o8w",
-      "title": "Rynn《不值得》｜明明不值得，為什麼還捨不得？",
+      "title": "Rynn《不值得》｜明明不值得，為什麼還捨不得？｜歇斯底里的心碎女聲",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.96
     },
