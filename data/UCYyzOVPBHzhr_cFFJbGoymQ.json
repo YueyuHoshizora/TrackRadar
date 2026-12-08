@@ -1,19 +1,25 @@
 {
   "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
   "channelTitle": "安餒An_Nei",
-  "lastUpdated": "2026-12-08T02:10:41.882+08:00",
+  "lastUpdated": "2026-12-08T11:00:28.104+08:00",
   "latestVideo": {
-    "videoId": "CLnhWbFHxRk",
-    "title": "【中國風 - 潮信】今日新人登台唱，明日也成舊人，潮來不問誰稱王，潮去不為誰留痕 🎧 安餒 An_Nei",
-    "url": "https://www.youtube.com/watch?v=CLnhWbFHxRk",
-    "thumbnail": "https://i.ytimg.com/vi_webp/CLnhWbFHxRk/maxresdefault.webp",
-    "durationSeconds": 210,
-    "publishedAt": "2026-12-04T11:00:10.000+08:00",
-    "fetchedAt": "2026-12-04T19:15:30.676+08:00",
-    "genre": "古風/國風 Chinese Style",
+    "videoId": "0xZHcdo3o5c",
+    "title": "【華語抒情 - 我多想再聽見你的聲音】寫給再也無法重逢的人 🎧 安餒 An_Nei",
+    "url": "https://www.youtube.com/watch?v=0xZHcdo3o5c",
+    "thumbnail": "https://i.ytimg.com/vi_webp/0xZHcdo3o5c/maxresdefault.webp",
+    "durationSeconds": 222,
+    "publishedAt": "2026-12-08T11:00:15.000+08:00",
+    "fetchedAt": "2026-12-08T11:00:27.904+08:00",
+    "genre": "抒情/情歌 Ballad",
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "0xZHcdo3o5c",
+      "title": "【華語抒情 - 我多想再聽見你的聲音】寫給再也無法重逢的人 🎧 安餒 An_Nei",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "CLnhWbFHxRk",
       "title": "【中國風 - 潮信】今日新人登台唱，明日也成舊人，潮來不問誰稱王，潮去不為誰留痕 🎧 安餒 An_Nei",
