@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-08T13:45:29.792+08:00",
+  "lastUpdated": "2026-12-08T13:50:29.549+08:00",
   "latestVideo": {
     "videoId": "C-zaYRkGNW0",
     "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
+      "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -28,7 +28,7 @@
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -58,7 +58,7 @@
     },
     {
       "videoId": "r7yY4MBDUJk",
-      "title": "各自的光｜告別祝福系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.84
     },
@@ -70,13 +70,13 @@
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "《傘下多一寸》華語女聲抒情｜相愛，也為彼此的夢留位置｜Yu Stellar｜星語",
+      "title": "愛你，也不想你為我放棄夢想｜《傘下多一寸》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
+      "title": "不必重演｜他們承認愛過，卻沒有要求故事續篇｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
@@ -94,7 +94,7 @@
     },
     {
       "videoId": "MA447lMmjSk",
-      "title": "不再查天氣｜放下執念的華語療癒情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "不再查天氣｜看見他正在笑，她沒再點開那座城市｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.81
     },
@@ -118,7 +118,7 @@
     },
     {
       "videoId": "Y4kP_CzyWGg",
-      "title": "新的通勤｜走出失戀的華語療癒歌曲・夢迴夢｜Yu Stellar｜星語",
+      "title": "新的通勤｜不再經過你，也能把我送到明天｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.66
     },
@@ -142,7 +142,7 @@
     },
     {
       "videoId": "pKpM39ii-Vk",
-      "title": "把名字還我｜七年後，她終於把那句保重說完｜Yu Stellar｜星語",
+      "title": "把名字還我｜你把名字還我，我把背影還給時間｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.75
     },
