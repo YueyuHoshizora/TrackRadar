@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:35:43.007+08:00",
+  "updatedAt": "2026-12-08T16:40:45.213+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria",
+      "channelTitle": "Aria艾莉亞",
       "latestVideo": {
         "videoId": "1GnVEVfsJRQ",
         "title": "各取所需，誰也別假裝委屈｜《平替關係》Aria艾莉亞 Official Lyric Video",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN.作詞｜玥小岑Yueh-tsen.編曲)#粉色態度流行 #糖果流行 #放克流行 #自信女聲 #曲風突破 #首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-08T11:05:42.948+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.99
+        "videoId": "6Su0ihC83Tg",
+        "title": "【完整版】我哭著微笑(玥小岑Yueh-tsen)｜無聲的崩潰只有自己聽到 #華語流行 #華語抒情 #催淚情歌 #心碎女聲 #悲傷抒情 #華語流行音樂 #失戀必聽 #失戀抒情 #心碎治癒",
+        "url": "https://www.youtube.com/watch?v=6Su0ihC83Tg",
+        "thumbnail": "https://i.ytimg.com/vi/6Su0ihC83Tg/maxresdefault.jpg?v=6b0639d3",
+        "durationSeconds": 249,
+        "publishedAt": "2026-11-25T19:30:06.000+08:00",
+        "fetchedAt": "2026-12-08T16:40:40.322+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 1
       }
     },
     {
