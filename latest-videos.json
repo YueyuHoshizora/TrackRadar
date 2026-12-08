@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-09T05:30:47.012+08:00",
+  "updatedAt": "2026-12-09T05:35:45.585+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "C-zaYRkGNW0",
-        "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0",
-        "thumbnail": "https://i.ytimg.com/vi_webp/C-zaYRkGNW0/maxresdefault.webp",
-        "durationSeconds": 154,
-        "publishedAt": "2026-12-08T05:30:23.000+08:00",
-        "fetchedAt": "2026-12-08T05:30:41.775+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.38
+        "videoId": "X2rMWS0WxdE",
+        "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=X2rMWS0WxdE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/X2rMWS0WxdE/maxresdefault.webp",
+        "durationSeconds": 194,
+        "publishedAt": "2026-12-09T05:30:37.000+08:00",
+        "fetchedAt": "2026-12-09T05:35:27.780+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.46
       }
     },
     {
