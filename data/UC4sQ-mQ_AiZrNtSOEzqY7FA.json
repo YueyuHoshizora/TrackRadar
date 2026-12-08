@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-09T00:00:34.587+08:00",
+  "lastUpdated": "2026-12-09T00:05:34.381+08:00",
   "latestVideo": {
     "videoId": "C-zaYRkGNW0",
     "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+      "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -28,7 +28,7 @@
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
+      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -46,13 +46,13 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜走過三世重逢後，他們選擇理解而非復合｜Yu Stellar｜星語",
+      "title": "三生世世｜三世輪迴系華語女聲敘事情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "你帶來外地聘書，我卻決定留下｜《週六留白》｜Yu Stellar｜星語",
+      "title": "《週六留白》華語抒情歌｜還相愛，未來卻走向不同方向｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -64,7 +64,7 @@
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜釋懷系華語愛情歌・夢迴夢終章｜Yu Stellar｜星語",
+      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -76,13 +76,13 @@
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜成熟釋然系華語女聲療癒情歌｜Yu Stellar｜星語",
+      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜舊票根還在書裡，她卻不再等待入夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -94,7 +94,7 @@
     },
     {
       "videoId": "MA447lMmjSk",
-      "title": "不再查天氣｜不再查你那裡，仍真心希望是晴天｜Yu Stellar｜星語",
+      "title": "不再查天氣｜放下執念的華語療癒情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.81
     },
@@ -142,7 +142,7 @@
     },
     {
       "videoId": "pKpM39ii-Vk",
-      "title": "把名字還我｜告別療癒系華語情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "把名字還我｜七年後，她終於把那句保重說完｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.75
     },
