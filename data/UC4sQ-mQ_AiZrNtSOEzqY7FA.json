@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-09T05:00:39.698+08:00",
+  "lastUpdated": "2026-12-09T05:05:29.340+08:00",
   "latestVideo": {
     "videoId": "C-zaYRkGNW0",
     "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -28,7 +28,7 @@
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -40,7 +40,7 @@
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "《你先鬆的手》分手情歌｜不挽留，也不代表不心痛｜Yu Stellar｜星語",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
@@ -70,7 +70,7 @@
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "愛你，也不想你為我放棄夢想｜《傘下多一寸》｜Yu Stellar｜星語",
+      "title": "那晚你淋濕半邊，才說起外地的工作｜《傘下多一寸》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
@@ -112,7 +112,7 @@
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜書店門口那陣風，把他的名字吹了回來｜Yu Stellar｜星語",
+      "title": "門口的風｜久別重逢系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
