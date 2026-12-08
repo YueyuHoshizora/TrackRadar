@@ -1,19 +1,25 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-05T02:16:00.670+08:00",
+  "lastUpdated": "2026-12-08T11:30:31.398+08:00",
   "latestVideo": {
-    "videoId": "UavCUsn3FOo",
-    "title": "《半熟人生》｜我們都在學著長大，有些辛苦只有自己知道 🥺｜療癒系華語抒情歌曲｜EIRYN",
-    "url": "https://www.youtube.com/watch?v=UavCUsn3FOo",
-    "thumbnail": "https://i.ytimg.com/vi/UavCUsn3FOo/maxresdefault.jpg",
-    "durationSeconds": 270,
-    "publishedAt": "2026-12-04T11:30:32.000+08:00",
-    "fetchedAt": "2026-12-05T02:16:00.109+08:00",
+    "videoId": "EmVhLiVfvUk",
+    "title": "《隔著整個世界想你》有些人明明很愛，卻只能隔著螢幕說晚安🥺｜遠距離戀愛必聽催淚情歌｜",
+    "url": "https://www.youtube.com/watch?v=EmVhLiVfvUk",
+    "thumbnail": "https://i.ytimg.com/vi/EmVhLiVfvUk/maxresdefault.jpg",
+    "durationSeconds": 253,
+    "publishedAt": "2026-12-08T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T11:30:30.783+08:00",
     "genre": "抒情/情歌 Ballad",
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "EmVhLiVfvUk",
+      "title": "《隔著整個世界想你》有些人明明很愛，卻只能隔著螢幕說晚安🥺｜遠距離戀愛必聽催淚情歌｜",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "UavCUsn3FOo",
       "title": "《半熟人生》｜我們都在學著長大，有些辛苦只有自己知道 🥺｜療癒系華語抒情歌曲｜EIRYN",
