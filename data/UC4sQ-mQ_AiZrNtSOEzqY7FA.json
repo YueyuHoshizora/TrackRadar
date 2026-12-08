@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-08T21:50:33.792+08:00",
+  "lastUpdated": "2026-12-08T21:55:33.527+08:00",
   "latestVideo": {
     "videoId": "C-zaYRkGNW0",
     "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
@@ -16,19 +16,19 @@
   "allVideoIds": [
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "加班後的公車上，我把通知按成靜音｜《末班以前》｜Yu Stellar｜星語",
+      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -70,7 +70,7 @@
     },
     {
       "videoId": "JpBeA3cZv7I",
-      "title": "那晚你淋濕半邊，才說起外地的工作｜《傘下多一寸》｜Yu Stellar｜星語",
+      "title": "《傘下多一寸》華語女聲抒情｜相愛，也為彼此的夢留位置｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.89
     },
@@ -106,7 +106,7 @@
     },
     {
       "videoId": "rEz--cFOPPM",
-      "title": "房間向南｜溫暖療癒系華語生活情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "房間向南｜她把舊照片收進相簿，不再藏回箱底｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -124,13 +124,13 @@
     },
     {
       "videoId": "a6kOtgpgWZE",
-      "title": "同一本書｜他們同時伸手拿書，才看見彼此｜Yu Stellar｜星語",
+      "title": "同一本書｜兜兜轉轉，我們竟在同一頁再次相遇｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "l_RDCscf5iY",
-      "title": "天亮之後｜夢醒後她沒有再睡，第一次吃完早餐｜Yu Stellar｜星語",
+      "title": "天亮之後｜天亮沒有帶走你，只是把我帶回自己｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.83
     },
