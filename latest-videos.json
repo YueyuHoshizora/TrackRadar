@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:45:42.874+08:00",
+  "updatedAt": "2026-12-08T15:50:44.801+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "HZMO27XCqhM",
-        "title": "💔「笑我太過認真」原來我的深情/對你而言只是遊戲/留下的/只有我的心碎",
-        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
-        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADI8GIgVAXABZrtqeBVziQeD1Acg",
-        "durationSeconds": 295,
-        "publishedAt": "2026-12-04T20:56:37.000+08:00",
-        "fetchedAt": "2026-12-08T10:50:28.910+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.94
+        "videoId": "K7DOcC1QEsU",
+        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
+        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
+        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CKjt3tgGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLBH3UIKhHMbBYoHEsP9jI7TnXAxlA",
+        "durationSeconds": 239,
+        "publishedAt": "2026-11-24T01:10:47.000+08:00",
+        "fetchedAt": "2026-12-08T15:50:29.514+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.34
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "ols51NMaY4U",
-        "title": "【心意詞】這一次我不要了，連同妳的名字《我不要了》｜華語失戀抒情｜頌心意 × 霧月 Xiaoloulou【Official MV】",
-        "url": "https://www.youtube.com/watch?v=ols51NMaY4U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/ols51NMaY4U/maxresdefault.webp?v=6b151296",
-        "durationSeconds": 257,
-        "publishedAt": "2026-12-07T12:00:09.000+08:00",
-        "fetchedAt": "2026-12-08T10:55:36.638+08:00",
+        "videoId": "QfqjqhH2wIo",
+        "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=QfqjqhH2wIo",
+        "thumbnail": "https://i.ytimg.com/vi/QfqjqhH2wIo/maxresdefault.jpg?v=6b1024b6",
+        "durationSeconds": 209,
+        "publishedAt": "2026-12-03T12:00:10.000+08:00",
+        "fetchedAt": "2026-12-08T15:50:35.766+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.75
       }
     },
     {
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
