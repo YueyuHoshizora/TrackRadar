@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:45:49.332+08:00",
+  "updatedAt": "2026-12-09T22:50:51.249+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "eKu_ZlB8EXw",
-        "title": "《無月歸處》原來無月這一夜 有你便勝過故鄉｜《清羽傳》古風仙俠原創曲",
-        "url": "https://www.youtube.com/watch?v=eKu_ZlB8EXw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/eKu_ZlB8EXw/maxresdefault.webp",
-        "durationSeconds": 240,
-        "publishedAt": "2026-12-08T08:00:16.000+08:00",
-        "fetchedAt": "2026-12-08T08:00:54.082+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "videoId": "6vrsSZC1HHU",
+        "title": "《最好沒關係》｜女友笑著說「沒關係」，千萬別真的信｜原創男女對唱",
+        "url": "https://www.youtube.com/watch?v=6vrsSZC1HHU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/6vrsSZC1HHU/maxresdefault.webp",
+        "durationSeconds": 236,
+        "publishedAt": "2026-11-25T00:51:24.000+08:00",
+        "fetchedAt": "2026-12-09T22:50:41.635+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.77
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "q7h8YrSNe-Y",
-        "title": "내일 얘긴 내일",
-        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
-        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
-        "durationSeconds": 172,
-        "publishedAt": "2026-12-04T17:00:19.000+08:00",
-        "fetchedAt": "2026-12-09T07:55:43.142+08:00",
+        "videoId": "SVZoXGw9-BU",
+        "title": "Keep the Change",
+        "url": "https://www.youtube.com/watch?v=SVZoXGw9-BU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/SVZoXGw9-BU/maxresdefault.webp",
+        "durationSeconds": 124,
+        "publishedAt": "2026-12-01T10:00:08.000+08:00",
+        "fetchedAt": "2026-12-09T22:50:47.840+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.66
+        "genreConfidence": 0.67
       }
     },
     {
