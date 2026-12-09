@@ -1,7 +1,7 @@
 {
   "channelId": "UCZVT570EWJ64ibL-re9CFpQ",
   "channelTitle": "九黎月",
-  "lastUpdated": "2026-12-09T02:05:55.201+08:00",
+  "lastUpdated": "2026-12-09T17:00:39.659+08:00",
   "latestVideo": {
     "videoId": "NCQnPrgDO0s",
     "title": "【華語流行 - 帶刺】帶刺的嫵媚是我盛開的鮮豔 🎧 －九黎月｜Dark Electro Pop原創【Official Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.95
   },
   "allVideoIds": [
+    {
+      "videoId": "IN49xcOLCdE",
+      "title": "【華語抒情 - 埋葬】這段愛是你親手栽，這一次換我親手埋 🎧 －九黎月｜Pop Ballad原創【Official Lyric Video】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "NCQnPrgDO0s",
       "title": "【華語流行 - 帶刺】帶刺的嫵媚是我盛開的鮮豔 🎧 －九黎月｜Dark Electro Pop原創【Official Lyric Video】",
