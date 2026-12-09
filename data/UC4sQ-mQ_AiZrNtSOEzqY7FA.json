@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-09T20:55:34.911+08:00",
+  "lastUpdated": "2026-12-09T21:00:30.058+08:00",
   "latestVideo": {
     "videoId": "X2rMWS0WxdE",
     "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "《朝東的房間》華語民謠流行｜一個人搬家，開始自己的生活｜Yu Stellar｜星語",
+      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
@@ -52,7 +52,7 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜三世輪迴系華語女聲敘事情歌｜Yu Stellar｜星語",
+      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
@@ -82,13 +82,13 @@
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
+      "title": "不必重演｜他們承認愛過，卻沒有要求故事續篇｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜舊票根還在書裡，她卻不再等待入夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜睡前療癒系華語女聲歌曲・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -124,7 +124,7 @@
     },
     {
       "videoId": "Y4kP_CzyWGg",
-      "title": "新的通勤｜走出失戀的華語療癒歌曲・夢迴夢｜Yu Stellar｜星語",
+      "title": "新的通勤｜經過舊路口那天，她終於沒有錯過站｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.66
     },
