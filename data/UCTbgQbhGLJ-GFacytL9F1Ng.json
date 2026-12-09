@@ -1,19 +1,25 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-09T09:50:43.598+08:00",
+  "lastUpdated": "2026-12-09T09:55:45.589+08:00",
   "latestVideo": {
-    "videoId": "Bg97iuHQcoc",
-    "title": "達絲琪 feat. LUNARIA「銀河冒險日記」Official Music Video",
-    "url": "https://www.youtube.com/watch?v=Bg97iuHQcoc",
-    "thumbnail": "https://i.ytimg.com/vi/Bg97iuHQcoc/maxresdefault.jpg",
-    "durationSeconds": 269,
-    "publishedAt": "2026-12-05T08:40:36.000+08:00",
-    "fetchedAt": "2026-12-09T09:50:42.541+08:00",
-    "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.35
+    "videoId": "29-UfeTwMtU",
+    "title": "空音 × 玥小岑〈凌晨兩點的溫暖〉｜台北雨夜・故事 OFFICIAL MUSIC VIDEO",
+    "url": "https://www.youtube.com/watch?v=29-UfeTwMtU",
+    "thumbnail": "https://i.ytimg.com/vi/29-UfeTwMtU/maxresdefault.jpg",
+    "durationSeconds": 213,
+    "publishedAt": "2026-12-09T09:51:49.000+08:00",
+    "fetchedAt": "2026-12-09T09:55:43.597+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.68
   },
   "allVideoIds": [
+    {
+      "videoId": "29-UfeTwMtU",
+      "title": "空音 × 玥小岑〈凌晨兩點的溫暖〉｜台北雨夜・故事 OFFICIAL MUSIC VIDEO",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.68
+    },
     {
       "videoId": "s64PsCSVmwE",
       "title": "我講緊我呀 🐾｜空音 Sorane《你隻貓好似我》",
