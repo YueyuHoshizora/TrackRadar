@@ -1,19 +1,25 @@
 {
   "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
   "channelTitle": "Violet 紫羅蘭",
-  "lastUpdated": "2026-12-03T08:15:40.203+08:00",
+  "lastUpdated": "2026-12-09T11:05:43.198+08:00",
   "latestVideo": {
-    "videoId": "TjBrgFMBwAo",
-    "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
-    "url": "https://www.youtube.com/watch?v=TjBrgFMBwAo",
-    "thumbnail": "https://i.ytimg.com/vi/TjBrgFMBwAo/maxresdefault.jpg",
-    "durationSeconds": 299,
-    "publishedAt": "2026-12-03T07:23:25.000+08:00",
-    "fetchedAt": "2026-12-03T08:15:39.771+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.64
+    "videoId": "LYZzTo5F7jI",
+    "title": "抽象水墨廣東歌《言下之意》MV 🎧｜誰若說穿了 轉眼之間會化作氣泡 🫧｜Violet紫羅蘭",
+    "url": "https://www.youtube.com/watch?v=LYZzTo5F7jI",
+    "thumbnail": "https://i.ytimg.com/vi/LYZzTo5F7jI/maxresdefault.jpg",
+    "durationSeconds": 259,
+    "publishedAt": "2026-12-09T11:02:56.000+08:00",
+    "fetchedAt": "2026-12-09T11:05:43.046+08:00",
+    "genre": "古風/國風 Chinese Style",
+    "genreConfidence": 0.52
   },
   "allVideoIds": [
+    {
+      "videoId": "LYZzTo5F7jI",
+      "title": "抽象水墨廣東歌《言下之意》MV 🎧｜誰若說穿了 轉眼之間會化作氣泡 🫧｜Violet紫羅蘭",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.52
+    },
     {
       "videoId": "TjBrgFMBwAo",
       "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
