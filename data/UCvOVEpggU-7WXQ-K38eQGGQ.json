@@ -1,7 +1,7 @@
 {
   "channelId": "UCvOVEpggU-7WXQ-K38eQGGQ",
   "channelTitle": "Moyamina",
-  "lastUpdated": "2026-12-03T05:15:39.784+08:00",
+  "lastUpdated": "2026-12-09T23:45:42.679+08:00",
   "latestVideo": {
     "videoId": "A_8xJq8hCcs",
     "title": "死神等了她一生，只為邀她共舞《First & Last》｜暗黑探戈・The Last Step 前傳",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.36
   },
   "allVideoIds": [
+    {
+      "videoId": "XTX9VbVat1M",
+      "title": "你想要我放過你？太晚了《No Alibi. No Excuse.》｜另類搖滾",
+      "genre": "搖滾 Rock",
+      "genreConfidence": 0.83
+    },
     {
       "videoId": "A_8xJq8hCcs",
       "title": "死神等了她一生，只為邀她共舞《First & Last》｜暗黑探戈・The Last Step 前傳",
