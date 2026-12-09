@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:20:41.672+08:00",
+  "updatedAt": "2026-12-09T17:25:41.442+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "REt0iLuTBmc",
-        "title": "台語大帝國｜《無我陪你的日子》紀時宇｜2000年代風格・台語深情失戀情歌｜明明還愛你，卻只能祝福你｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=REt0iLuTBmc",
-        "thumbnail": "https://i.ytimg.com/vi_webp/REt0iLuTBmc/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-12-08T15:45:12.000+08:00",
-        "fetchedAt": "2026-12-08T15:55:30.962+08:00",
+        "videoId": "zIfaQOG_C3s",
+        "title": "台語大帝國｜李多娜《我想欲做夢》｜當了媽媽以後，還能有自己的夢想嗎？｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=zIfaQOG_C3s",
+        "thumbnail": "https://i.ytimg.com/vi_webp/zIfaQOG_C3s/maxresdefault.webp",
+        "durationSeconds": 179,
+        "publishedAt": "2026-12-09T17:24:47.000+08:00",
+        "fetchedAt": "2026-12-09T17:25:29.642+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.54
       }
     },
     {
