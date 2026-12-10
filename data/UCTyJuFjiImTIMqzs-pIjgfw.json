@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-09T17:25:30.836+08:00",
+  "lastUpdated": "2026-12-10T11:45:31.881+08:00",
   "latestVideo": {
-    "videoId": "zIfaQOG_C3s",
-    "title": "台語大帝國｜李多娜《我想欲做夢》｜當了媽媽以後，還能有自己的夢想嗎？｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=zIfaQOG_C3s",
-    "thumbnail": "https://i.ytimg.com/vi_webp/zIfaQOG_C3s/maxresdefault.webp",
-    "durationSeconds": 179,
-    "publishedAt": "2026-12-09T17:24:47.000+08:00",
-    "fetchedAt": "2026-12-09T17:25:29.642+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.54
+    "videoId": "mm6Ta6bs2Uw",
+    "title": "台語大帝國｜李多娜《我嘛想欲》｜台語R&B饒舌・別人眼中的幸福｜原來我們都在羨慕彼此的人生｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=mm6Ta6bs2Uw",
+    "thumbnail": "https://i.ytimg.com/vi/mm6Ta6bs2Uw/maxresdefault.jpg",
+    "durationSeconds": 221,
+    "publishedAt": "2026-12-10T11:45:20.000+08:00",
+    "fetchedAt": "2026-12-10T11:45:29.724+08:00",
+    "genre": "嘻哈/饒舌 Hip-Hop/Rap",
+    "genreConfidence": 0.52
   },
   "allVideoIds": [
+    {
+      "videoId": "mm6Ta6bs2Uw",
+      "title": "台語大帝國｜李多娜《我嘛想欲》｜台語R&B饒舌・別人眼中的幸福｜原來我們都在羨慕彼此的人生｜筠芙得利【Official MV】",
+      "genre": "嘻哈/饒舌 Hip-Hop/Rap",
+      "genreConfidence": 0.52
+    },
     {
       "videoId": "zIfaQOG_C3s",
       "title": "台語大帝國｜李多娜《我想欲做夢》｜當了媽媽以後，還能有自己的夢想嗎？｜筠芙得利【Official MV】",
