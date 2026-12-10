@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:45:54.878+08:00",
+  "updatedAt": "2026-12-10T23:50:47.278+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "0ka7VGXFbUg",
-        "title": "A4URA音樂小劇場｜當世界隨時都會有音樂出現時｜02",
-        "url": "https://www.youtube.com/watch?v=0ka7VGXFbUg",
-        "thumbnail": "https://i.ytimg.com/vi/0ka7VGXFbUg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgVChCMA8=&rs=AOn4CLDWguX904_Hiu_y0uibEu07cBKgBA",
-        "durationSeconds": 113,
-        "publishedAt": "2026-11-19T15:01:38.000+08:00",
-        "fetchedAt": "2026-12-10T23:40:28.099+08:00",
+        "videoId": "RkWiuU_HTc4",
+        "title": "能量水晶之戰EP06｜七彩能量的起源｜歌曲:UNTIL I COUNT TO ZERO&Your Move My Move",
+        "url": "https://www.youtube.com/watch?v=RkWiuU_HTc4",
+        "thumbnail": "https://i.ytimg.com/vi_webp/RkWiuU_HTc4/maxresdefault.webp?v=6b181ea0",
+        "durationSeconds": 1108,
+        "publishedAt": "2026-12-07T22:00:11.000+08:00",
+        "fetchedAt": "2026-12-10T23:50:27.619+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.84
+        "genreConfidence": 0.42
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "QfqjqhH2wIo",
-        "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
-        "url": "https://www.youtube.com/watch?v=QfqjqhH2wIo",
-        "thumbnail": "https://i.ytimg.com/vi/QfqjqhH2wIo/maxresdefault.jpg?v=6b1024b6",
-        "durationSeconds": 209,
-        "publishedAt": "2026-12-03T12:00:10.000+08:00",
-        "fetchedAt": "2026-12-10T23:45:41.321+08:00",
+        "videoId": "tX3BXjgMdjY",
+        "title": "【霧月詞】妳和我在一起，卻不如妳在心裡《倦鳥》｜傷感抒情｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=tX3BXjgMdjY",
+        "thumbnail": "https://i.ytimg.com/vi_webp/tX3BXjgMdjY/maxresdefault.webp?v=6b11753c",
+        "durationSeconds": 210,
+        "publishedAt": "2026-12-04T12:00:08.000+08:00",
+        "fetchedAt": "2026-12-10T23:50:39.820+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.76
+        "genreConfidence": 0.98
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "6vrsSZC1HHU",
-        "title": "《最好沒關係》｜女友笑著說「沒關係」，千萬別真的信｜原創男女對唱",
-        "url": "https://www.youtube.com/watch?v=6vrsSZC1HHU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/6vrsSZC1HHU/maxresdefault.webp",
-        "durationSeconds": 236,
-        "publishedAt": "2026-11-25T00:51:24.000+08:00",
-        "fetchedAt": "2026-12-10T23:45:44.532+08:00",
+        "videoId": "fJkCgecSDEQ",
+        "title": "《等到雨晴》「那你帶我走。」我們會一直在一起吧？｜原創音樂短劇",
+        "url": "https://www.youtube.com/watch?v=fJkCgecSDEQ",
+        "thumbnail": "https://i.ytimg.com/vi/fJkCgecSDEQ/maxresdefault.jpg",
+        "durationSeconds": 798,
+        "publishedAt": "2026-11-18T22:44:50.000+08:00",
+        "fetchedAt": "2026-12-10T23:50:40.601+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.77
+        "genreConfidence": 0.69
       }
     },
     {
