@@ -1,22 +1,28 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-11T05:25:29.871+08:00",
+  "lastUpdated": "2026-12-11T05:30:30.100+08:00",
   "latestVideo": {
-    "videoId": "gnhqJldHz3g",
-    "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
-    "url": "https://www.youtube.com/watch?v=gnhqJldHz3g",
-    "thumbnail": "https://i.ytimg.com/vi_webp/gnhqJldHz3g/maxresdefault.webp",
-    "durationSeconds": 188,
-    "publishedAt": "2026-12-10T05:30:13.000+08:00",
-    "fetchedAt": "2026-12-10T05:55:27.691+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.53
+    "videoId": "A5CJXqdKJ6E",
+    "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+    "url": "https://www.youtube.com/watch?v=A5CJXqdKJ6E",
+    "thumbnail": "https://i.ytimg.com/vi_webp/A5CJXqdKJ6E/maxresdefault.webp",
+    "durationSeconds": 180,
+    "publishedAt": "2026-12-11T05:30:22.000+08:00",
+    "fetchedAt": "2026-12-11T05:30:27.745+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.38
   },
   "allVideoIds": [
     {
+      "videoId": "A5CJXqdKJ6E",
+      "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.38
+    },
+    {
       "videoId": "gnhqJldHz3g",
-      "title": "《多添一副碗筷》溫暖華語歌曲｜朋友的陪伴，不是誰的替代｜Yu Stellar｜星語",
+      "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -34,13 +40,13 @@
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "加班後的公車上，我把通知按成靜音｜《末班以前》｜Yu Stellar｜星語",
+      "title": "《末班以前》華語女聲抒情｜給下班後還在硬撐的你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -58,13 +64,13 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜走過三世重逢後，他們選擇理解而非復合｜Yu Stellar｜星語",
+      "title": "三生世世｜三世輪迴系華語女聲敘事情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "你帶來外地聘書，我卻決定留下｜《週六留白》｜Yu Stellar｜星語",
+      "title": "《週六留白》華語抒情歌｜還相愛，未來卻走向不同方向｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -94,7 +100,7 @@
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜舊票根還在書裡，她卻不再等待入夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -130,19 +136,19 @@
     },
     {
       "videoId": "Y4kP_CzyWGg",
-      "title": "新的通勤｜經過舊路口那天，她終於沒有錯過站｜Yu Stellar｜星語",
+      "title": "新的通勤｜走出失戀的華語療癒歌曲・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.66
     },
     {
       "videoId": "a6kOtgpgWZE",
-      "title": "同一本書｜他們同時伸手拿書，才看見彼此｜Yu Stellar｜星語",
+      "title": "同一本書｜命運重逢系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "l_RDCscf5iY",
-      "title": "天亮之後｜夢醒後她沒有再睡，第一次吃完早餐｜Yu Stellar｜星語",
+      "title": "天亮之後｜失戀療癒系華語女聲情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.83
     },
