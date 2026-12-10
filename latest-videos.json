@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:40:52.140+08:00",
+  "updatedAt": "2026-12-10T23:45:54.878+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -33,7 +33,7 @@
     },
     {
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
-      "channelTitle": "COYA",
+      "channelTitle": "COYA可夜",
       "latestVideo": {
         "videoId": "UZBcLWPvBoc",
         "title": "一棒打碎凌霄殿，卻打不碎寫好的天命 ☁️｜《悟空》｜可夜｜史詩暗黑新國風｜西遊記？｜異聞錄｜Official MV",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "-BjX_GFY2pk",
-        "title": "姐，那我們到底算什麼？《未曾抵達的我們》9:16 完整版｜雙女主・百合・GL 原創小說改編微電影・霧月 Xiaoloulou",
-        "url": "https://www.youtube.com/watch?v=-BjX_GFY2pk",
-        "thumbnail": "https://i.ytimg.com/vi/-BjX_GFY2pk/maxresdefault.jpg?v=6b13a3c8",
-        "durationSeconds": 1572,
-        "publishedAt": "2026-12-05T15:00:08.000+08:00",
-        "fetchedAt": "2026-12-10T23:40:41.193+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.89
+        "videoId": "QfqjqhH2wIo",
+        "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=QfqjqhH2wIo",
+        "thumbnail": "https://i.ytimg.com/vi/QfqjqhH2wIo/maxresdefault.jpg?v=6b1024b6",
+        "durationSeconds": 209,
+        "publishedAt": "2026-12-03T12:00:10.000+08:00",
+        "fetchedAt": "2026-12-10T23:45:41.321+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.76
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "Mk9MqoN4CqU",
-        "title": "重返1979跳迪斯可 #Gemini超行精采玩大的 #復古音樂 #復古穿搭 #dance #classic #film",
-        "url": "https://www.youtube.com/watch?v=Mk9MqoN4CqU",
-        "thumbnail": "https://i.ytimg.com/vi/Mk9MqoN4CqU/maxresdefault.jpg",
-        "durationSeconds": 66,
-        "publishedAt": "2026-11-26T19:04:42.000+08:00",
-        "fetchedAt": "2026-12-10T23:40:41.736+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.41
+        "videoId": "6vrsSZC1HHU",
+        "title": "《最好沒關係》｜女友笑著說「沒關係」，千萬別真的信｜原創男女對唱",
+        "url": "https://www.youtube.com/watch?v=6vrsSZC1HHU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/6vrsSZC1HHU/maxresdefault.webp",
+        "durationSeconds": 236,
+        "publishedAt": "2026-11-25T00:51:24.000+08:00",
+        "fetchedAt": "2026-12-10T23:45:44.532+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.77
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "RJEA5rDY0UI",
-        "title": "막차 말고 걸어",
-        "url": "https://www.youtube.com/watch?v=RJEA5rDY0UI",
-        "thumbnail": "https://i.ytimg.com/vi/RJEA5rDY0UI/maxresdefault.jpg",
-        "durationSeconds": 174,
-        "publishedAt": "2026-12-04T17:00:17.000+08:00",
-        "fetchedAt": "2026-12-10T23:25:43.535+08:00",
+        "videoId": "q7h8YrSNe-Y",
+        "title": "내일 얘긴 내일",
+        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
+        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
+        "durationSeconds": 172,
+        "publishedAt": "2026-12-04T17:00:19.000+08:00",
+        "fetchedAt": "2026-12-10T23:45:49.200+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.33
+        "genreConfidence": 0.67
       }
     },
     {
