@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:50:48.770+08:00",
+  "updatedAt": "2026-12-10T09:55:46.019+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "tX3BXjgMdjY",
-        "title": "【霧月詞】妳和我在一起，卻不如妳在心裡《倦鳥》｜傷感抒情｜霧月 Xiaoloulou【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=tX3BXjgMdjY",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tX3BXjgMdjY/maxresdefault.webp?v=6b11753c",
-        "durationSeconds": 210,
-        "publishedAt": "2026-12-04T12:00:08.000+08:00",
-        "fetchedAt": "2026-12-10T09:50:39.076+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "videoId": "R33nB8H3A6k",
+        "title": "【霧月詞】就算這是毀滅，我也會再靠近一點《The Shape of Missing Her》｜深夜傷感 R&B｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=R33nB8H3A6k",
+        "thumbnail": "https://i.ytimg.com/vi_webp/R33nB8H3A6k/maxresdefault.webp?v=6b1849ef",
+        "durationSeconds": 239,
+        "publishedAt": "2026-12-09T12:00:09.000+08:00",
+        "fetchedAt": "2026-12-10T09:55:36.926+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 1
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "pisxUAvEnDY",
-        "title": "藏紅妝｜第43集：師姐，別捏了！",
-        "url": "https://www.youtube.com/watch?v=pisxUAvEnDY",
-        "thumbnail": "https://i.ytimg.com/vi/pisxUAvEnDY/maxresdefault.jpg",
-        "durationSeconds": 144,
-        "publishedAt": "2026-12-02T17:31:43.000+08:00",
-        "fetchedAt": "2026-12-10T09:50:38.572+08:00",
+        "videoId": "eKu_ZlB8EXw",
+        "title": "《無月歸處》原來無月這一夜 有你便勝過故鄉｜《清羽傳》古風仙俠原創曲",
+        "url": "https://www.youtube.com/watch?v=eKu_ZlB8EXw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/eKu_ZlB8EXw/maxresdefault.webp",
+        "durationSeconds": 240,
+        "publishedAt": "2026-12-08T08:00:16.000+08:00",
+        "fetchedAt": "2026-12-10T09:55:37.432+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.75
+        "genreConfidence": 1
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "s9m7dh51GJY",
-        "title": "앞치마를 벗으면",
-        "url": "https://www.youtube.com/watch?v=s9m7dh51GJY",
-        "thumbnail": "https://i.ytimg.com/vi/s9m7dh51GJY/maxresdefault.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-04T17:00:04.000+08:00",
-        "fetchedAt": "2026-12-10T09:50:43.053+08:00",
+        "videoId": "q7h8YrSNe-Y",
+        "title": "내일 얘긴 내일",
+        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
+        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
+        "durationSeconds": 172,
+        "publishedAt": "2026-12-04T17:00:19.000+08:00",
+        "fetchedAt": "2026-12-10T09:55:42.983+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.56
+        "genreConfidence": 0.63
       }
     },
     {
