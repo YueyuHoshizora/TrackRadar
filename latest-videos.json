@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-11T05:25:43.566+08:00",
+  "updatedAt": "2026-12-11T05:30:44.903+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "gnhqJldHz3g",
-        "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=gnhqJldHz3g",
-        "thumbnail": "https://i.ytimg.com/vi_webp/gnhqJldHz3g/maxresdefault.webp",
-        "durationSeconds": 188,
-        "publishedAt": "2026-12-10T05:30:13.000+08:00",
-        "fetchedAt": "2026-12-10T05:55:27.691+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.53
+        "videoId": "A5CJXqdKJ6E",
+        "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=A5CJXqdKJ6E",
+        "thumbnail": "https://i.ytimg.com/vi_webp/A5CJXqdKJ6E/maxresdefault.webp",
+        "durationSeconds": 180,
+        "publishedAt": "2026-12-11T05:30:22.000+08:00",
+        "fetchedAt": "2026-12-11T05:30:27.745+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.38
       }
     },
     {
