@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:25:47.180+08:00",
+  "updatedAt": "2026-12-10T23:30:50.470+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "N0cx06d8f4I",
-        "title": "能量水晶之戰EP05｜色彩節奏與封印｜歌曲:Color Rhythm",
-        "url": "https://www.youtube.com/watch?v=N0cx06d8f4I",
-        "thumbnail": "https://i.ytimg.com/vi_webp/N0cx06d8f4I/maxresdefault.webp",
-        "durationSeconds": 638,
-        "publishedAt": "2026-10-25T01:39:30.000+08:00",
-        "fetchedAt": "2026-12-10T22:00:29.427+08:00",
-        "genre": "動漫/ACG",
-        "genreConfidence": 0.57
+        "videoId": "jPI0hGe_x_E",
+        "title": "女團A4URA｜『Candy Rhythm 』｜Official Music Video",
+        "url": "https://www.youtube.com/watch?v=jPI0hGe_x_E",
+        "thumbnail": "https://i.ytimg.com/vi/jPI0hGe_x_E/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRCg6MA8=&rs=AOn4CLA5nQUzAXzcNFpvunMhNMUV6QG55Q",
+        "durationSeconds": 204,
+        "publishedAt": "2026-11-08T10:33:59.000+08:00",
+        "fetchedAt": "2026-12-10T23:30:29.523+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.73
       }
     },
     {
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "HZMO27XCqhM",
-        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
-        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
-        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADI8GIgVAXABZrtqeBVziQeD1Acg",
-        "durationSeconds": 295,
-        "publishedAt": "2026-12-04T20:56:37.000+08:00",
-        "fetchedAt": "2026-12-09T09:55:30.107+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.63
+        "videoId": "YTXEaaw9Nbw",
+        "title": "🔥《一起回家》｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影COME HOME TOGETHER｜Tomorrow Frontier 2147｜Original Cinematic",
+        "url": "https://www.youtube.com/watch?v=YTXEaaw9Nbw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/YTXEaaw9Nbw/maxresdefault.webp",
+        "durationSeconds": 297,
+        "publishedAt": "2026-11-12T20:07:52.000+08:00",
+        "fetchedAt": "2026-12-10T23:30:32.751+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.36
       }
     },
     {
@@ -499,13 +499,13 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN.作詞｜玥小岑Yueh-tsen.編曲)#粉色態度流行 #糖果流行 #放克流行 #自信女聲 #曲風突破 #首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-10T10:00:43.535+08:00",
+        "videoId": "1U6CfgM8OD0",
+        "title": "【完整版】粉紅色的我（言YAN.作詞｜玥小岑Yueh-tsen.編曲)｜我的故事由我親手上色#華語流行 #粉色態度流行 #糖果流行 #放克流行 #自信女聲 #曲風突破 #首次合作",
+        "url": "https://www.youtube.com/watch?v=1U6CfgM8OD0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1U6CfgM8OD0/maxresdefault.webp?v=6b10c964",
+        "durationSeconds": 179,
+        "publishedAt": "2026-12-03T19:30:10.000+08:00",
+        "fetchedAt": "2026-12-10T23:30:45.601+08:00",
         "genre": "流行 Pop",
         "genreConfidence": 1
       }
