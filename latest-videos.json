@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:50:43.120+08:00",
+  "updatedAt": "2026-12-10T19:55:42.931+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -319,15 +319,15 @@
       "channelId": "UCfvzOpMeQgtv3_NPqv-yrqA",
       "channelTitle": "Vera Studio",
       "latestVideo": {
-        "videoId": "nYSTbkwjPIg",
-        "title": "🐔《黃皮膚不是原罪》｜亞洲人的命從來不廉價，公義不該選擇膚色｜Official Music Video",
-        "url": "https://www.youtube.com/watch?v=nYSTbkwjPIg",
-        "thumbnail": "https://i.ytimg.com/vi/nYSTbkwjPIg/maxresdefault.jpg",
-        "durationSeconds": 199,
-        "publishedAt": "2026-12-09T19:27:55.000+08:00",
-        "fetchedAt": "2026-12-09T19:30:35.487+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.75
+        "videoId": "NjsP410_NKE",
+        "title": "🌱《反作用》｜越想抽離越容易反悔，直到這次真的各自往前走｜Official Music Video",
+        "url": "https://www.youtube.com/watch?v=NjsP410_NKE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/NjsP410_NKE/maxresdefault.webp",
+        "durationSeconds": 228,
+        "publishedAt": "2026-12-10T19:00:33.000+08:00",
+        "fetchedAt": "2026-12-10T19:55:33.277+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.58
       }
     },
     {
