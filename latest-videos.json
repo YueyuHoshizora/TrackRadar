@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:55:46.093+08:00",
+  "updatedAt": "2026-12-11T20:00:50.908+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "q7h8YrSNe-Y",
-        "title": "내일 얘긴 내일",
-        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
-        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
-        "durationSeconds": 172,
-        "publishedAt": "2026-12-04T17:00:19.000+08:00",
-        "fetchedAt": "2026-12-11T19:55:43.295+08:00",
+        "videoId": "sFaqLyBBj3c",
+        "title": "另外半張票",
+        "url": "https://www.youtube.com/watch?v=sFaqLyBBj3c",
+        "thumbnail": "https://i.ytimg.com/vi/sFaqLyBBj3c/maxresdefault.jpg",
+        "durationSeconds": 160,
+        "publishedAt": "2026-12-11T20:00:38.000+08:00",
+        "fetchedAt": "2026-12-11T20:00:47.227+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.65
+        "genreConfidence": 0.53
       }
     },
     {
