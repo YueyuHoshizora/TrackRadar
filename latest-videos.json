@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:55:45.671+08:00",
+  "updatedAt": "2026-12-11T11:00:43.884+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "IsiJHRW3acc",
-        "title": "《差一句告白》｜明明兩個人都喜歡，卻誰也不敢先開口…💔｜2026華語抒情情歌｜予安YUAN 原創歌曲",
-        "url": "https://www.youtube.com/watch?v=IsiJHRW3acc",
-        "thumbnail": "https://i.ytimg.com/vi/IsiJHRW3acc/maxresdefault.jpg",
-        "durationSeconds": 258,
-        "publishedAt": "2026-12-08T11:00:25.000+08:00",
-        "fetchedAt": "2026-12-08T11:00:33.159+08:00",
+        "videoId": "gd6Gz53hig8",
+        "title": "《回來吧》｜2026最催淚K-Pop抒情神曲，副歌一出直接破防｜予安YUAN 原創歌曲",
+        "url": "https://www.youtube.com/watch?v=gd6Gz53hig8",
+        "thumbnail": "https://i.ytimg.com/vi/gd6Gz53hig8/maxresdefault.jpg",
+        "durationSeconds": 190,
+        "publishedAt": "2026-12-11T11:00:00.000+08:00",
+        "fetchedAt": "2026-12-11T11:00:32.960+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.99
       }
     },
     {
