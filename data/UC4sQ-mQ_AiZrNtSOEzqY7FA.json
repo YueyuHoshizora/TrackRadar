@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-12T00:55:46.378+08:00",
+  "lastUpdated": "2026-12-12T01:00:46.263+08:00",
   "latestVideo": {
     "videoId": "A5CJXqdKJ6E",
     "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "A5CJXqdKJ6E",
-      "title": "《今天不加班》下班放鬆歌曲｜休息一下，你也沒有落後｜Yu Stellar｜星語",
+      "title": "寫下「我很好」又刪掉，才發現只是累了｜《今天不加班》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.38
     },
     {
       "videoId": "gnhqJldHz3g",
-      "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
+      "title": "冬至那晚，我把放包的椅子讓給新朋友｜《多添一副碗筷》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -34,19 +34,19 @@
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
+      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "《末班以前》華語女聲抒情｜給下班後還在硬撐的你｜Yu Stellar｜星語",
+      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -58,19 +58,19 @@
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "《你先鬆的手》分手情歌｜不挽留，也不代表不心痛｜Yu Stellar｜星語",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜走過三世重逢後，他們選擇理解而非復合｜Yu Stellar｜星語",
+      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "《週六留白》華語抒情歌｜還相愛，未來卻走向不同方向｜Yu Stellar｜星語",
+      "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -82,7 +82,7 @@
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜釋懷系華語愛情歌・夢迴夢終章｜Yu Stellar｜星語",
+      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -100,7 +100,7 @@
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜舊票根還在書裡，她卻不再等待入夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜睡前療癒系華語女聲歌曲・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -112,7 +112,7 @@
     },
     {
       "videoId": "MA447lMmjSk",
-      "title": "不再查天氣｜看見他正在笑，她沒再點開那座城市｜Yu Stellar｜星語",
+      "title": "不再查天氣｜放下執念的華語療癒情歌・夢迴夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.81
     },
@@ -136,7 +136,7 @@
     },
     {
       "videoId": "Y4kP_CzyWGg",
-      "title": "新的通勤｜走出失戀的華語療癒歌曲・夢迴夢｜Yu Stellar｜星語",
+      "title": "新的通勤｜不再經過你，也能把我送到明天｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.66
     },
