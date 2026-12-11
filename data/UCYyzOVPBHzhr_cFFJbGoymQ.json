@@ -1,19 +1,25 @@
 {
   "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
   "channelTitle": "安餒An_Nei",
-  "lastUpdated": "2026-12-10T20:50:27.536+08:00",
+  "lastUpdated": "2026-12-11T11:05:27.836+08:00",
   "latestVideo": {
-    "videoId": "0xZHcdo3o5c",
-    "title": "【華語抒情 - 我多想再聽見你的聲音】寫給再也無法重逢的人 🎧 安餒 An_Nei",
-    "url": "https://www.youtube.com/watch?v=0xZHcdo3o5c",
-    "thumbnail": "https://i.ytimg.com/vi_webp/0xZHcdo3o5c/maxresdefault.webp",
-    "durationSeconds": 222,
-    "publishedAt": "2026-12-08T11:00:15.000+08:00",
-    "fetchedAt": "2026-12-08T11:00:27.904+08:00",
-    "genre": "抒情/情歌 Ballad",
+    "videoId": "biQ1H-KbSLw",
+    "title": "【中國風 - 不爭】你爭你的金榜題名，我吃我的宮保雞丁 🎧 安餒 An_Nei",
+    "url": "https://www.youtube.com/watch?v=biQ1H-KbSLw",
+    "thumbnail": "https://i.ytimg.com/vi/biQ1H-KbSLw/maxresdefault.jpg",
+    "durationSeconds": 245,
+    "publishedAt": "2026-12-11T11:00:38.000+08:00",
+    "fetchedAt": "2026-12-11T11:05:27.543+08:00",
+    "genre": "古風/國風 Chinese Style",
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "biQ1H-KbSLw",
+      "title": "【中國風 - 不爭】你爭你的金榜題名，我吃我的宮保雞丁 🎧 安餒 An_Nei",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
+    },
     {
       "videoId": "0xZHcdo3o5c",
       "title": "【華語抒情 - 我多想再聽見你的聲音】寫給再也無法重逢的人 🎧 安餒 An_Nei",
