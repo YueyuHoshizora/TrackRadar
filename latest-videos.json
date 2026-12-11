@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:40:46.230+08:00",
+  "updatedAt": "2026-12-11T10:45:45.252+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "0ka7VGXFbUg",
-        "title": "A4URA音樂小劇場｜當世界隨時都會有音樂出現時｜02",
-        "url": "https://www.youtube.com/watch?v=0ka7VGXFbUg",
-        "thumbnail": "https://i.ytimg.com/vi/0ka7VGXFbUg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgVChCMA8=&rs=AOn4CLDWguX904_Hiu_y0uibEu07cBKgBA",
-        "durationSeconds": 113,
-        "publishedAt": "2026-11-19T15:01:38.000+08:00",
-        "fetchedAt": "2026-12-11T10:40:27.453+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.85
+        "videoId": "gt4iKtjcUms",
+        "title": "《A4URA滅夢師》｜EP01｜滅夢小隊登場",
+        "url": "https://www.youtube.com/watch?v=gt4iKtjcUms",
+        "thumbnail": "https://i.ytimg.com/vi/gt4iKtjcUms/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGDUgUSh_MA8=&rs=AOn4CLA68W5VLovlT6iWFBHC-Gd40rJLDg",
+        "durationSeconds": 544,
+        "publishedAt": "2026-11-15T11:54:18.000+08:00",
+        "fetchedAt": "2026-12-11T10:45:27.596+08:00",
+        "genre": "動漫/ACG",
+        "genreConfidence": 0.55
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "etrxB0RbwMM",
-        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
-        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
-        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
-        "durationSeconds": 224,
-        "publishedAt": "2026-12-02T23:00:20.000+08:00",
-        "fetchedAt": "2026-12-11T10:35:34.065+08:00",
-        "genre": "民謠/Acoustic",
-        "genreConfidence": 0.88
+        "videoId": "9a7OEE22f5U",
+        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
+        "durationSeconds": 136,
+        "publishedAt": "2026-12-05T19:22:41.000+08:00",
+        "fetchedAt": "2026-12-11T10:45:32.989+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.59
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "GghZWqhO16I",
-        "title": "집이 된 네 번의 만남",
-        "url": "https://www.youtube.com/watch?v=GghZWqhO16I",
-        "thumbnail": "https://i.ytimg.com/vi/GghZWqhO16I/maxresdefault.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-04T17:00:16.000+08:00",
-        "fetchedAt": "2026-12-11T10:40:41.118+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.41
+        "videoId": "q7h8YrSNe-Y",
+        "title": "내일 얘긴 내일",
+        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
+        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
+        "durationSeconds": 172,
+        "publishedAt": "2026-12-04T17:00:19.000+08:00",
+        "fetchedAt": "2026-12-11T10:45:42.232+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.64
       }
     },
     {
