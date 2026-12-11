@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-11T16:15:30.473+08:00",
+  "lastUpdated": "2026-12-11T16:20:30.579+08:00",
   "latestVideo": {
     "videoId": "A5CJXqdKJ6E",
     "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "A5CJXqdKJ6E",
-      "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+      "title": "寫下「我很好」又刪掉，才發現只是累了｜《今天不加班》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.38
     },
     {
       "videoId": "gnhqJldHz3g",
-      "title": "冬至那晚，我把放包的椅子讓給新朋友｜《多添一副碗筷》｜Yu Stellar｜星語",
+      "title": "《多添一副碗筷》溫暖華語歌曲｜朋友的陪伴，不是誰的替代｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -40,7 +40,7 @@
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
+      "title": "加班後的公車上，我把通知按成靜音｜《末班以前》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
@@ -82,7 +82,7 @@
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
+      "title": "人群那一邊｜再次夢見他，兩人卻走向不同方向｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -136,13 +136,13 @@
     },
     {
       "videoId": "Y4kP_CzyWGg",
-      "title": "新的通勤｜不再經過你，也能把我送到明天｜Yu Stellar｜星語",
+      "title": "新的通勤｜經過舊路口那天，她終於沒有錯過站｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.66
     },
     {
       "videoId": "a6kOtgpgWZE",
-      "title": "同一本書｜兜兜轉轉，我們竟在同一頁再次相遇｜Yu Stellar｜星語",
+      "title": "同一本書｜他們同時伸手拿書，才看見彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
