@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:50:49.211+08:00",
+  "updatedAt": "2026-12-11T19:55:46.093+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "sFwUArpYzrE",
-        "title": "나만의 한 시간",
-        "url": "https://www.youtube.com/watch?v=sFwUArpYzrE",
-        "thumbnail": "https://i.ytimg.com/vi/sFwUArpYzrE/maxresdefault.jpg",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-04T17:00:04.000+08:00",
-        "fetchedAt": "2026-12-11T19:45:47.549+08:00",
+        "videoId": "q7h8YrSNe-Y",
+        "title": "내일 얘긴 내일",
+        "url": "https://www.youtube.com/watch?v=q7h8YrSNe-Y",
+        "thumbnail": "https://i.ytimg.com/vi/q7h8YrSNe-Y/maxresdefault.jpg",
+        "durationSeconds": 172,
+        "publishedAt": "2026-12-04T17:00:19.000+08:00",
+        "fetchedAt": "2026-12-11T19:55:43.295+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.74
+        "genreConfidence": 0.65
       }
     },
     {
