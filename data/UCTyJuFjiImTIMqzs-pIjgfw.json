@@ -1,7 +1,7 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-10T11:45:31.881+08:00",
+  "lastUpdated": "2026-12-11T15:50:33.625+08:00",
   "latestVideo": {
     "videoId": "mm6Ta6bs2Uw",
     "title": "台語大帝國｜李多娜《我嘛想欲》｜台語R&B饒舌・別人眼中的幸福｜原來我們都在羨慕彼此的人生｜筠芙得利【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.52
   },
   "allVideoIds": [
+    {
+      "videoId": "L_w0LWnaCt0",
+      "title": "台語大帝國｜《閣叫我一聲憨牛》Aurora 葵｜ 思念阿舅的台語親情歌曲｜阿舅，我長大了，卻來不及照顧你｜筠芙得利【Official MV】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.92
+    },
     {
       "videoId": "mm6Ta6bs2Uw",
       "title": "台語大帝國｜李多娜《我嘛想欲》｜台語R&B饒舌・別人眼中的幸福｜原來我們都在羨慕彼此的人生｜筠芙得利【Official MV】",
