@@ -1,19 +1,25 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-08T11:30:31.398+08:00",
+  "lastUpdated": "2026-12-11T11:30:35.563+08:00",
   "latestVideo": {
-    "videoId": "EmVhLiVfvUk",
-    "title": "《隔著整個世界想你》有些人明明很愛，卻只能隔著螢幕說晚安🥺｜遠距離戀愛必聽催淚情歌｜",
-    "url": "https://www.youtube.com/watch?v=EmVhLiVfvUk",
-    "thumbnail": "https://i.ytimg.com/vi/EmVhLiVfvUk/maxresdefault.jpg",
-    "durationSeconds": 253,
-    "publishedAt": "2026-12-08T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T11:30:30.783+08:00",
+    "videoId": "QBduofZ4kEo",
+    "title": "《誰不是過來人》｜有些苦只能自己吞，有些路只能自己走…｜人生感悟歌曲｜EIRYN",
+    "url": "https://www.youtube.com/watch?v=QBduofZ4kEo",
+    "thumbnail": "https://i.ytimg.com/vi/QBduofZ4kEo/maxresdefault.jpg",
+    "durationSeconds": 222,
+    "publishedAt": "2026-11-17T11:30:31.000+08:00",
+    "fetchedAt": "2026-12-11T11:30:34.843+08:00",
     "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 1
+    "genreConfidence": 0.93
   },
   "allVideoIds": [
+    {
+      "videoId": "yHmKXQ3yzs8",
+      "title": "《差一場相遇》｜我們明明相愛，卻始終差一步才能在一起…💔【2026華語流行情歌】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.89
+    },
     {
       "videoId": "EmVhLiVfvUk",
       "title": "《隔著整個世界想你》有些人明明很愛，卻只能隔著螢幕說晚安🥺｜遠距離戀愛必聽催淚情歌｜",
