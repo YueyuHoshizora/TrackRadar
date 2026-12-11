@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:05:47.686+08:00",
+  "updatedAt": "2026-12-11T14:10:48.381+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -110,15 +110,15 @@
       "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
       "channelTitle": "Zoe. G",
       "latestVideo": {
-        "videoId": "9siohScYUso",
-        "title": "我是你手裡，只燒三秒的火光｜《花火》- Zoe. G - 我是ZOE｜卑微的愛｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
-        "url": "https://www.youtube.com/watch?v=9siohScYUso",
-        "thumbnail": "https://i.ytimg.com/vi/9siohScYUso/maxresdefault.jpg",
-        "durationSeconds": 208,
-        "publishedAt": "2026-12-08T09:35:44.000+08:00",
-        "fetchedAt": "2026-12-08T09:40:43.169+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.89
+        "videoId": "pjjIZ71sKj8",
+        "title": "沒說出口的話，壓進袖中線｜《袖中線》- Zoe. G - 我是ZOE｜新古風 R&B｜動態歌詞 MV【Official Lyric Video】｜Zoe.G 中文原創單曲",
+        "url": "https://www.youtube.com/watch?v=pjjIZ71sKj8",
+        "thumbnail": "https://i.ytimg.com/vi/pjjIZ71sKj8/maxresdefault.jpg",
+        "durationSeconds": 202,
+        "publishedAt": "2026-12-11T14:05:29.000+08:00",
+        "fetchedAt": "2026-12-11T14:10:31.612+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.53
       }
     },
     {
