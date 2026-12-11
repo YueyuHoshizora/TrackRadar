@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:35:41.642+08:00",
+  "updatedAt": "2026-12-11T15:40:48.466+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "r-WIQN-nsJE",
-        "title": "【霧月詞】我知道這樣不好，But I Do｜深夜夢幻 R&B｜霧月 Xiaoloulou【Official MV】｜未曾抵達的我們插曲",
-        "url": "https://www.youtube.com/watch?v=r-WIQN-nsJE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/r-WIQN-nsJE/maxresdefault.webp?v=6b19616e",
-        "durationSeconds": 273,
-        "publishedAt": "2026-12-10T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-11T11:55:37.088+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 1
+        "videoId": "zsHCeGVRxWs",
+        "title": "【霧月詞】妳愛上她，我還跟著妳笑《and i》｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=zsHCeGVRxWs",
+        "thumbnail": "https://i.ytimg.com/vi_webp/zsHCeGVRxWs/maxresdefault.webp?v=6b0f2c42",
+        "durationSeconds": 199,
+        "publishedAt": "2026-12-02T12:00:08.000+08:00",
+        "fetchedAt": "2026-12-11T15:40:39.520+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.43
       }
     },
     {
