@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:40:50.335+08:00",
+  "updatedAt": "2026-12-11T14:45:52.765+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN.作詞｜玥小岑Yueh-tsen.編曲)#粉色態度流行 #糖果流行 #放克流行 #自信女聲 #曲風突破 #首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-11T12:55:37.659+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 1
+        "videoId": "wHpln0_rElQ",
+        "title": "【特別版】玥小岑鋼琴演奏畫面｜原創音樂合作《你ㄧ開口》Vicky #鋼琴演奏 #心動旋律 #浪漫情歌 #雙人默契 #甜蜜告白",
+        "url": "https://www.youtube.com/watch?v=wHpln0_rElQ",
+        "thumbnail": "https://i.ytimg.com/vi/wHpln0_rElQ/maxresdefault.jpg",
+        "durationSeconds": 85,
+        "publishedAt": "2026-11-28T16:09:36.000+08:00",
+        "fetchedAt": "2026-12-11T14:45:46.510+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.89
       }
     },
     {
@@ -589,15 +589,15 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "ZeSIXjC16J8",
-        "title": "🏹《一箭咻進你心房》💓微醺甜蜜情歌｜咻～小鹿亂撞撞撞撞｜⭐Jarjar⭐珈珈 AI原創MV",
-        "url": "https://www.youtube.com/watch?v=ZeSIXjC16J8",
-        "thumbnail": "https://i.ytimg.com/vi/ZeSIXjC16J8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRShIMA8=&rs=AOn4CLCexDpS2Hwf8boZsf-rd3Pbuc9Vcw",
-        "durationSeconds": 260,
-        "publishedAt": "2026-12-05T08:48:50.000+08:00",
-        "fetchedAt": "2026-12-05T08:51:14.602+08:00",
+        "videoId": "vz0IN0-tSzA",
+        "title": "🍰🧋《偷吃》🙏感恩CW群夢遊大大出借模特兒💓｜偷吃一次就好「最後一口」說了第九十九次😂｜AI 搞笑情歌",
+        "url": "https://www.youtube.com/watch?v=vz0IN0-tSzA",
+        "thumbnail": "https://i.ytimg.com/vi/vz0IN0-tSzA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-BIACgAqKAgwIABABGGUgTyhKMA8=&rs=AOn4CLAC_qRZLI-RSNXLsfjFAXnUiLwnOQ",
+        "durationSeconds": 203,
+        "publishedAt": "2026-12-02T04:35:36.000+08:00",
+        "fetchedAt": "2026-12-11T14:45:48.871+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.8
+        "genreConfidence": 0.44
       }
     },
     {
