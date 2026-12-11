@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:50:47.093+08:00",
+  "updatedAt": "2026-12-11T15:55:49.353+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "YTXEaaw9Nbw",
-        "title": "🔥《一起回家》｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影COME HOME TOGETHER｜Tomorrow Frontier 2147｜Original Cinematic",
-        "url": "https://www.youtube.com/watch?v=YTXEaaw9Nbw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/YTXEaaw9Nbw/maxresdefault.webp",
-        "durationSeconds": 297,
-        "publishedAt": "2026-11-12T20:07:52.000+08:00",
-        "fetchedAt": "2026-12-11T15:50:31.397+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.39
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADI8GIgVAXABZrtqeBVziQeD1Acg",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-11T15:55:32.988+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.64
       }
     },
     {
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "mm6Ta6bs2Uw",
-        "title": "台語大帝國｜李多娜《我嘛想欲》｜台語R&B饒舌・別人眼中的幸福｜原來我們都在羨慕彼此的人生｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=mm6Ta6bs2Uw",
-        "thumbnail": "https://i.ytimg.com/vi/mm6Ta6bs2Uw/maxresdefault.jpg",
-        "durationSeconds": 221,
-        "publishedAt": "2026-12-10T11:45:20.000+08:00",
-        "fetchedAt": "2026-12-10T11:45:29.724+08:00",
-        "genre": "嘻哈/饒舌 Hip-Hop/Rap",
-        "genreConfidence": 0.52
+        "videoId": "L_w0LWnaCt0",
+        "title": "台語大帝國｜《閣叫我一聲憨牛》Aurora 葵｜ 思念阿舅的台語親情歌曲｜阿舅，我長大了，卻來不及照顧你｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=L_w0LWnaCt0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/L_w0LWnaCt0/maxresdefault.webp",
+        "durationSeconds": 278,
+        "publishedAt": "2026-12-11T15:47:45.000+08:00",
+        "fetchedAt": "2026-12-11T15:55:32.705+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.92
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "zsHCeGVRxWs",
-        "title": "【霧月詞】妳愛上她，我還跟著妳笑《and i》｜霧月 Xiaoloulou【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=zsHCeGVRxWs",
-        "thumbnail": "https://i.ytimg.com/vi_webp/zsHCeGVRxWs/maxresdefault.webp?v=6b0f2c42",
-        "durationSeconds": 199,
-        "publishedAt": "2026-12-02T12:00:08.000+08:00",
-        "fetchedAt": "2026-12-11T15:40:39.520+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.43
+        "videoId": "r-WIQN-nsJE",
+        "title": "【霧月詞】我知道這樣不好，But I Do｜深夜夢幻 R&B｜霧月 Xiaoloulou【Official MV】｜未曾抵達的我們插曲",
+        "url": "https://www.youtube.com/watch?v=r-WIQN-nsJE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/r-WIQN-nsJE/maxresdefault.webp?v=6b19616e",
+        "durationSeconds": 273,
+        "publishedAt": "2026-12-10T12:00:06.000+08:00",
+        "fetchedAt": "2026-12-11T15:55:40.523+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 1
       }
     },
     {
