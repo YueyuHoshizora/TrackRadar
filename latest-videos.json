@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:45:43.314+08:00",
+  "updatedAt": "2026-12-11T11:50:45.306+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -33,7 +33,7 @@
     },
     {
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
-      "channelTitle": "COYA可夜",
+      "channelTitle": "COYA",
       "latestVideo": {
         "videoId": "UZBcLWPvBoc",
         "title": "一棒打碎凌霄殿，卻打不碎寫好的天命 ☁️｜《悟空》｜可夜｜史詩暗黑新國風｜西遊記？｜異聞錄｜Official MV",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "gt4iKtjcUms",
-        "title": "《A4URA滅夢師》｜EP01｜滅夢小隊登場",
-        "url": "https://www.youtube.com/watch?v=gt4iKtjcUms",
-        "thumbnail": "https://i.ytimg.com/vi/gt4iKtjcUms/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGDUgUSh_MA8=&rs=AOn4CLA68W5VLovlT6iWFBHC-Gd40rJLDg",
-        "durationSeconds": 544,
-        "publishedAt": "2026-11-15T11:54:18.000+08:00",
-        "fetchedAt": "2026-12-11T11:45:27.584+08:00",
-        "genre": "動漫/ACG",
-        "genreConfidence": 0.65
+        "videoId": "BNuK2uEzWvI",
+        "title": "A4URA-LUNA迷你小專輯｜TAKE OUR TIME｜",
+        "url": "https://www.youtube.com/watch?v=BNuK2uEzWvI",
+        "thumbnail": "https://i.ytimg.com/vi/BNuK2uEzWvI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUShPMA8=&rs=AOn4CLBqcuUgFuaHHVGrOIPIBCRAN0OnBQ",
+        "durationSeconds": 120,
+        "publishedAt": "2026-11-14T18:00:31.000+08:00",
+        "fetchedAt": "2026-12-11T11:50:27.716+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.68
       }
     },
     {
@@ -407,7 +407,7 @@
     },
     {
       "channelId": "UCZVT570EWJ64ibL-re9CFpQ",
-      "channelTitle": "九黎月",
+      "channelTitle": "jiuliyue",
       "latestVideo": {
         "videoId": "IN49xcOLCdE",
         "title": "【華語抒情 - 埋葬】這段愛是你親手栽，這一次換我親手埋 🎧 －九黎月｜Pop Ballad原創【Official Lyric Video】",
