@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-13T05:26:00.734+08:00",
+  "updatedAt": "2026-12-13T05:31:03.057+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "NL-TgHT5KcY",
-        "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=NL-TgHT5KcY",
-        "thumbnail": "https://i.ytimg.com/vi_webp/NL-TgHT5KcY/maxresdefault.webp",
-        "durationSeconds": 200,
-        "publishedAt": "2026-12-12T05:30:01.000+08:00",
-        "fetchedAt": "2026-12-12T11:15:44.528+08:00",
+        "videoId": "vp55u6kULYk",
+        "title": "你還回舊物，我不替它讀出承諾｜《失物招領》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=vp55u6kULYk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vp55u6kULYk/maxresdefault.webp",
+        "durationSeconds": 193,
+        "publishedAt": "2026-12-13T05:30:30.000+08:00",
+        "fetchedAt": "2026-12-13T05:30:43.955+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.77
+        "genreConfidence": 0.56
       }
     },
     {
