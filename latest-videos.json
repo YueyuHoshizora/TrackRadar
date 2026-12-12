@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:56:13.285+08:00",
+  "updatedAt": "2026-12-12T22:01:10.960+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria",
+      "channelTitle": "Aria艾莉亞",
       "latestVideo": {
         "videoId": "1GnVEVfsJRQ",
         "title": "各取所需，誰也別假裝委屈｜《平替關係》Aria艾莉亞 Official Lyric Video",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "iTTqfTi0gd0",
-        "title": "【如果我說了 MV】- Bre And Be 💎 一切是否會變得不一樣｜深情R&B與流行抒情融合，細膩聲線訴說未盡心事｜R&B Music / 告白邊緣的溫柔心緒",
-        "url": "https://www.youtube.com/watch?v=iTTqfTi0gd0",
-        "thumbnail": "https://i.ytimg.com/vi_webp/iTTqfTi0gd0/maxresdefault.webp",
-        "durationSeconds": 185,
-        "publishedAt": "2026-10-04T11:37:13.000+08:00",
-        "fetchedAt": "2026-12-12T21:50:53.876+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 0.95
+        "videoId": "yjMA-uG_DLw",
+        "title": "【中文 Pop playlist】隨手點開🎧結果一首比一首更對味⋆｡°✩ 🖤｜Mandarin POP × R&B｜工作・開車・通勤・放空 BGM｜《失重漫遊》",
+        "url": "https://www.youtube.com/watch?v=yjMA-uG_DLw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/yjMA-uG_DLw/maxresdefault.webp",
+        "durationSeconds": 3650,
+        "publishedAt": "2026-09-21T08:00:05.000+08:00",
+        "fetchedAt": "2026-12-12T22:00:53.044+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.81
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "iovAqZwAYSg",
-        "title": "【霧月詞】一封山長水遠寄不出去的信《碎琉璃》｜新中國風抒情｜霧月 Xiaoloulou【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=iovAqZwAYSg",
-        "thumbnail": "https://i.ytimg.com/vi_webp/iovAqZwAYSg/maxresdefault.webp?v=6b1c5193",
-        "durationSeconds": 224,
-        "publishedAt": "2026-12-12T12:00:10.000+08:00",
-        "fetchedAt": "2026-12-12T17:40:56.176+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "videoId": "QfqjqhH2wIo",
+        "title": "【霧月詞】我還在等，等雨也等妳的聲音《寂靜墜成雨》｜霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=QfqjqhH2wIo",
+        "thumbnail": "https://i.ytimg.com/vi/QfqjqhH2wIo/maxresdefault.jpg?v=6b1024b6",
+        "durationSeconds": 209,
+        "publishedAt": "2026-12-03T12:00:10.000+08:00",
+        "fetchedAt": "2026-12-12T22:00:57.971+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.69
       }
     },
     {
