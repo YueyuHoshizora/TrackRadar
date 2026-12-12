@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:21:06.664+08:00",
+  "updatedAt": "2026-12-12T16:26:07.405+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "RkWiuU_HTc4",
-        "title": "能量水晶之戰EP06｜七彩能量的起源｜歌曲:UNTIL I COUNT TO ZERO&Your Move My Move",
-        "url": "https://www.youtube.com/watch?v=RkWiuU_HTc4",
-        "thumbnail": "https://i.ytimg.com/vi_webp/RkWiuU_HTc4/maxresdefault.webp?v=6b181ea0",
-        "durationSeconds": 1108,
-        "publishedAt": "2026-12-07T22:00:11.000+08:00",
-        "fetchedAt": "2026-12-12T12:10:44.232+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.39
+        "videoId": "N0cx06d8f4I",
+        "title": "能量水晶之戰EP05｜色彩節奏與封印｜歌曲:Color Rhythm",
+        "url": "https://www.youtube.com/watch?v=N0cx06d8f4I",
+        "thumbnail": "https://i.ytimg.com/vi_webp/N0cx06d8f4I/maxresdefault.webp",
+        "durationSeconds": 638,
+        "publishedAt": "2026-10-25T01:39:30.000+08:00",
+        "fetchedAt": "2026-12-12T16:25:45.540+08:00",
+        "genre": "動漫/ACG",
+        "genreConfidence": 0.57
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-12T12:45:55.812+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.58
+        "videoId": "7CfeXr4BR90",
+        "title": "《失重愛情》｜如果墜落，也希望是你接住我｜R&B情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=7CfeXr4BR90",
+        "thumbnail": "https://i.ytimg.com/vi_webp/7CfeXr4BR90/maxresdefault.webp",
+        "durationSeconds": 212,
+        "publishedAt": "2026-10-05T20:37:49.000+08:00",
+        "fetchedAt": "2026-12-12T16:25:54.058+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.99
       }
     },
     {
