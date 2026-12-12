@@ -1,19 +1,25 @@
 {
   "channelId": "UCO8HFoUmglawehAj2u8j7AA",
   "channelTitle": "玥小岑Yueh-tsen",
-  "lastUpdated": "2026-12-11T20:10:43.224+08:00",
+  "lastUpdated": "2026-12-12T19:01:00.215+08:00",
   "latestVideo": {
-    "videoId": "uZTB4kHZ80g",
-    "title": "【完整版MV】專屬聖誕禮物(玥小岑Yueh-tsen feat. LUNARIA)｜這個聖誕我要你陪我倒數 #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
-    "url": "https://www.youtube.com/watch?v=uZTB4kHZ80g",
-    "thumbnail": "https://i.ytimg.com/vi_webp/uZTB4kHZ80g/maxresdefault.webp?v=6b1ad07c",
-    "durationSeconds": 261,
-    "publishedAt": "2026-12-11T20:00:09.000+08:00",
-    "fetchedAt": "2026-12-11T20:10:41.886+08:00",
+    "videoId": "96dHWJFaXWk",
+    "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA) #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
+    "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
+    "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
+    "durationSeconds": 118,
+    "publishedAt": "2026-12-12T19:00:03.000+08:00",
+    "fetchedAt": "2026-12-12T19:00:59.122+08:00",
     "genre": "搖滾 Rock",
-    "genreConfidence": 0.73
+    "genreConfidence": 0.8
   },
   "allVideoIds": [
+    {
+      "videoId": "96dHWJFaXWk",
+      "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA) #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
+      "genre": "搖滾 Rock",
+      "genreConfidence": 0.8
+    },
     {
       "videoId": "uZTB4kHZ80g",
       "title": "【完整版MV】專屬聖誕禮物(玥小岑Yueh-tsen feat. LUNARIA)｜這個聖誕我要你陪我倒數 #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
