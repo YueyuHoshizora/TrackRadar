@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-12T09:11:10.278+08:00",
+  "updatedAt": "2026-12-12T09:16:12.598+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "A5CJXqdKJ6E",
-        "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=A5CJXqdKJ6E",
-        "thumbnail": "https://i.ytimg.com/vi_webp/A5CJXqdKJ6E/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-11T05:30:22.000+08:00",
-        "fetchedAt": "2026-12-11T05:30:27.745+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.38
+        "videoId": "C-zaYRkGNW0",
+        "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=C-zaYRkGNW0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/C-zaYRkGNW0/maxresdefault.webp",
+        "durationSeconds": 154,
+        "publishedAt": "2026-12-08T05:30:23.000+08:00",
+        "fetchedAt": "2026-12-12T09:15:45.318+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.39
       }
     },
     {
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria",
+      "channelTitle": "Aria艾莉亞",
       "latestVideo": {
         "videoId": "1GnVEVfsJRQ",
         "title": "各取所需，誰也別假裝委屈｜《平替關係》Aria艾莉亞 Official Lyric Video",
