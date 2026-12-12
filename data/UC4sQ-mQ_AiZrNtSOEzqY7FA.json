@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-12T17:35:46.255+08:00",
+  "lastUpdated": "2026-12-12T17:40:46.892+08:00",
   "latestVideo": {
     "videoId": "NL-TgHT5KcY",
     "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
+      "title": "《名單上的秋天》華語抒情歌｜舊愛回城，心動卻不打亂生活｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -34,7 +34,7 @@
     },
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
+      "title": "搬家那天，另一把鑰匙沒有交給誰｜《朝東的房間》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
@@ -64,7 +64,7 @@
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
+      "title": "《你先鬆的手》分手情歌｜不挽留，也不代表不心痛｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
@@ -76,7 +76,7 @@
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
+      "title": "《週六留白》華語抒情歌｜還相愛，未來卻走向不同方向｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
@@ -100,7 +100,7 @@
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜他們承認愛過，卻沒有要求故事續篇｜Yu Stellar｜星語",
+      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
