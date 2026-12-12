@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:36:17.587+08:00",
+  "updatedAt": "2026-12-12T12:41:17.517+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -140,13 +140,13 @@
       "channelId": "UC4fB8_KdPGBk1bI2DeNKb4w",
       "channelTitle": "迷子 Maigo",
       "latestVideo": {
-        "videoId": "ejEg9GXzEqE",
-        "title": "返らないこだま / 迷子 feat. 重音テト【歌詞付き】",
-        "url": "https://www.youtube.com/watch?v=ejEg9GXzEqE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/ejEg9GXzEqE/maxresdefault.webp",
-        "durationSeconds": 212,
-        "publishedAt": "2026-11-07T19:27:37.000+08:00",
-        "fetchedAt": "2026-11-07T19:30:44.141+08:00",
+        "videoId": "38QSJYMJV3c",
+        "title": "鐘の中 / 迷子 feat. 重音テト【歌詞付き】",
+        "url": "https://www.youtube.com/watch?v=38QSJYMJV3c",
+        "thumbnail": "https://i.ytimg.com/vi/38QSJYMJV3c/maxresdefault.jpg",
+        "durationSeconds": 201,
+        "publishedAt": "2026-12-12T12:37:59.000+08:00",
+        "fetchedAt": "2026-12-12T12:40:50.235+08:00",
         "genre": "Vocaloid"
       }
     },
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-12T11:15:56.023+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.63
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-12T12:40:58.141+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.91
       }
     },
     {
