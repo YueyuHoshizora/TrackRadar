@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-11T20:00:48.879+08:00",
+  "lastUpdated": "2026-12-12T22:26:06.914+08:00",
   "latestVideo": {
     "videoId": "sFaqLyBBj3c",
     "title": "另外半張票",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.53
   },
   "allVideoIds": [
+    {
+      "videoId": "i_jy-Y5Iewk",
+      "title": "吃了4餐，牠還在盯著空碗 🐶 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.95
+    },
     {
       "videoId": "sFaqLyBBj3c",
       "title": "另外半張票",
