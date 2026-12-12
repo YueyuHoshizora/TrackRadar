@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-12T22:50:46.465+08:00",
+  "lastUpdated": "2026-12-12T22:55:47.335+08:00",
   "latestVideo": {
     "videoId": "NL-TgHT5KcY",
     "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "《名單上的秋天》華語抒情歌｜舊愛回城，心動卻不打亂生活｜Yu Stellar｜星語",
+      "title": "展覽名單上，出現了離開多年的你｜《名單上的秋天》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -28,7 +28,7 @@
     },
     {
       "videoId": "gnhqJldHz3g",
-      "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
+      "title": "《多添一副碗筷》溫暖華語歌曲｜朋友的陪伴，不是誰的替代｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -58,7 +58,7 @@
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "差點丟掉的那只杯子，後來種了薄荷｜《缺角白杯》｜Yu Stellar｜星語",
+      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
@@ -82,13 +82,13 @@
     },
     {
       "videoId": "r7yY4MBDUJk",
-      "title": "各自的光｜兩張不同方向的車票，照見同一段路｜Yu Stellar｜星語",
+      "title": "各自的光｜告別祝福系華語女聲療癒歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.84
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜再次夢見他，兩人卻走向不同方向｜Yu Stellar｜星語",
+      "title": "人群那一邊｜釋懷系華語愛情歌・夢迴夢終章｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
