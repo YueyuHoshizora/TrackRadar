@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:16:17.756+08:00",
+  "updatedAt": "2026-12-12T11:21:13.323+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K7DOcC1QEsU",
-        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
-        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
-        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CLT48tgGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLD9JlnPSvoJGTKSOqVSQV5oBhLAtA",
-        "durationSeconds": 239,
-        "publishedAt": "2026-11-24T01:10:47.000+08:00",
-        "fetchedAt": "2026-12-12T11:15:49.921+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.4
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADI8GIgVAXABZrtqeBVziQeD1Acg",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-12T11:20:49.673+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.63
       }
     },
     {
@@ -394,14 +394,14 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "r-WIQN-nsJE",
-        "title": "【霧月詞】我知道這樣不好，But I Do｜深夜夢幻 R&B｜霧月 Xiaoloulou【Official MV】｜未曾抵達的我們插曲",
-        "url": "https://www.youtube.com/watch?v=r-WIQN-nsJE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/r-WIQN-nsJE/maxresdefault.webp?v=6b19616e",
-        "durationSeconds": 273,
-        "publishedAt": "2026-12-10T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-12T09:36:00.282+08:00",
-        "genre": "R&B/Soul",
+        "videoId": "ols51NMaY4U",
+        "title": "【心意詞】這一次我不要了，連同妳的名字《我不要了》｜華語失戀抒情｜頌心意 × 霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=ols51NMaY4U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/ols51NMaY4U/maxresdefault.webp?v=6b151296",
+        "durationSeconds": 257,
+        "publishedAt": "2026-12-07T12:00:09.000+08:00",
+        "fetchedAt": "2026-12-12T11:21:01.127+08:00",
+        "genre": "抒情/情歌 Ballad",
         "genreConfidence": 1
       }
     },
