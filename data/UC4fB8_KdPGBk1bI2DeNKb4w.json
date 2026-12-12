@@ -1,18 +1,23 @@
 {
   "channelId": "UC4fB8_KdPGBk1bI2DeNKb4w",
   "channelTitle": "迷子 Maigo",
-  "lastUpdated": "2026-11-08T22:45:34.695+08:00",
+  "lastUpdated": "2026-12-12T12:40:50.727+08:00",
   "latestVideo": {
-    "videoId": "ejEg9GXzEqE",
-    "title": "返らないこだま / 迷子 feat. 重音テト【歌詞付き】",
-    "url": "https://www.youtube.com/watch?v=ejEg9GXzEqE",
-    "thumbnail": "https://i.ytimg.com/vi_webp/ejEg9GXzEqE/maxresdefault.webp",
-    "durationSeconds": 212,
-    "publishedAt": "2026-11-07T19:27:37.000+08:00",
-    "fetchedAt": "2026-11-07T19:30:44.141+08:00",
+    "videoId": "38QSJYMJV3c",
+    "title": "鐘の中 / 迷子 feat. 重音テト【歌詞付き】",
+    "url": "https://www.youtube.com/watch?v=38QSJYMJV3c",
+    "thumbnail": "https://i.ytimg.com/vi/38QSJYMJV3c/maxresdefault.jpg",
+    "durationSeconds": 201,
+    "publishedAt": "2026-12-12T12:37:59.000+08:00",
+    "fetchedAt": "2026-12-12T12:40:50.235+08:00",
     "genre": "Vocaloid"
   },
   "allVideoIds": [
+    {
+      "videoId": "38QSJYMJV3c",
+      "title": "鐘の中 / 迷子 feat. 重音テト【歌詞付き】",
+      "genre": "Vocaloid"
+    },
     {
       "videoId": "ejEg9GXzEqE",
       "title": "返らないこだま / 迷子 feat. 重音テト【MV・歌詞付き】",
