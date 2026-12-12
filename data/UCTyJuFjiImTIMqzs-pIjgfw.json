@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-11T15:55:34.159+08:00",
+  "lastUpdated": "2026-12-12T13:40:56.888+08:00",
   "latestVideo": {
-    "videoId": "L_w0LWnaCt0",
-    "title": "台語大帝國｜《閣叫我一聲憨牛》Aurora 葵｜ 思念阿舅的台語親情歌曲｜阿舅，我長大了，卻來不及照顧你｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=L_w0LWnaCt0",
-    "thumbnail": "https://i.ytimg.com/vi_webp/L_w0LWnaCt0/maxresdefault.webp",
-    "durationSeconds": 278,
-    "publishedAt": "2026-12-11T15:47:45.000+08:00",
-    "fetchedAt": "2026-12-11T15:55:32.705+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.92
+    "videoId": "d3shp925XW0",
+    "title": "台語大帝國｜《這塊土地有咱》Asher 凜｜唱出台灣最珍貴的人情味｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=d3shp925XW0",
+    "thumbnail": "https://i.ytimg.com/vi/d3shp925XW0/maxresdefault.jpg",
+    "durationSeconds": 230,
+    "publishedAt": "2026-12-12T13:40:33.000+08:00",
+    "fetchedAt": "2026-12-12T13:40:53.228+08:00",
+    "genre": "流行 Pop",
+    "genreConfidence": 0.26
   },
   "allVideoIds": [
+    {
+      "videoId": "d3shp925XW0",
+      "title": "台語大帝國｜《這塊土地有咱》Asher 凜｜唱出台灣最珍貴的人情味｜筠芙得利【Official MV】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.26
+    },
     {
       "videoId": "L_w0LWnaCt0",
       "title": "台語大帝國｜《閣叫我一聲憨牛》Aurora 葵｜ 思念阿舅的台語親情歌曲｜阿舅，我長大了，卻來不及照顧你｜筠芙得利【Official MV】",
