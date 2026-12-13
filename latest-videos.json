@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:26:19.420+08:00",
+  "updatedAt": "2026-12-14T02:31:20.569+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "96dHWJFaXWk",
-        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA) #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
-        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
-        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA-i85f_Aw4I6rHw2AYY4OoEIOCoAQ==&rs=AOn4CLC1e3l_uqQ4vK3IMCY14GcT6nrlEA",
-        "durationSeconds": 118,
-        "publishedAt": "2026-12-12T19:00:03.000+08:00",
-        "fetchedAt": "2026-12-14T01:46:09.215+08:00",
+        "videoId": "uZTB4kHZ80g",
+        "title": "【完整版MV】專屬聖誕禮物(玥小岑Yueh-tsen feat. LUNARIA)｜這個聖誕我要你陪我倒數 #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
+        "url": "https://www.youtube.com/watch?v=uZTB4kHZ80g",
+        "thumbnail": "https://i.ytimg.com/vi_webp/uZTB4kHZ80g/maxresdefault.webp?v=6b1ad07c",
+        "durationSeconds": 261,
+        "publishedAt": "2026-12-11T20:00:09.000+08:00",
+        "fetchedAt": "2026-12-14T02:31:14.740+08:00",
         "genre": "搖滾 Rock",
-        "genreConfidence": 0.76
+        "genreConfidence": 0.71
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "OY26Tjkjwr0",
-        "title": "空音 x 橙雨 x 紫羅蘭「櫻花錯落烏江界」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=OY26Tjkjwr0",
-        "thumbnail": "https://i.ytimg.com/vi/OY26Tjkjwr0/maxresdefault.jpg",
-        "durationSeconds": 247,
-        "publishedAt": "2026-12-12T06:09:14.000+08:00",
-        "fetchedAt": "2026-12-14T01:31:15.472+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.59
+        "videoId": "BYLApq6PnNI",
+        "title": "空音「你隻貓好似我」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=BYLApq6PnNI",
+        "thumbnail": "https://i.ytimg.com/vi/BYLApq6PnNI/maxresdefault.jpg",
+        "durationSeconds": 298,
+        "publishedAt": "2026-12-07T11:19:28.000+08:00",
+        "fetchedAt": "2026-12-14T02:31:15.322+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.62
       }
     },
     {
