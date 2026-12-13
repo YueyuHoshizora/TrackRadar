@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-13T16:11:03.948+08:00",
+  "lastUpdated": "2026-12-13T16:21:02.117+08:00",
   "latestVideo": {
     "videoId": "iovAqZwAYSg",
     "title": "【霧月詞】一封山長水遠寄不出去的信《碎琉璃》｜新中國風抒情｜霧月 Xiaoloulou【Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "dDjLwGiLl-4",
+      "title": "輕輕一瞬，我誤終身。🥀《思如流火》｜霧月 Xiaoloulou #傷感情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "iBn4miu1P64",
       "title": "讓悲傷停佇於夜，夜過便是天晴｜《悲傷停佇之夜》純音樂樹洞電台・豎琴×古箏｜霧月 Xiaoloulou",
