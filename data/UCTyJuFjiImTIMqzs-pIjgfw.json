@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-12T13:40:56.888+08:00",
+  "lastUpdated": "2026-12-13T11:45:53.956+08:00",
   "latestVideo": {
-    "videoId": "d3shp925XW0",
-    "title": "台語大帝國｜《這塊土地有咱》Asher 凜｜唱出台灣最珍貴的人情味｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=d3shp925XW0",
-    "thumbnail": "https://i.ytimg.com/vi/d3shp925XW0/maxresdefault.jpg",
-    "durationSeconds": 230,
-    "publishedAt": "2026-12-12T13:40:33.000+08:00",
-    "fetchedAt": "2026-12-12T13:40:53.228+08:00",
+    "videoId": "QboPlrrZfl4",
+    "title": "台語大帝國｜李多娜《早餐配罰單》｜別人早餐配奶茶，我的早餐配罰單！｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=QboPlrrZfl4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/QboPlrrZfl4/maxresdefault.webp",
+    "durationSeconds": 143,
+    "publishedAt": "2026-12-13T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T11:45:50.624+08:00",
     "genre": "流行 Pop",
-    "genreConfidence": 0.26
+    "genreConfidence": 0.35
   },
   "allVideoIds": [
+    {
+      "videoId": "QboPlrrZfl4",
+      "title": "台語大帝國｜李多娜《早餐配罰單》｜別人早餐配奶茶，我的早餐配罰單！｜筠芙得利【Official MV】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.35
+    },
     {
       "videoId": "d3shp925XW0",
       "title": "台語大帝國｜《這塊土地有咱》Asher 凜｜唱出台灣最珍貴的人情味｜筠芙得利【Official MV】",
