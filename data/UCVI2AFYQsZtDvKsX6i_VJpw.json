@@ -1,7 +1,7 @@
 {
   "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
   "channelTitle": "橙雨chengyu",
-  "lastUpdated": "2026-11-29T07:40:22.103+08:00",
+  "lastUpdated": "2026-12-13T11:11:08.303+08:00",
   "latestVideo": {
     "videoId": "lX2YsTkSbMU",
     "title": "《서울의 비, 타이베이의 바람｜首爾的雨，台北的風》韓文歌曲｜歌詞完整版｜橙雨 chengyu",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.42
   },
   "allVideoIds": [
+    {
+      "videoId": "kwvu-lEOrPY",
+      "title": "《あまつぶと ちいさな おんぷ｜小雨滴與小音符》日文童謠動畫 MV｜Mv完整版｜橙雨 chengyu",
+      "genre": "動漫/ACG",
+      "genreConfidence": 0.51
+    },
     {
       "videoId": "lX2YsTkSbMU",
       "title": "《서울의 비, 타이베이의 바람｜首爾的雨，台北的風》韓文歌曲｜歌詞完整版｜橙雨 chengyu",
