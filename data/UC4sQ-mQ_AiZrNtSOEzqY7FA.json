@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-13T08:05:47.145+08:00",
+  "lastUpdated": "2026-12-13T08:10:47.045+08:00",
   "latestVideo": {
     "videoId": "vp55u6kULYk",
     "title": "你還回舊物，我不替它讀出承諾｜《失物招領》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "vp55u6kULYk",
-      "title": "你還回舊物，我不替它讀出承諾｜《失物招領》｜Yu Stellar｜星語",
+      "title": "《失物招領》華語抒情歌｜前任歸還舊物，不替昨天認領明天｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.56
     },
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
+      "title": "《名單上的秋天》華語抒情歌｜舊愛回城，心動卻不打亂生活｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -52,7 +52,7 @@
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
+      "title": "《末班以前》華語女聲抒情｜給下班後還在硬撐的你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
@@ -64,7 +64,7 @@
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "《缺角白杯》鋼琴抒情歌｜分手後，不必逼自己立刻放下｜Yu Stellar｜星語",
+      "title": "差點丟掉的那只杯子，後來種了薄荷｜《缺角白杯》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
@@ -76,7 +76,7 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
+      "title": "三生世世｜三世輪迴系華語女聲敘事情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
@@ -94,7 +94,7 @@
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜釋懷系華語愛情歌・夢迴夢終章｜Yu Stellar｜星語",
+      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -124,7 +124,7 @@
     },
     {
       "videoId": "MA447lMmjSk",
-      "title": "不再查天氣｜放下執念的華語療癒情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "不再查天氣｜看見他正在笑，她沒再點開那座城市｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.81
     },
@@ -142,7 +142,7 @@
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜書店門口那陣風，把他的名字吹了回來｜Yu Stellar｜星語",
+      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -166,7 +166,7 @@
     },
     {
       "videoId": "zb2SeHeozrw",
-      "title": "河邊的空位｜放下過去系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "河邊的空位｜我回來不是找你，只想陪自己坐一會｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.64
     },
@@ -178,7 +178,7 @@
     },
     {
       "videoId": "GCmSPIlvD1k",
-      "title": "舊城換了顏色｜她認不得街景，卻認出了那陣風｜Yu Stellar｜星語",
+      "title": "舊城換了顏色｜回到熟悉的地方，才發現我們都變了｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.67
     },
@@ -196,7 +196,7 @@
     },
     {
       "videoId": "MMUsSWuSzhg",
-      "title": "最後一班船｜告別系華語抒情歌・夢迴夢｜Yu Stellar｜星語",
+      "title": "最後一班船｜最後一班船，只載我們把那天走完｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
@@ -208,13 +208,13 @@
     },
     {
       "videoId": "kwjB141imOQ",
-      "title": "城市熄燈｜城市一盞盞消失，他卻只指向出口｜Yu Stellar｜星語",
+      "title": "城市熄燈｜當整座夢城熄滅，我才懂你不要我留下｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
     {
       "videoId": "rEMze84l3wE",
-      "title": "改過的窗簾｜重建生活系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "改過的窗簾｜放下不是忘記，是讓生活重新有光｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.86
     },
