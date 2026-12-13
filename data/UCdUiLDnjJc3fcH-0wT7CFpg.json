@@ -1,19 +1,25 @@
 {
   "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
   "channelTitle": "COYA可夜",
-  "lastUpdated": "2026-12-13T09:00:46.981+08:00",
+  "lastUpdated": "2026-12-13T09:45:47.296+08:00",
   "latestVideo": {
-    "videoId": "UZBcLWPvBoc",
-    "title": "一棒打碎凌霄殿，卻打不碎寫好的天命 ☁️｜《悟空》｜可夜｜史詩暗黑新國風｜西遊記？｜異聞錄｜Official MV",
-    "url": "https://www.youtube.com/watch?v=UZBcLWPvBoc",
-    "thumbnail": "https://i.ytimg.com/vi_webp/UZBcLWPvBoc/maxresdefault.webp",
-    "durationSeconds": 276,
-    "publishedAt": "2026-12-09T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T09:55:27.498+08:00",
+    "videoId": "HXiIOom88D4",
+    "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
+    "url": "https://www.youtube.com/watch?v=HXiIOom88D4",
+    "thumbnail": "https://i.ytimg.com/vi/HXiIOom88D4/maxresdefault.jpg",
+    "durationSeconds": 222,
+    "publishedAt": "2026-12-13T09:45:24.000+08:00",
+    "fetchedAt": "2026-12-13T09:45:44.752+08:00",
     "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 1
+    "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "HXiIOom88D4",
+      "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "UZBcLWPvBoc",
       "title": "一棒打碎凌霄殿，卻打不碎寫好的天命 ☁️｜《悟空》｜可夜｜史詩暗黑新國風｜西遊記？｜異聞錄｜Official MV",
