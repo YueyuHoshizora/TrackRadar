@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-14T21:40:45.607+08:00",
+  "lastUpdated": "2026-12-14T21:45:47.407+08:00",
   "latestVideo": {
     "videoId": "dpXmT7aHOeQ",
     "title": "想見你，卻不再拼命追上你｜《門鈴晚半拍》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "dpXmT7aHOeQ",
-      "title": "《門鈴晚半拍》華語抒情歌｜想重逢，卻不再追趕｜Yu Stellar｜星語",
+      "title": "書店門鈴響了，我卻沒追那個背影｜《門鈴晚半拍》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.93
     },
     {
       "videoId": "vp55u6kULYk",
-      "title": "領回那把藍傘時，我看見你的簽名｜《失物招領》｜Yu Stellar｜星語",
+      "title": "你還回舊物，我不替它讀出承諾｜《失物招領》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.56
     },
@@ -82,7 +82,7 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜走過三世重逢後，他們選擇理解而非復合｜Yu Stellar｜星語",
+      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
@@ -94,13 +94,13 @@
     },
     {
       "videoId": "r7yY4MBDUJk",
-      "title": "各自的光｜兩張不同方向的車票，照見同一段路｜Yu Stellar｜星語",
+      "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.84
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜再次夢見他，兩人卻走向不同方向｜Yu Stellar｜星語",
+      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
