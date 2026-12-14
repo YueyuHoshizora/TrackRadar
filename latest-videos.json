@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:30:57.800+08:00",
+  "updatedAt": "2026-12-15T02:35:56.581+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "Yx-9fyUBWDo",
-        "title": "《未曾抵達的我們》番外｜明知無緣，卻偏向情深處行《思如流火》｜雙女主分鏡 Lyric Video・霧月詞",
-        "url": "https://www.youtube.com/watch?v=Yx-9fyUBWDo",
-        "thumbnail": "https://i.ytimg.com/vi/Yx-9fyUBWDo/maxresdefault.jpg",
-        "durationSeconds": 262,
-        "publishedAt": "2026-12-14T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-15T02:30:48.227+08:00",
+        "videoId": "iovAqZwAYSg",
+        "title": "【霧月詞】一封山長水遠寄不出去的信《碎琉璃》｜新中國風抒情｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=iovAqZwAYSg",
+        "thumbnail": "https://i.ytimg.com/vi_webp/iovAqZwAYSg/maxresdefault.webp?v=6b1c5193",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-12T12:00:10.000+08:00",
+        "fetchedAt": "2026-12-15T02:35:45.985+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.56
+        "genreConfidence": 1
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "OY26Tjkjwr0",
-        "title": "空音 x 橙雨 x 紫羅蘭「櫻花錯落烏江界」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=OY26Tjkjwr0",
-        "thumbnail": "https://i.ytimg.com/vi/OY26Tjkjwr0/maxresdefault.jpg",
-        "durationSeconds": 247,
-        "publishedAt": "2026-12-12T06:09:14.000+08:00",
-        "fetchedAt": "2026-12-15T01:45:51.513+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.63
+        "videoId": "Bg97iuHQcoc",
+        "title": "達絲琪 feat. LUNARIA「銀河冒險日記」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=Bg97iuHQcoc",
+        "thumbnail": "https://i.ytimg.com/vi/Bg97iuHQcoc/maxresdefault.jpg",
+        "durationSeconds": 269,
+        "publishedAt": "2026-12-05T08:40:36.000+08:00",
+        "fetchedAt": "2026-12-15T02:35:49.862+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.41
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "tyGHcaGfx1Y",
-        "title": "충심이의 이야기",
-        "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-14T11:37:57.000+08:00",
-        "fetchedAt": "2026-12-15T02:30:51.883+08:00",
+        "videoId": "OBnRaVy8eRo",
+        "title": "下一站就自己選",
+        "url": "https://www.youtube.com/watch?v=OBnRaVy8eRo",
+        "thumbnail": "https://i.ytimg.com/vi/OBnRaVy8eRo/maxresdefault.jpg",
+        "durationSeconds": 166,
+        "publishedAt": "2026-12-11T20:00:02.000+08:00",
+        "fetchedAt": "2026-12-15T02:35:50.973+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.68
+        "genreConfidence": 0.67
       }
     },
     {
