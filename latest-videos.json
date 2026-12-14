@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:50:56.439+08:00",
+  "updatedAt": "2026-12-15T07:55:52.657+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "JD8GTKPw61A",
-        "title": "台語大帝國｜《疼甲無聲》俊豪｜沙啞男聲唱盡愛情的委屈｜經典台語藍調情歌・滄桑男聲｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=JD8GTKPw61A",
-        "thumbnail": "https://i.ytimg.com/vi_webp/JD8GTKPw61A/maxresdefault.webp",
-        "durationSeconds": 294,
-        "publishedAt": "2026-12-14T07:15:11.000+08:00",
-        "fetchedAt": "2026-12-14T07:20:45.011+08:00",
+        "videoId": "vLruLDtUV8E",
+        "title": "台語大帝國｜《彼聲阿爸》俊豪｜唱出父親對女兒無盡思念的台語悲情歌｜如果可以，阿爸只想再聽妳叫一聲爸爸｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=vLruLDtUV8E",
+        "thumbnail": "https://i.ytimg.com/vi/vLruLDtUV8E/maxresdefault.jpg",
+        "durationSeconds": 254,
+        "publishedAt": "2026-12-15T07:52:58.000+08:00",
+        "fetchedAt": "2026-12-15T07:55:39.154+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.68
+        "genreConfidence": 1
       }
     },
     {
