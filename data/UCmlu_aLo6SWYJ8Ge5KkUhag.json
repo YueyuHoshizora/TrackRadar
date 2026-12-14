@@ -1,19 +1,25 @@
 {
   "channelId": "UCmlu_aLo6SWYJ8Ge5KkUhag",
   "channelTitle": "沐霧月",
-  "lastUpdated": "2026-12-14T14:21:00.269+08:00",
+  "lastUpdated": "2026-12-14T19:01:06.031+08:00",
   "latestVideo": {
-    "videoId": "_Eg3N7z3ios",
-    "title": "【霧月詞】身體比語言誠實，脈搏在頸間瘋狂《引燃的靜默》｜Dark R&B・古琴 Trip-Hop｜沐霧月【Lyric Video】",
-    "url": "https://www.youtube.com/watch?v=_Eg3N7z3ios",
-    "thumbnail": "https://i.ytimg.com/vi_webp/_Eg3N7z3ios/maxresdefault.webp",
-    "durationSeconds": 214,
-    "publishedAt": "2026-12-08T18:00:15.000+08:00",
-    "fetchedAt": "2026-12-08T18:00:44.826+08:00",
+    "videoId": "weRU3jcZ26U",
+    "title": "【霧月詞】不再試圖叫醒裝睡的妳《時差的謊言》｜暗黑節奏 R&B｜沐霧月【Lyric Video】",
+    "url": "https://www.youtube.com/watch?v=weRU3jcZ26U",
+    "thumbnail": "https://i.ytimg.com/vi_webp/weRU3jcZ26U/maxresdefault.webp",
+    "durationSeconds": 247,
+    "publishedAt": "2026-12-14T19:00:01.000+08:00",
+    "fetchedAt": "2026-12-14T19:01:03.962+08:00",
     "genre": "R&B/Soul",
-    "genreConfidence": 0.71
+    "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "weRU3jcZ26U",
+      "title": "【霧月詞】不再試圖叫醒裝睡的妳《時差的謊言》｜暗黑節奏 R&B｜沐霧月【Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 1
+    },
     {
       "videoId": "_Eg3N7z3ios",
       "title": "【霧月詞】身體比語言誠實，脈搏在頸間瘋狂《引燃的靜默》｜Dark R&B・古琴 Trip-Hop｜沐霧月【Lyric Video】",
