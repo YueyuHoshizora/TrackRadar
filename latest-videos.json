@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:56:03.137+08:00",
+  "updatedAt": "2026-12-14T19:01:11.736+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -454,15 +454,15 @@
       "channelId": "UCmlu_aLo6SWYJ8Ge5KkUhag",
       "channelTitle": "沐霧月",
       "latestVideo": {
-        "videoId": "_Eg3N7z3ios",
-        "title": "【霧月詞】身體比語言誠實，脈搏在頸間瘋狂《引燃的靜默》｜Dark R&B・古琴 Trip-Hop｜沐霧月【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=_Eg3N7z3ios",
-        "thumbnail": "https://i.ytimg.com/vi_webp/_Eg3N7z3ios/maxresdefault.webp",
-        "durationSeconds": 214,
-        "publishedAt": "2026-12-08T18:00:15.000+08:00",
-        "fetchedAt": "2026-12-08T18:00:44.826+08:00",
+        "videoId": "weRU3jcZ26U",
+        "title": "【霧月詞】不再試圖叫醒裝睡的妳《時差的謊言》｜暗黑節奏 R&B｜沐霧月【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=weRU3jcZ26U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/weRU3jcZ26U/maxresdefault.webp",
+        "durationSeconds": 247,
+        "publishedAt": "2026-12-14T19:00:01.000+08:00",
+        "fetchedAt": "2026-12-14T19:01:03.962+08:00",
         "genre": "R&B/Soul",
-        "genreConfidence": 0.71
+        "genreConfidence": 1
       }
     },
     {
@@ -484,15 +484,15 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "J-Vti7cnygg",
-        "title": "《等雪也等你》一場初雪，一世相思，一生等待 ❄️ 達絲琪｜古風R&B × 國風流行 原創音樂【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=J-Vti7cnygg",
-        "thumbnail": "https://i.ytimg.com/vi/J-Vti7cnygg/maxresdefault.jpg",
-        "durationSeconds": 270,
-        "publishedAt": "2026-12-07T19:00:02.000+08:00",
-        "fetchedAt": "2026-12-14T17:30:59.591+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.99
+        "videoId": "-7EY94pwVCY",
+        "title": "《沒有你的聖誕》沒有你的聖誕，連雪都變得孤單 ❄️ 達絲琪｜聖誕特別企劃 × Christmas Pop【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=-7EY94pwVCY",
+        "thumbnail": "https://i.ytimg.com/vi/-7EY94pwVCY/maxresdefault.jpg",
+        "durationSeconds": 279,
+        "publishedAt": "2026-12-14T19:00:22.000+08:00",
+        "fetchedAt": "2026-12-14T19:01:02.978+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.92
       }
     },
     {
