@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:30:52.649+08:00",
+  "updatedAt": "2026-12-14T22:35:55.046+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "RkWiuU_HTc4",
-        "title": "能量水晶之戰EP06｜七彩能量的起源｜歌曲:UNTIL I COUNT TO ZERO&Your Move My Move",
-        "url": "https://www.youtube.com/watch?v=RkWiuU_HTc4",
-        "thumbnail": "https://i.ytimg.com/vi_webp/RkWiuU_HTc4/maxresdefault.webp?v=6b181ea0",
-        "durationSeconds": 1108,
-        "publishedAt": "2026-12-07T22:00:11.000+08:00",
-        "fetchedAt": "2026-12-14T21:45:40.741+08:00",
+        "videoId": "0ka7VGXFbUg",
+        "title": "A4URA音樂小劇場｜當世界隨時都會有音樂出現時｜02",
+        "url": "https://www.youtube.com/watch?v=0ka7VGXFbUg",
+        "thumbnail": "https://i.ytimg.com/vi/0ka7VGXFbUg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgVChCMA8=&rs=AOn4CLDWguX904_Hiu_y0uibEu07cBKgBA",
+        "durationSeconds": 113,
+        "publishedAt": "2026-11-19T15:01:38.000+08:00",
+        "fetchedAt": "2026-12-14T22:35:36.742+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.39
+        "genreConfidence": 0.86
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-14T21:50:58.614+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.63
+        "videoId": "S2x9sVDBfcA",
+        "title": "失去你之後，連呼吸都會痛｜《降落在沒有你的星球》｜傷心情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=S2x9sVDBfcA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/S2x9sVDBfcA/maxresdefault.webp",
+        "durationSeconds": 207,
+        "publishedAt": "2026-10-09T10:03:59.000+08:00",
+        "fetchedAt": "2026-12-14T22:35:43.845+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 1
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "Yx-9fyUBWDo",
-        "title": "《未曾抵達的我們》番外｜明知無緣，卻偏向情深處行《思如流火》｜雙女主分鏡 Lyric Video・霧月詞",
-        "url": "https://www.youtube.com/watch?v=Yx-9fyUBWDo",
-        "thumbnail": "https://i.ytimg.com/vi/Yx-9fyUBWDo/maxresdefault.jpg",
-        "durationSeconds": 262,
-        "publishedAt": "2026-12-14T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-14T21:41:02.350+08:00",
+        "videoId": "iovAqZwAYSg",
+        "title": "【霧月詞】一封山長水遠寄不出去的信《碎琉璃》｜新中國風抒情｜霧月 Xiaoloulou【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=iovAqZwAYSg",
+        "thumbnail": "https://i.ytimg.com/vi_webp/iovAqZwAYSg/maxresdefault.webp?v=6b1c5193",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-12T12:00:10.000+08:00",
+        "fetchedAt": "2026-12-14T22:35:46.787+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.53
+        "genreConfidence": 1
       }
     },
     {
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
