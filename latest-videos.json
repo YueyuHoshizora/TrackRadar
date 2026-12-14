@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:41:08.387+08:00",
+  "updatedAt": "2026-12-14T17:46:07.211+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -33,7 +33,7 @@
     },
     {
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
-      "channelTitle": "COYA",
+      "channelTitle": "COYA可夜",
       "latestVideo": {
         "videoId": "HXiIOom88D4",
         "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "yjMA-uG_DLw",
-        "title": "【中文 Pop playlist】隨手點開🎧結果一首比一首更對味⋆｡°✩ 🖤｜Mandarin POP × R&B｜工作・開車・通勤・放空 BGM｜《失重漫遊》",
-        "url": "https://www.youtube.com/watch?v=yjMA-uG_DLw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/yjMA-uG_DLw/maxresdefault.webp",
-        "durationSeconds": 3650,
-        "publishedAt": "2026-09-21T08:00:05.000+08:00",
-        "fetchedAt": "2026-12-14T17:40:49.708+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.83
+        "videoId": "9a7OEE22f5U",
+        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
+        "durationSeconds": 136,
+        "publishedAt": "2026-12-05T19:22:41.000+08:00",
+        "fetchedAt": "2026-12-14T17:45:48.006+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.65
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN.作詞｜玥小岑Yueh-tsen.編曲)#粉色態度流行 #糖果流行 #放克流行 #自信女聲 #曲風突破 #首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-14T17:36:02.526+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 1
+        "videoId": "96dHWJFaXWk",
+        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA) #華語流行 #華語搖滾 #聖誕流行搖滾 #放克搖滾 #浪漫搖滾 #聖誕節 #聖誕情歌",
+        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
+        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
+        "durationSeconds": 118,
+        "publishedAt": "2026-12-12T19:00:03.000+08:00",
+        "fetchedAt": "2026-12-14T17:45:59.981+08:00",
+        "genre": "搖滾 Rock",
+        "genreConfidence": 0.8
       }
     },
     {
