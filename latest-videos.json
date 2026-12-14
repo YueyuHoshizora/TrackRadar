@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:41:08.951+08:00",
+  "updatedAt": "2026-12-15T00:46:13.447+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "HZMO27XCqhM",
-        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
-        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
-        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAlvQpCiCAsO2_ZX0fGhnZ6tlw2Og",
-        "durationSeconds": 295,
-        "publishedAt": "2026-12-04T20:56:37.000+08:00",
-        "fetchedAt": "2026-12-15T00:40:45.300+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.61
+        "videoId": "K8VvgmjHbnw",
+        "title": "🔥《原諒我的罪》｜如果只想在一個人身邊,佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
+        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
+        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
+        "durationSeconds": 237,
+        "publishedAt": "2026-12-14T20:00:03.000+08:00",
+        "fetchedAt": "2026-12-15T00:45:43.366+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.24
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "29-UfeTwMtU",
-        "title": "空音 × 玥小岑〈凌晨兩點的溫暖〉｜台北雨夜・故事 OFFICIAL MUSIC VIDEO",
-        "url": "https://www.youtube.com/watch?v=29-UfeTwMtU",
-        "thumbnail": "https://i.ytimg.com/vi/29-UfeTwMtU/maxresdefault.jpg",
-        "durationSeconds": 213,
-        "publishedAt": "2026-12-09T09:51:49.000+08:00",
-        "fetchedAt": "2026-12-15T00:41:02.829+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.75
+        "videoId": "OY26Tjkjwr0",
+        "title": "空音 x 橙雨 x 紫羅蘭「櫻花錯落烏江界」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=OY26Tjkjwr0",
+        "thumbnail": "https://i.ytimg.com/vi/OY26Tjkjwr0/maxresdefault.jpg",
+        "durationSeconds": 247,
+        "publishedAt": "2026-12-12T06:09:14.000+08:00",
+        "fetchedAt": "2026-12-15T00:46:08.333+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 0.56
       }
     },
     {
