@@ -1,19 +1,25 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-15T07:55:41.044+08:00",
+  "lastUpdated": "2026-12-15T15:45:40.816+08:00",
   "latestVideo": {
-    "videoId": "vLruLDtUV8E",
-    "title": "台語大帝國｜《彼聲阿爸》俊豪｜唱出父親對女兒無盡思念的台語悲情歌｜如果可以，阿爸只想再聽妳叫一聲爸爸｜筠芙得利【Official MV】",
-    "url": "https://www.youtube.com/watch?v=vLruLDtUV8E",
-    "thumbnail": "https://i.ytimg.com/vi/vLruLDtUV8E/maxresdefault.jpg",
-    "durationSeconds": 254,
-    "publishedAt": "2026-12-15T07:52:58.000+08:00",
-    "fetchedAt": "2026-12-15T07:55:39.154+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 1
+    "videoId": "gY41CtIOr9A",
+    "title": "台語大帝國｜李多娜《你走袂去》｜明明喜歡還裝不愛的台語K-pop｜台語K-pop甜酷情歌｜筠芙得利【Official MV】",
+    "url": "https://www.youtube.com/watch?v=gY41CtIOr9A",
+    "thumbnail": "https://i.ytimg.com/vi_webp/gY41CtIOr9A/maxresdefault.webp",
+    "durationSeconds": 177,
+    "publishedAt": "2026-12-15T15:45:15.000+08:00",
+    "fetchedAt": "2026-12-15T15:45:39.205+08:00",
+    "genre": "流行 Pop",
+    "genreConfidence": 0.96
   },
   "allVideoIds": [
+    {
+      "videoId": "gY41CtIOr9A",
+      "title": "台語大帝國｜李多娜《你走袂去》｜明明喜歡還裝不愛的台語K-pop｜台語K-pop甜酷情歌｜筠芙得利【Official MV】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.96
+    },
     {
       "videoId": "vLruLDtUV8E",
       "title": "台語大帝國｜《彼聲阿爸》俊豪｜唱出父親對女兒無盡思念的台語悲情歌｜如果可以，阿爸只想再聽妳叫一聲爸爸｜筠芙得利【Official MV】",
