@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:35:54.360+08:00",
+  "updatedAt": "2026-12-15T15:40:55.968+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "安餒An_Nei",
+      "channelTitle": "An Nei",
       "latestVideo": {
         "videoId": "NBjT4JWvdkU",
         "title": "【華語搖滾 - 半生少年】一轉眼，青春已經走遠 🎧 安餒 An_Nei",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "iubk19XBpHI",
-        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
-        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
-        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
-        "durationSeconds": 141,
-        "publishedAt": "2026-11-15T18:30:37.000+08:00",
-        "fetchedAt": "2026-12-15T15:35:43.054+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.6
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-15T15:40:42.536+08:00",
+        "genre": "獨立音樂 Indie",
+        "genreConfidence": 0.26
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-15T15:35:43.179+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.58
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-15T15:40:43.183+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.91
       }
     },
     {
