@@ -1,19 +1,25 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-11T11:00:33.389+08:00",
+  "lastUpdated": "2026-12-15T11:00:44.068+08:00",
   "latestVideo": {
-    "videoId": "gd6Gz53hig8",
-    "title": "《回來吧》｜2026最催淚K-Pop抒情神曲，副歌一出直接破防｜予安YUAN 原創歌曲",
-    "url": "https://www.youtube.com/watch?v=gd6Gz53hig8",
-    "thumbnail": "https://i.ytimg.com/vi/gd6Gz53hig8/maxresdefault.jpg",
-    "durationSeconds": 190,
-    "publishedAt": "2026-12-11T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T11:00:32.960+08:00",
+    "videoId": "EKzuN-R9U2Q",
+    "title": "《愛到最後才懂》｜越是深愛越無法放手…一首唱出愛情遺憾的華語情歌 ❤️｜予安YUAN",
+    "url": "https://www.youtube.com/watch?v=EKzuN-R9U2Q",
+    "thumbnail": "https://i.ytimg.com/vi/EKzuN-R9U2Q/maxresdefault.jpg",
+    "durationSeconds": 243,
+    "publishedAt": "2026-12-15T11:00:05.000+08:00",
+    "fetchedAt": "2026-12-15T11:00:42.933+08:00",
     "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.99
+    "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "EKzuN-R9U2Q",
+      "title": "《愛到最後才懂》｜越是深愛越無法放手…一首唱出愛情遺憾的華語情歌 ❤️｜予安YUAN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "gd6Gz53hig8",
       "title": "《回來吧》｜2026最催淚K-Pop抒情神曲，副歌一出直接破防｜予安YUAN 原創歌曲",
