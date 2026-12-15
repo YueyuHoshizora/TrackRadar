@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-16T05:30:55.754+08:00",
+  "updatedAt": "2026-12-16T05:35:54.141+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
       "channelTitle": "語音星空",
       "latestVideo": {
-        "videoId": "lwVQubz2pK4",
-        "title": "再見到你，我不急著問還愛不愛｜《好久不見以後》｜Yu Stellar｜星語",
-        "url": "https://www.youtube.com/watch?v=lwVQubz2pK4",
-        "thumbnail": "https://i.ytimg.com/vi_webp/lwVQubz2pK4/maxresdefault.webp",
-        "durationSeconds": 208,
-        "publishedAt": "2026-12-15T05:30:34.000+08:00",
-        "fetchedAt": "2026-12-15T05:30:36.655+08:00",
+        "videoId": "JJ0gyJVTDrk",
+        "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
+        "url": "https://www.youtube.com/watch?v=JJ0gyJVTDrk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/JJ0gyJVTDrk/maxresdefault.webp",
+        "durationSeconds": 233,
+        "publishedAt": "2026-12-16T05:30:39.000+08:00",
+        "fetchedAt": "2026-12-16T05:35:36.730+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.95
+        "genreConfidence": 0.79
       }
     },
     {
