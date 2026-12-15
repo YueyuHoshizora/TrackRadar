@@ -1,19 +1,25 @@
 {
   "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
   "channelTitle": "ChillVibes",
-  "lastUpdated": "2026-12-11T21:05:35.988+08:00",
+  "lastUpdated": "2026-12-15T21:00:42.083+08:00",
   "latestVideo": {
-    "videoId": "tQX-YDNvAlo",
-    "title": "人生沒有說明書｜走錯也算新的路【華語 Indie Pop × Chill Pop｜Official Music Video】｜迷惘・選擇・重新出發",
-    "url": "https://www.youtube.com/watch?v=tQX-YDNvAlo",
-    "thumbnail": "https://i.ytimg.com/vi/tQX-YDNvAlo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGFUgXShlMA8=&rs=AOn4CLClTDt6MLD5thlE0htYkn0xOcfJZQ",
-    "durationSeconds": 213,
-    "publishedAt": "2026-12-11T21:00:13.000+08:00",
-    "fetchedAt": "2026-12-11T21:00:34.320+08:00",
-    "genre": "獨立音樂 Indie",
-    "genreConfidence": 0.94
+    "videoId": "rT4FoL2QE9A",
+    "title": "心動不用打勾｜喜歡從來不照表格來【華語 Dance Pop ｜Official Music Video】｜心動・曖昧・輕甜戀愛",
+    "url": "https://www.youtube.com/watch?v=rT4FoL2QE9A",
+    "thumbnail": "https://i.ytimg.com/vi_webp/rT4FoL2QE9A/maxresdefault.webp",
+    "durationSeconds": 202,
+    "publishedAt": "2026-12-15T21:00:05.000+08:00",
+    "fetchedAt": "2026-12-15T21:00:40.839+08:00",
+    "genre": "流行 Pop",
+    "genreConfidence": 0.91
   },
   "allVideoIds": [
+    {
+      "videoId": "rT4FoL2QE9A",
+      "title": "心動不用打勾｜喜歡從來不照表格來【華語 Dance Pop ｜Official Music Video】｜心動・曖昧・輕甜戀愛",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.91
+    },
     {
       "videoId": "tQX-YDNvAlo",
       "title": "人生沒有說明書｜走錯也算新的路【華語 Indie Pop｜Official Music Video】｜迷惘・選擇・重新出發",
