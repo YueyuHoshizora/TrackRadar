@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:35:56.512+08:00",
+  "updatedAt": "2026-12-15T12:40:56.420+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "BNuK2uEzWvI",
-        "title": "A4URA-LUNA迷你小專輯｜TAKE OUR TIME｜",
-        "url": "https://www.youtube.com/watch?v=BNuK2uEzWvI",
-        "thumbnail": "https://i.ytimg.com/vi/BNuK2uEzWvI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUShPMA8=&rs=AOn4CLBqcuUgFuaHHVGrOIPIBCRAN0OnBQ",
-        "durationSeconds": 120,
-        "publishedAt": "2026-11-14T18:00:31.000+08:00",
-        "fetchedAt": "2026-12-15T12:35:37.831+08:00",
+        "videoId": "RkWiuU_HTc4",
+        "title": "能量水晶之戰EP06｜七彩能量的起源｜歌曲:UNTIL I COUNT TO ZERO&Your Move My Move",
+        "url": "https://www.youtube.com/watch?v=RkWiuU_HTc4",
+        "thumbnail": "https://i.ytimg.com/vi_webp/RkWiuU_HTc4/maxresdefault.webp?v=6b181ea0",
+        "durationSeconds": 1108,
+        "publishedAt": "2026-12-07T22:00:11.000+08:00",
+        "fetchedAt": "2026-12-15T12:40:36.693+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.72
+        "genreConfidence": 0.38
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-15T10:20:42.493+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.66
+        "videoId": "iubk19XBpHI",
+        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
+        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
+        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
+        "durationSeconds": 141,
+        "publishedAt": "2026-11-15T18:30:37.000+08:00",
+        "fetchedAt": "2026-12-15T12:40:43.218+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.62
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-15T05:45:43.464+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.58
+        "videoId": "7CfeXr4BR90",
+        "title": "《失重愛情》｜如果墜落，也希望是你接住我｜R&B情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=7CfeXr4BR90",
+        "thumbnail": "https://i.ytimg.com/vi_webp/7CfeXr4BR90/maxresdefault.webp",
+        "durationSeconds": 212,
+        "publishedAt": "2026-10-05T20:37:49.000+08:00",
+        "fetchedAt": "2026-12-15T12:40:43.983+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.99
       }
     },
     {
@@ -574,30 +574,30 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "tyGHcaGfx1Y",
-        "title": "충심이의 이야기",
-        "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-14T11:37:57.000+08:00",
-        "fetchedAt": "2026-12-15T05:40:54.303+08:00",
+        "videoId": "aw6G2FNo7yA",
+        "title": "把風打開",
+        "url": "https://www.youtube.com/watch?v=aw6G2FNo7yA",
+        "thumbnail": "https://i.ytimg.com/vi/aw6G2FNo7yA/maxresdefault.jpg",
+        "durationSeconds": 153,
+        "publishedAt": "2026-12-11T20:00:18.000+08:00",
+        "fetchedAt": "2026-12-15T12:40:52.552+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.68
+        "genreConfidence": 0.55
       }
     },
     {
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "Rtee2LVn6PY",
-        "title": "婚禮上他誓詞全忘光😳《幸福的發燙》💓今天我做你的新娘💍溫度爆表100°C｜男女對唱婚禮進場歌【AI MV】／求婚歌｜⭐️jarjar⭐️珈珈",
-        "url": "https://www.youtube.com/watch?v=Rtee2LVn6PY",
-        "thumbnail": "https://i.ytimg.com/vi/Rtee2LVn6PY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGGUgSShSMA8=&rs=AOn4CLDFVIfuWMSZUSTyCTLKDauHtkOZCQ",
-        "durationSeconds": 211,
-        "publishedAt": "2026-12-04T11:36:33.000+08:00",
-        "fetchedAt": "2026-12-15T12:35:52.733+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.74
+        "videoId": "7bn3tonJwNQ",
+        "title": "你是不是也常說「先不要」？Mr.先不要🤫大人物不能說是誰｜努力Say Yes💪你可以｜把勇氣給裹足不前的你",
+        "url": "https://www.youtube.com/watch?v=7bn3tonJwNQ",
+        "thumbnail": "https://i.ytimg.com/vi/7bn3tonJwNQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEQgVyhlMA8=&rs=AOn4CLAvt7bZroHqFmZ9ZZBdyFilzdsyvQ",
+        "durationSeconds": 272,
+        "publishedAt": "2026-12-03T22:11:16.000+08:00",
+        "fetchedAt": "2026-12-15T12:40:52.782+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.83
       }
     },
     {
