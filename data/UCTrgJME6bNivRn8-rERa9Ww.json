@@ -1,19 +1,25 @@
 {
   "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
   "channelTitle": "Zoe. G",
-  "lastUpdated": "2026-12-11T14:10:33.171+08:00",
+  "lastUpdated": "2026-12-15T10:55:40.875+08:00",
   "latestVideo": {
-    "videoId": "pjjIZ71sKj8",
-    "title": "沒說出口的話，壓進袖中線｜《袖中線》- Zoe. G - 我是ZOE｜新古風 R&B｜動態歌詞 MV【Official Lyric Video】｜Zoe.G 中文原創單曲",
-    "url": "https://www.youtube.com/watch?v=pjjIZ71sKj8",
-    "thumbnail": "https://i.ytimg.com/vi/pjjIZ71sKj8/maxresdefault.jpg",
-    "durationSeconds": 202,
-    "publishedAt": "2026-12-11T14:05:29.000+08:00",
-    "fetchedAt": "2026-12-11T14:10:31.612+08:00",
-    "genre": "R&B/Soul",
-    "genreConfidence": 0.53
+    "videoId": "aTvAi-IW9HM",
+    "title": "你說對每個人都一樣｜《一公克》- Zoe. G - 我是ZOE｜不敢說出口的喜歡｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+    "url": "https://www.youtube.com/watch?v=aTvAi-IW9HM",
+    "thumbnail": "https://i.ytimg.com/vi/aTvAi-IW9HM/maxresdefault.jpg",
+    "durationSeconds": 247,
+    "publishedAt": "2026-12-15T10:51:43.000+08:00",
+    "fetchedAt": "2026-12-15T10:55:37.984+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.73
   },
   "allVideoIds": [
+    {
+      "videoId": "aTvAi-IW9HM",
+      "title": "你說對每個人都一樣｜《一公克》- Zoe. G - 我是ZOE｜不敢說出口的喜歡｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.73
+    },
     {
       "videoId": "pjjIZ71sKj8",
       "title": "沒說出口的話，壓進袖中線｜《袖中線》- Zoe. G - 我是ZOE｜新古風 R&B｜動態歌詞 MV【Official Lyric Video】｜Zoe.G 中文原創單曲",
