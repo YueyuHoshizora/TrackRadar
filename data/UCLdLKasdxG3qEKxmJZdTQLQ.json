@@ -1,19 +1,25 @@
 {
   "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
   "channelTitle": "璃煙",
-  "lastUpdated": "2026-12-13T12:01:03.157+08:00",
+  "lastUpdated": "2026-12-15T08:00:49.352+08:00",
   "latestVideo": {
-    "videoId": "j4PzcWLv_Z0",
-    "title": "【天女伏魔】一念慈悲化金剛，霓裳飛舞斬魔龍｜敦煌天女 × 絲路融合 × 磅礴梵音",
-    "url": "https://www.youtube.com/watch?v=j4PzcWLv_Z0",
-    "thumbnail": "https://i.ytimg.com/vi/j4PzcWLv_Z0/maxresdefault.jpg",
-    "durationSeconds": 248,
-    "publishedAt": "2026-12-13T12:00:18.000+08:00",
-    "fetchedAt": "2026-12-13T12:01:00.656+08:00",
+    "videoId": "pgFbUUy1ah4",
+    "title": "《藏紅妝》41–45集合集｜餘生伴相守，為妳卸紅妝｜古裝百合短劇",
+    "url": "https://www.youtube.com/watch?v=pgFbUUy1ah4",
+    "thumbnail": "https://i.ytimg.com/vi/pgFbUUy1ah4/maxresdefault.jpg",
+    "durationSeconds": 719,
+    "publishedAt": "2026-12-15T08:00:26.000+08:00",
+    "fetchedAt": "2026-12-15T08:00:48.325+08:00",
     "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 1
+    "genreConfidence": 0.79
   },
   "allVideoIds": [
+    {
+      "videoId": "pgFbUUy1ah4",
+      "title": "《藏紅妝》41–45集合集｜餘生伴相守，為妳卸紅妝｜古裝百合短劇",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.79
+    },
     {
       "videoId": "j4PzcWLv_Z0",
       "title": "【天女伏魔】一念慈悲化金剛，霓裳飛舞斬魔龍｜敦煌天女 × 絲路融合 × 磅礴梵音",
