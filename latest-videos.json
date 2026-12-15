@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T15:25:51.282+08:00",
+  "updatedAt": "2026-12-15T15:30:55.714+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
-      "channelTitle": "Yu Starry Music",
+      "channelTitle": "語音星空",
       "latestVideo": {
         "videoId": "lwVQubz2pK4",
         "title": "再見到你，我不急著問還愛不愛｜《好久不見以後》｜Yu Stellar｜星語",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K8VvgmjHbnw",
-        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
-        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
-        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
-        "durationSeconds": 237,
-        "publishedAt": "2026-12-14T20:00:03.000+08:00",
-        "fetchedAt": "2026-12-15T14:30:39.443+08:00",
+        "videoId": "K7DOcC1QEsU",
+        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
+        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
+        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CPjYg9kGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLALvvYvAj3vcOhw1EhMA9aci7gOyQ",
+        "durationSeconds": 239,
+        "publishedAt": "2026-11-24T01:10:47.000+08:00",
+        "fetchedAt": "2026-12-15T15:30:41.093+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.32
+        "genreConfidence": 0.36
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-15T13:45:42.734+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.62
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-15T15:30:43.432+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.89
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "tyGHcaGfx1Y",
-        "title": "충심이의 이야기",
-        "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-14T11:37:57.000+08:00",
-        "fetchedAt": "2026-12-15T13:40:49.034+08:00",
+        "videoId": "LWeb_ZZ5pWk",
+        "title": "幫我顧一下門",
+        "url": "https://www.youtube.com/watch?v=LWeb_ZZ5pWk",
+        "thumbnail": "https://i.ytimg.com/vi/LWeb_ZZ5pWk/maxresdefault.jpg",
+        "durationSeconds": 174,
+        "publishedAt": "2026-12-11T20:00:22.000+08:00",
+        "fetchedAt": "2026-12-15T15:30:50.951+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.71
+        "genreConfidence": 0.64
       }
     },
     {
