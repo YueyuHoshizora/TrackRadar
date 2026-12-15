@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:25:55.888+08:00",
+  "updatedAt": "2026-12-15T11:30:56.708+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "yHmKXQ3yzs8",
-        "title": "《差一場相遇》｜我們明明相愛，卻始終差一步才能在一起…💔【2026華語流行情歌】",
-        "url": "https://www.youtube.com/watch?v=yHmKXQ3yzs8",
-        "thumbnail": "https://i.ytimg.com/vi/yHmKXQ3yzs8/maxresdefault.jpg",
-        "durationSeconds": 241,
-        "publishedAt": "2026-12-11T11:30:29.000+08:00",
-        "fetchedAt": "2026-12-11T11:35:32.573+08:00",
+        "videoId": "i10MRsl1tgc",
+        "title": "《還是會想你》｜明明已經分開了，為什麼心裡還是放不下？🥀｜2026 華語流行情歌・催淚女聲｜EIRYN",
+        "url": "https://www.youtube.com/watch?v=i10MRsl1tgc",
+        "thumbnail": "https://i.ytimg.com/vi/i10MRsl1tgc/maxresdefault.jpg",
+        "durationSeconds": 258,
+        "publishedAt": "2026-12-15T11:30:24.000+08:00",
+        "fetchedAt": "2026-12-15T11:30:43.565+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.88
+        "genreConfidence": 0.96
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "OY26Tjkjwr0",
-        "title": "空音 x 橙雨 x 紫羅蘭「櫻花錯落烏江界」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=OY26Tjkjwr0",
-        "thumbnail": "https://i.ytimg.com/vi/OY26Tjkjwr0/maxresdefault.jpg",
-        "durationSeconds": 247,
-        "publishedAt": "2026-12-12T06:09:14.000+08:00",
-        "fetchedAt": "2026-12-15T11:00:53.884+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.58
+        "videoId": "SJVCH8EIOj8",
+        "title": "山谷回聲的空音 ｜空音｜悲傷分手粵語情歌流行曲 OFFICIAL Music Video",
+        "url": "https://www.youtube.com/watch?v=SJVCH8EIOj8",
+        "thumbnail": "https://i.ytimg.com/vi/SJVCH8EIOj8/maxresdefault.jpg",
+        "durationSeconds": 268,
+        "publishedAt": "2026-12-15T11:29:20.000+08:00",
+        "fetchedAt": "2026-12-15T11:30:53.535+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.86
       }
     },
     {
