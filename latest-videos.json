@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:25:56.872+08:00",
+  "updatedAt": "2026-12-15T16:30:57.404+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "An Nei",
+      "channelTitle": "安餒An_Nei",
       "latestVideo": {
         "videoId": "NBjT4JWvdkU",
         "title": "【華語搖滾 - 半生少年】一轉眼，青春已經走遠 🎧 安餒 An_Nei",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "T-3ePaOC_Nw",
-        "title": "A4URA–Make It Move (Official Music Video)",
-        "url": "https://www.youtube.com/watch?v=T-3ePaOC_Nw",
-        "thumbnail": "https://i.ytimg.com/vi_lc/T-3ePaOC_Nw/maxresdefault_zh-TW.jpg?sqp=CNzyg9kGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL1QtM2VQYU9DX053L2hxZGVmYXVsdC5qcGc=&rs=AOn4CLAGCBpjgIGut1PFm8Ot4WVEum7QCA",
-        "durationSeconds": 157,
-        "publishedAt": "2026-11-21T01:10:24.000+08:00",
-        "fetchedAt": "2026-12-15T16:25:36.630+08:00",
+        "videoId": "BNuK2uEzWvI",
+        "title": "A4URA-LUNA迷你小專輯｜TAKE OUR TIME｜",
+        "url": "https://www.youtube.com/watch?v=BNuK2uEzWvI",
+        "thumbnail": "https://i.ytimg.com/vi/BNuK2uEzWvI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUShPMA8=&rs=AOn4CLBqcuUgFuaHHVGrOIPIBCRAN0OnBQ",
+        "durationSeconds": 120,
+        "publishedAt": "2026-11-14T18:00:31.000+08:00",
+        "fetchedAt": "2026-12-15T16:30:37.491+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.52
+        "genreConfidence": 0.72
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "vVzqUKH6Z4c",
-        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
-        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
-        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
-        "durationSeconds": 224,
-        "publishedAt": "2026-11-02T12:00:23.000+08:00",
-        "fetchedAt": "2026-12-15T16:25:42.888+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.69
+        "videoId": "hF1IEK3jAP8",
+        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
+        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
+        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
+        "durationSeconds": 205,
+        "publishedAt": "2026-11-30T18:00:01.000+08:00",
+        "fetchedAt": "2026-12-15T16:30:42.975+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.66
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "mUolQg4asFg",
-        "title": "戀愛兵法「我算盡每一步，卻算不出該怎麼愛你」Official Lyrics Video【高音質 動態歌詞 Lyrics】",
-        "url": "https://www.youtube.com/watch?v=mUolQg4asFg",
-        "thumbnail": "https://i.ytimg.com/vi/mUolQg4asFg/maxresdefault.jpg",
-        "durationSeconds": 211,
-        "publishedAt": "2026-08-08T16:29:07.000+08:00",
-        "fetchedAt": "2026-12-15T16:25:45.542+08:00",
+        "videoId": "S2x9sVDBfcA",
+        "title": "失去你之後，連呼吸都會痛｜《降落在沒有你的星球》｜傷心情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=S2x9sVDBfcA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/S2x9sVDBfcA/maxresdefault.webp",
+        "durationSeconds": 207,
+        "publishedAt": "2026-10-09T10:03:59.000+08:00",
+        "fetchedAt": "2026-12-15T16:30:45.070+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.59
+        "genreConfidence": 1
       }
     },
     {
@@ -589,30 +589,30 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "Rtee2LVn6PY",
-        "title": "婚禮上他誓詞全忘光😳《幸福的發燙》💓今天我做你的新娘💍溫度爆表100°C｜男女對唱婚禮進場歌【AI MV】／求婚歌｜⭐️jarjar⭐️珈珈",
-        "url": "https://www.youtube.com/watch?v=Rtee2LVn6PY",
-        "thumbnail": "https://i.ytimg.com/vi/Rtee2LVn6PY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGGUgSShSMA8=&rs=AOn4CLDFVIfuWMSZUSTyCTLKDauHtkOZCQ",
-        "durationSeconds": 211,
-        "publishedAt": "2026-12-04T11:36:33.000+08:00",
-        "fetchedAt": "2026-12-15T16:25:51.682+08:00",
+        "videoId": "ZeSIXjC16J8",
+        "title": "🏹《一箭咻進你心房》💓微醺甜蜜情歌｜咻～小鹿亂撞撞撞撞｜⭐Jarjar⭐珈珈 AI原創MV",
+        "url": "https://www.youtube.com/watch?v=ZeSIXjC16J8",
+        "thumbnail": "https://i.ytimg.com/vi/ZeSIXjC16J8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRShIMA8=&rs=AOn4CLCexDpS2Hwf8boZsf-rd3Pbuc9Vcw",
+        "durationSeconds": 260,
+        "publishedAt": "2026-12-05T08:48:50.000+08:00",
+        "fetchedAt": "2026-12-15T16:30:51.907+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.75
+        "genreConfidence": 0.79
       }
     },
     {
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
       "channelTitle": "夜霓裳",
       "latestVideo": {
-        "videoId": "IMp2O6gK0zQ",
-        "title": "【中華古風R&B - 淬火 MV】這劍身有我的餘溫與妖氣，哪怕下一站不見，我也要以另一種方式護你。🌙夜霓裳｜古風R&B原創 【Official Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=IMp2O6gK0zQ",
-        "thumbnail": "https://i.ytimg.com/vi/IMp2O6gK0zQ/maxresdefault.jpg",
-        "durationSeconds": 240,
-        "publishedAt": "2026-12-14T09:15:02.000+08:00",
-        "fetchedAt": "2026-12-14T09:16:22.586+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.85
+        "videoId": "kyqYARWfJXU",
+        "title": "【🌙夜霓裳 R&B - 幻由心生】笑你對一堵冷牆掏心掏肺，轉身卻羨慕你敢為一場幻夢沉淪｜中華風 R&B原創 【Official Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=kyqYARWfJXU",
+        "thumbnail": "https://i.ytimg.com/vi/kyqYARWfJXU/maxresdefault.jpg",
+        "durationSeconds": 248,
+        "publishedAt": "2026-12-15T16:30:19.000+08:00",
+        "fetchedAt": "2026-12-15T16:30:52.384+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.87
       }
     }
   ]
