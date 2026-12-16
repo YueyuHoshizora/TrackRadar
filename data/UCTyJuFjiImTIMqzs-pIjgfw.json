@@ -1,7 +1,7 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-16T11:15:50.681+08:00",
+  "lastUpdated": "2026-12-16T15:45:45.328+08:00",
   "latestVideo": {
     "videoId": "KFNs1cckIWs",
     "title": "台語大帝國｜俊豪《目屎流袂轉彼當時》｜沙啞男聲・經典悲情台語情歌｜贏了面子，卻輸了一世情意｜筠芙得利【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "xubIb5gwv0A",
+      "title": "台語大帝國｜李多娜《心動警報》｜韓系台語流行舞曲，甜蜜心動情歌｜嘴上說不愛，心跳卻出賣了自己！｜筠芙得利【Official MV】",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.96
+    },
     {
       "videoId": "KFNs1cckIWs",
       "title": "台語大帝國｜《目屎流袂轉彼當時》俊豪｜沙啞男聲・經典悲情台語情歌｜贏了面子，卻輸了一世情意｜筠芙得利【Official MV】",
