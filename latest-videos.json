@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:26:09.793+08:00",
+  "updatedAt": "2026-12-16T22:31:09.674+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K8VvgmjHbnw",
-        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
-        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
-        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
-        "durationSeconds": 237,
-        "publishedAt": "2026-12-14T20:00:03.000+08:00",
-        "fetchedAt": "2026-12-16T17:45:42.534+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.31
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADI8GIgVAXABZrtqeBVziQeD1Acg",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-16T22:30:43.513+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.61
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-16T14:45:41.544+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.67
+        "videoId": "iubk19XBpHI",
+        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
+        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
+        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
+        "durationSeconds": 141,
+        "publishedAt": "2026-11-15T18:30:37.000+08:00",
+        "fetchedAt": "2026-12-16T22:30:47.526+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.6
       }
     },
     {
