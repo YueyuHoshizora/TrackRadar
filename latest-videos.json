@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:05:52.866+08:00",
+  "updatedAt": "2026-12-17T03:10:55.959+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-15T19:30:47.771+08:00",
+        "videoId": "mAgOr9jWAH4",
+        "title": "【完整版】愛到了盡頭(玥小岑Yueh-tsen)｜我們都明白再走下去也不會快樂【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=mAgOr9jWAH4",
+        "thumbnail": "https://i.ytimg.com/vi/mAgOr9jWAH4/maxresdefault.jpg?v=6b1e8dcf",
+        "durationSeconds": 278,
+        "publishedAt": "2026-12-14T20:00:08.000+08:00",
+        "fetchedAt": "2026-12-17T03:10:49.773+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.83
+        "genreConfidence": 0.94
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "tyGHcaGfx1Y",
-        "title": "충심이의 이야기",
-        "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-14T11:37:57.000+08:00",
-        "fetchedAt": "2026-12-16T17:46:02.483+08:00",
+        "videoId": "sFaqLyBBj3c",
+        "title": "另外半張票",
+        "url": "https://www.youtube.com/watch?v=sFaqLyBBj3c",
+        "thumbnail": "https://i.ytimg.com/vi/sFaqLyBBj3c/maxresdefault.jpg",
+        "durationSeconds": 160,
+        "publishedAt": "2026-12-11T20:00:38.000+08:00",
+        "fetchedAt": "2026-12-17T03:10:52.450+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.66
+        "genreConfidence": 0.51
       }
     },
     {
