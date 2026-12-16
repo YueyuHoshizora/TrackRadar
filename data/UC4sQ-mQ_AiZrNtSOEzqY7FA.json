@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-17T01:35:42.315+08:00",
+  "lastUpdated": "2026-12-17T01:40:43.298+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
+      "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
     {
       "videoId": "lwVQubz2pK4",
-      "title": "《好久不見以後》華語重逢情歌｜不追問過去，重新認識現在｜Yu Stellar｜星語",
+      "title": "再見到你，我不急著問還愛不愛｜《好久不見以後》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.95
     },
@@ -64,7 +64,7 @@
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -76,7 +76,7 @@
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "只剩自己吃飯，也值得好好煮一餐｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
@@ -94,7 +94,7 @@
     },
     {
       "videoId": "w4p1ftk8t9Q",
-      "title": "三生世世｜三世輪迴系華語女聲敘事情歌｜Yu Stellar｜星語",
+      "title": "三生世世｜愛不是等你回來，是終於好好遇見你｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.88
     },
@@ -124,13 +124,13 @@
     },
     {
       "videoId": "35N-0MysZIc",
-      "title": "不必重演｜真正的釋懷，是重逢後不必重新開始｜Yu Stellar｜星語",
+      "title": "不必重演｜他們承認愛過，卻沒有要求故事續篇｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜舊票根還在書裡，她卻不再等待入夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
@@ -154,13 +154,13 @@
     },
     {
       "videoId": "rEz--cFOPPM",
-      "title": "房間向南｜房間向南以後，我學會讓日子自己發亮｜Yu Stellar｜星語",
+      "title": "房間向南｜她把舊照片收進相簿，不再藏回箱底｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
     {
       "videoId": "FIMHSXAFcJc",
-      "title": "門口的風｜以為早已忘記，聽見你的聲音仍停住｜Yu Stellar｜星語",
+      "title": "門口的風｜久別重逢系華語女聲抒情歌｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.4
     },
@@ -190,7 +190,7 @@
     },
     {
       "videoId": "pKpM39ii-Vk",
-      "title": "把名字還我｜你把名字還我，我把背影還給時間｜Yu Stellar｜星語",
+      "title": "把名字還我｜七年後，她終於把那句保重說完｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.75
     },
