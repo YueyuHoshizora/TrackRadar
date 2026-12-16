@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-16T08:10:38.887+08:00",
+  "lastUpdated": "2026-12-16T08:15:39.884+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
+      "title": "重逢後獨自回家，白杯又長了新葉｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -64,7 +64,7 @@
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+      "title": "提案通過後，我沒先把消息傳給你｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -82,13 +82,13 @@
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
+      "title": "差點丟掉的那只杯子，後來種了薄荷｜《缺角白杯》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "送你上車後，我照常去上那堂課｜《你先鬆的手》｜Yu Stellar｜星語",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
@@ -100,13 +100,13 @@
     },
     {
       "videoId": "-zET8uMw7IA",
-      "title": "你帶來外地聘書，我卻決定留下｜《週六留白》｜Yu Stellar｜星語",
+      "title": "不是不夠愛，是不想再弄丟自己｜《週六留白》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.76
     },
     {
       "videoId": "r7yY4MBDUJk",
-      "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
+      "title": "各自的光｜兩張不同方向的車票，照見同一段路｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.84
     },
