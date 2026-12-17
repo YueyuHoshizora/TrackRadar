@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-17T14:50:40.556+08:00",
+  "lastUpdated": "2026-12-17T16:45:42.026+08:00",
   "latestVideo": {
     "videoId": "tyGHcaGfx1Y",
     "title": "충심이의 이야기",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.65
   },
   "allVideoIds": [
+    {
+      "videoId": "KVc5hFD41TY",
+      "title": "This Is How He Shows He’s Mad 🐑 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.87
+    },
     {
       "videoId": "brULLc_zjaY",
       "title": "誰吹的口哨？🐶🦜 #Shorts",
