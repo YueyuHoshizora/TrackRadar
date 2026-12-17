@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:00:53.929+08:00",
+  "updatedAt": "2026-12-17T08:05:56.341+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "tyGHcaGfx1Y",
-        "title": "충심이의 이야기",
-        "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-        "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
-        "durationSeconds": 180,
-        "publishedAt": "2026-12-14T11:37:57.000+08:00",
-        "fetchedAt": "2026-12-17T06:15:52.230+08:00",
+        "videoId": "sFaqLyBBj3c",
+        "title": "另外半張票",
+        "url": "https://www.youtube.com/watch?v=sFaqLyBBj3c",
+        "thumbnail": "https://i.ytimg.com/vi/sFaqLyBBj3c/maxresdefault.jpg",
+        "durationSeconds": 160,
+        "publishedAt": "2026-12-11T20:00:38.000+08:00",
+        "fetchedAt": "2026-12-17T08:05:51.792+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.71
+        "genreConfidence": 0.51
       }
     },
     {
