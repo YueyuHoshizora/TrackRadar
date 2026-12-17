@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-17T19:35:38.569+08:00",
+  "lastUpdated": "2026-12-17T21:10:40.269+08:00",
   "latestVideo": {
     "videoId": "Yx-9fyUBWDo",
     "title": "《未曾抵達的我們》番外｜明知無緣，卻偏向情深處行《思如流火》｜雙女主分鏡 Lyric Video・霧月詞",
@@ -14,6 +14,18 @@
     "genreConfidence": 0.55
   },
   "allVideoIds": [
+    {
+      "videoId": "kmjeXFa8QH8",
+      "title": "寄不出去的信，放在這裡就好｜十二月深夜樹洞・失眠／夜讀／獨處純音樂｜霧月",
+      "genre": "純音樂/器樂 Instrumental",
+      "genreConfidence": 1
+    },
+    {
+      "videoId": "PfuJHlwEHEA",
+      "title": "寄不出去的信，放在這裡就好｜十二月深夜樹洞・失眠／夜讀／獨處純音樂｜霧月",
+      "genre": "純音樂/器樂 Instrumental",
+      "genreConfidence": 1
+    },
     {
       "videoId": "wk87ldwhtHY",
       "title": "「只是朋友、好朋友，還是……？」她終於問出口了｜《思如流火》 #百合",
@@ -37,12 +49,6 @@
       "title": "「別愛上我，因為那走不到妳想要的地方」｜《未曾抵達的我們》番外｜霧月詞【Lyric Video】",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.71
-    },
-    {
-      "videoId": "66Oj2-vyB7k",
-      "title": "寄不出去的信，放在這裡就好｜十二月深夜樹洞・失眠／夜讀／獨處純音樂｜霧月",
-      "genre": "純音樂/器樂 Instrumental",
-      "genreConfidence": 1
     },
     {
       "videoId": "Yx-9fyUBWDo",
