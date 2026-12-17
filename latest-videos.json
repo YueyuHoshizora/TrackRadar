@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:20:43.803+08:00",
+  "updatedAt": "2026-12-18T03:25:44.151+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "An Nei",
+      "channelTitle": "安餒An_Nei",
       "latestVideo": {
         "videoId": "NBjT4JWvdkU",
         "title": "【華語搖滾 - 半生少年】一轉眼，青春已經走遠 🎧 安餒 An_Nei",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-18T03:15:31.859+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.69
+        "videoId": "iubk19XBpHI",
+        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
+        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
+        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
+        "durationSeconds": 141,
+        "publishedAt": "2026-11-15T18:30:37.000+08:00",
+        "fetchedAt": "2026-12-18T03:25:30.795+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.66
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-18T03:15:32.451+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.54
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-18T03:25:31.948+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.89
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-18T03:15:41.085+08:00",
+        "videoId": "mAgOr9jWAH4",
+        "title": "【完整版】愛到了盡頭(玥小岑Yueh-tsen)｜我們都明白再走下去也不會快樂【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=mAgOr9jWAH4",
+        "thumbnail": "https://i.ytimg.com/vi/mAgOr9jWAH4/maxresdefault.jpg?v=6b1e8dcf",
+        "durationSeconds": 278,
+        "publishedAt": "2026-12-14T20:00:08.000+08:00",
+        "fetchedAt": "2026-12-18T03:25:38.301+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.82
+        "genreConfidence": 0.93
       }
     },
     {
