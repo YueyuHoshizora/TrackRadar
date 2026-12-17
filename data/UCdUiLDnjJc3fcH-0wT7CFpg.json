@@ -1,19 +1,25 @@
 {
   "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
   "channelTitle": "COYA可夜",
-  "lastUpdated": "2026-12-17T09:15:38.370+08:00",
+  "lastUpdated": "2026-12-17T09:30:40.538+08:00",
   "latestVideo": {
-    "videoId": "HXiIOom88D4",
-    "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
-    "url": "https://www.youtube.com/watch?v=HXiIOom88D4",
-    "thumbnail": "https://i.ytimg.com/vi/HXiIOom88D4/maxresdefault.jpg",
-    "durationSeconds": 222,
-    "publishedAt": "2026-12-13T09:45:24.000+08:00",
-    "fetchedAt": "2026-12-13T09:45:44.752+08:00",
+    "videoId": "z1prI6VDcLk",
+    "title": "昔日以血肉問蒼天，如今朱筆判人間 ⚖️ | 《東嶽大帝》 | 可夜 | 新國風・冥府儀典交響 | 黃飛虎封神・統御陰陽 | 神鬼誌系列 | Official MV",
+    "url": "https://www.youtube.com/watch?v=z1prI6VDcLk",
+    "thumbnail": "https://i.ytimg.com/vi_webp/z1prI6VDcLk/maxresdefault.webp",
+    "durationSeconds": 240,
+    "publishedAt": "2026-12-17T09:30:31.000+08:00",
+    "fetchedAt": "2026-12-17T09:30:38.488+08:00",
     "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 0.99
+    "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "z1prI6VDcLk",
+      "title": "昔日以血肉問蒼天，如今朱筆判人間 ⚖️ | 《東嶽大帝》 | 可夜 | 新國風・冥府儀典交響 | 黃飛虎封神・統御陰陽 | 神鬼誌系列 | Official MV",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
+    },
     {
       "videoId": "HXiIOom88D4",
       "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
