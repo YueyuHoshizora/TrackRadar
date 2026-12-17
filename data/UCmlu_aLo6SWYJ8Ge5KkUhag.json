@@ -1,7 +1,7 @@
 {
   "channelId": "UCmlu_aLo6SWYJ8Ge5KkUhag",
   "channelTitle": "沐霧月",
-  "lastUpdated": "2026-12-14T19:01:06.031+08:00",
+  "lastUpdated": "2026-12-17T18:00:37.575+08:00",
   "latestVideo": {
     "videoId": "weRU3jcZ26U",
     "title": "【霧月詞】不再試圖叫醒裝睡的妳《時差的謊言》｜暗黑節奏 R&B｜沐霧月【Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "xwaCozB3PKY",
+      "title": "【霧月詞】如果妳的懷抱是終點，我願意失去自己《慢格的火光》｜微醺 Lo-Fi R&B｜沐霧月【Lyric Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "weRU3jcZ26U",
       "title": "【霧月詞】不再試圖叫醒裝睡的妳《時差的謊言》｜暗黑節奏 R&B｜沐霧月【Lyric Video】",
