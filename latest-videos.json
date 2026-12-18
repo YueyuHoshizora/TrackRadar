@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:35:41.812+08:00",
+  "updatedAt": "2026-12-18T20:40:42.063+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "mYSZrB4YBmc",
-        "title": "那晚如果有人先低頭，我們會不會還在一起《錯過的珍愛》｜男女對唱情歌",
-        "url": "https://www.youtube.com/watch?v=mYSZrB4YBmc",
-        "thumbnail": "https://i.ytimg.com/vi_webp/mYSZrB4YBmc/maxresdefault.webp",
-        "durationSeconds": 240,
-        "publishedAt": "2026-10-29T00:00:35.000+08:00",
-        "fetchedAt": "2026-12-18T17:35:30.768+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-18T20:40:30.319+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.33
       }
     },
     {
