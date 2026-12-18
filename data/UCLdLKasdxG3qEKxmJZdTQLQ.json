@@ -1,19 +1,25 @@
 {
   "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
   "channelTitle": "璃煙",
-  "lastUpdated": "2026-12-18T03:15:38.392+08:00",
+  "lastUpdated": "2026-12-18T17:25:36.099+08:00",
   "latestVideo": {
-    "videoId": "JhPvrbjy4A8",
-    "title": "《藏紅妝》46～50集合集｜願得一心人，就此不相離｜古裝百合短劇",
-    "url": "https://www.youtube.com/watch?v=JhPvrbjy4A8",
-    "thumbnail": "https://i.ytimg.com/vi/JhPvrbjy4A8/maxresdefault.jpg",
-    "durationSeconds": 847,
-    "publishedAt": "2026-12-17T21:04:14.000+08:00",
-    "fetchedAt": "2026-12-18T03:15:37.534+08:00",
+    "videoId": "j4PzcWLv_Z0",
+    "title": "【天女伏魔】一念慈悲化金剛，霓裳飛舞斬魔龍｜敦煌天女 × 絲路融合 × 磅礴梵音",
+    "url": "https://www.youtube.com/watch?v=j4PzcWLv_Z0",
+    "thumbnail": "https://i.ytimg.com/vi/j4PzcWLv_Z0/maxresdefault.jpg",
+    "durationSeconds": 248,
+    "publishedAt": "2026-12-13T12:00:18.000+08:00",
+    "fetchedAt": "2026-12-18T17:25:34.864+08:00",
     "genre": "古風/國風 Chinese Style",
-    "genreConfidence": 0.82
+    "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "Aru0gX0hjY4",
+      "title": "《完美情人：Thoth》EP04｜她給多少，我給三倍！",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.79
+    },
     {
       "videoId": "JhPvrbjy4A8",
       "title": "《藏紅妝》46～50集合集｜願得一心人，就此不相離｜古裝百合短劇",
