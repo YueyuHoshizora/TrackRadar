@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:25:40.622+08:00",
+  "updatedAt": "2026-12-18T17:30:41.876+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "iTTqfTi0gd0",
-        "title": "【如果我說了 MV】- Bre And Be 💎 一切是否會變得不一樣｜深情R&B與流行抒情融合，細膩聲線訴說未盡心事｜R&B Music / 告白邊緣的溫柔心緒",
-        "url": "https://www.youtube.com/watch?v=iTTqfTi0gd0",
-        "thumbnail": "https://i.ytimg.com/vi_webp/iTTqfTi0gd0/maxresdefault.webp",
-        "durationSeconds": 185,
-        "publishedAt": "2026-10-04T11:37:13.000+08:00",
-        "fetchedAt": "2026-12-18T17:25:30.976+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 0.96
+        "videoId": "mUolQg4asFg",
+        "title": "戀愛兵法「我算盡每一步，卻算不出該怎麼愛你」Official Lyrics Video【高音質 動態歌詞 Lyrics】",
+        "url": "https://www.youtube.com/watch?v=mUolQg4asFg",
+        "thumbnail": "https://i.ytimg.com/vi/mUolQg4asFg/maxresdefault.jpg",
+        "durationSeconds": 211,
+        "publishedAt": "2026-08-08T16:29:07.000+08:00",
+        "fetchedAt": "2026-12-18T17:30:31.046+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.57
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "j4PzcWLv_Z0",
-        "title": "【天女伏魔】一念慈悲化金剛，霓裳飛舞斬魔龍｜敦煌天女 × 絲路融合 × 磅礴梵音",
-        "url": "https://www.youtube.com/watch?v=j4PzcWLv_Z0",
-        "thumbnail": "https://i.ytimg.com/vi/j4PzcWLv_Z0/maxresdefault.jpg",
-        "durationSeconds": 248,
-        "publishedAt": "2026-12-13T12:00:18.000+08:00",
-        "fetchedAt": "2026-12-18T17:25:34.864+08:00",
+        "videoId": "d_GdfGREAlc",
+        "title": "藏紅妝｜第44集：各取所需",
+        "url": "https://www.youtube.com/watch?v=d_GdfGREAlc",
+        "thumbnail": "https://i.ytimg.com/vi/d_GdfGREAlc/maxresdefault.jpg",
+        "durationSeconds": 146,
+        "publishedAt": "2026-12-11T10:10:03.000+08:00",
+        "fetchedAt": "2026-12-18T17:30:34.818+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "genreConfidence": 0.69
       }
     },
     {
