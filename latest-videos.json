@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:35:43.908+08:00",
+  "updatedAt": "2026-12-18T17:40:41.524+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "etrxB0RbwMM",
-        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
-        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
-        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
-        "durationSeconds": 224,
-        "publishedAt": "2026-12-02T23:00:20.000+08:00",
-        "fetchedAt": "2026-12-18T17:35:31.786+08:00",
-        "genre": "民謠/Acoustic",
-        "genreConfidence": 0.86
+        "videoId": "9a7OEE22f5U",
+        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
+        "durationSeconds": 136,
+        "publishedAt": "2026-12-05T19:22:41.000+08:00",
+        "fetchedAt": "2026-12-18T17:40:30.947+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.67
       }
     },
     {
@@ -439,14 +439,14 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "pgFbUUy1ah4",
-        "title": "《藏紅妝》41–45集合集｜餘生伴相守，為妳卸紅妝｜古裝百合短劇",
-        "url": "https://www.youtube.com/watch?v=pgFbUUy1ah4",
-        "thumbnail": "https://i.ytimg.com/vi/pgFbUUy1ah4/maxresdefault.jpg",
-        "durationSeconds": 719,
-        "publishedAt": "2026-12-15T08:00:26.000+08:00",
-        "fetchedAt": "2026-12-18T17:35:37.563+08:00",
-        "genre": "古風/國風 Chinese Style",
+        "videoId": "Aru0gX0hjY4",
+        "title": "《完美情人：Thoth》EP04｜她給多少，我給三倍！",
+        "url": "https://www.youtube.com/watch?v=Aru0gX0hjY4",
+        "thumbnail": "https://i.ytimg.com/vi/Aru0gX0hjY4/maxresdefault.jpg",
+        "durationSeconds": 176,
+        "publishedAt": "2026-12-18T17:24:50.000+08:00",
+        "fetchedAt": "2026-12-18T17:40:34.932+08:00",
+        "genre": "其他/無法判斷 Other",
         "genreConfidence": 0.77
       }
     },
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN x 玥小岑Yueh-tsen)｜首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-18T17:35:40.669+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.64
+        "videoId": "wf7b3480RLs",
+        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
+        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
+        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
+        "durationSeconds": 84,
+        "publishedAt": "2026-12-15T19:29:38.000+08:00",
+        "fetchedAt": "2026-12-18T17:40:37.852+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.83
       }
     },
     {
