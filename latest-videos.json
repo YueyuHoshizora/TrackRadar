@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:45:42.839+08:00",
+  "updatedAt": "2026-12-18T13:50:44.420+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "HZMO27XCqhM",
-        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
-        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
-        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/hqdefault.jpg?sqp=-oaymwEgCNACELwBSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAlvQpCiCAsO2_ZX0fGhnZ6tlw2Og",
-        "durationSeconds": 295,
-        "publishedAt": "2026-12-04T20:56:37.000+08:00",
-        "fetchedAt": "2026-12-18T10:40:27.230+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.65
+        "videoId": "K8VvgmjHbnw",
+        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
+        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
+        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
+        "durationSeconds": 237,
+        "publishedAt": "2026-12-14T20:00:03.000+08:00",
+        "fetchedAt": "2026-12-18T13:50:27.182+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.34
       }
     },
     {
@@ -214,45 +214,45 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "yHmKXQ3yzs8",
-        "title": "《差一場相遇》｜我們明明相愛，卻始終差一步才能在一起…💔【2026華語流行情歌】",
-        "url": "https://www.youtube.com/watch?v=yHmKXQ3yzs8",
-        "thumbnail": "https://i.ytimg.com/vi/yHmKXQ3yzs8/maxresdefault.jpg",
-        "durationSeconds": 241,
-        "publishedAt": "2026-12-11T11:30:29.000+08:00",
-        "fetchedAt": "2026-12-18T13:45:29.009+08:00",
+        "videoId": "mqkDJkvERZs",
+        "title": "《愛錯了時間》｜有些人不是不愛了，只是沒能走到最後 💔｜原創華語流行情歌｜EIRYN",
+        "url": "https://www.youtube.com/watch?v=mqkDJkvERZs",
+        "thumbnail": "https://i.ytimg.com/vi/mqkDJkvERZs/maxresdefault.jpg",
+        "durationSeconds": 246,
+        "publishedAt": "2026-12-18T11:30:07.000+08:00",
+        "fetchedAt": "2026-12-18T13:50:29.142+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.88
+        "genreConfidence": 0.94
       }
     },
     {
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "29PschBcPDE",
-        "title": "《後來的我們》｜終究還是走散了…💔 一首唱給有遺憾的人聽的歌｜予安YUAN 原創歌曲",
-        "url": "https://www.youtube.com/watch?v=29PschBcPDE",
-        "thumbnail": "https://i.ytimg.com/vi/29PschBcPDE/maxresdefault.jpg",
-        "durationSeconds": 256,
-        "publishedAt": "2026-12-01T11:00:29.000+08:00",
-        "fetchedAt": "2026-12-18T13:45:29.617+08:00",
+        "videoId": "X7LL5BpnxRU",
+        "title": "《從早到晚》｜辦公室戀情最甜抒情歌，3D黏土MV看到心動｜從早到晚眼裡都是你的模樣｜予安YUAN",
+        "url": "https://www.youtube.com/watch?v=X7LL5BpnxRU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/X7LL5BpnxRU/maxresdefault.webp",
+        "durationSeconds": 209,
+        "publishedAt": "2026-12-18T11:00:31.000+08:00",
+        "fetchedAt": "2026-12-18T13:50:29.722+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "genreConfidence": 0.99
       }
     },
     {
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "iubk19XBpHI",
-        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
-        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
-        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
-        "durationSeconds": 141,
-        "publishedAt": "2026-11-15T18:30:37.000+08:00",
-        "fetchedAt": "2026-12-18T10:40:29.868+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.58
+        "videoId": "hF1IEK3jAP8",
+        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
+        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
+        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
+        "durationSeconds": 205,
+        "publishedAt": "2026-11-30T18:00:01.000+08:00",
+        "fetchedAt": "2026-12-18T13:50:30.161+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.6
       }
     },
     {
@@ -589,15 +589,15 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "ZeSIXjC16J8",
-        "title": "🏹《一箭咻進你心房》💓微醺甜蜜情歌｜咻～小鹿亂撞撞撞撞｜⭐Jarjar⭐珈珈 AI原創MV",
-        "url": "https://www.youtube.com/watch?v=ZeSIXjC16J8",
-        "thumbnail": "https://i.ytimg.com/vi/ZeSIXjC16J8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRShIMA8=&rs=AOn4CLCexDpS2Hwf8boZsf-rd3Pbuc9Vcw",
-        "durationSeconds": 260,
-        "publishedAt": "2026-12-05T08:48:50.000+08:00",
-        "fetchedAt": "2026-12-18T10:35:38.504+08:00",
+        "videoId": "ANPFkKzmqiE",
+        "title": "❤️《聽老婆的話》不是怕她，是怕把日子吵散｜老公必聽甜蜜情歌 MV🎵藏歌名的歌",
+        "url": "https://www.youtube.com/watch?v=ANPFkKzmqiE",
+        "thumbnail": "https://i.ytimg.com/vi/ANPFkKzmqiE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGHIgSSgjMA8=&rs=AOn4CLBMp8FGMMA1vL7Fw3FIt4oxl6IGEg",
+        "durationSeconds": 280,
+        "publishedAt": "2026-12-18T12:36:28.000+08:00",
+        "fetchedAt": "2026-12-18T13:50:40.711+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.78
+        "genreConfidence": 0.8
       }
     },
     {
