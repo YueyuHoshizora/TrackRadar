@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:25:38.449+08:00",
+  "updatedAt": "2026-12-18T10:30:42.884+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-18T09:50:29.228+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.62
+        "videoId": "vVzqUKH6Z4c",
+        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
+        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
+        "durationSeconds": 224,
+        "publishedAt": "2026-11-02T12:00:23.000+08:00",
+        "fetchedAt": "2026-12-18T10:30:29.551+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.68
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-18T09:50:30.137+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.61
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-18T10:30:30.625+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.89
       }
     },
     {
@@ -589,14 +589,14 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "ZeSIXjC16J8",
-        "title": "🏹《一箭咻進你心房》💓微醺甜蜜情歌｜咻～小鹿亂撞撞撞撞｜⭐Jarjar⭐珈珈 AI原創MV",
-        "url": "https://www.youtube.com/watch?v=ZeSIXjC16J8",
-        "thumbnail": "https://i.ytimg.com/vi/ZeSIXjC16J8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgRShIMA8=&rs=AOn4CLCexDpS2Hwf8boZsf-rd3Pbuc9Vcw",
-        "durationSeconds": 260,
-        "publishedAt": "2026-12-05T08:48:50.000+08:00",
-        "fetchedAt": "2026-12-18T10:05:37.715+08:00",
-        "genre": "抒情/情歌 Ballad",
+        "videoId": "7bn3tonJwNQ",
+        "title": "你是不是也常說「先不要」？Mr.先不要🤫大人物不能說是誰｜努力Say Yes💪你可以｜把勇氣給裹足不前的你",
+        "url": "https://www.youtube.com/watch?v=7bn3tonJwNQ",
+        "thumbnail": "https://i.ytimg.com/vi/7bn3tonJwNQ/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEQgVyhlMA8=&rs=AOn4CLAvt7bZroHqFmZ9ZZBdyFilzdsyvQ",
+        "durationSeconds": 272,
+        "publishedAt": "2026-12-03T22:11:16.000+08:00",
+        "fetchedAt": "2026-12-18T10:30:39.071+08:00",
+        "genre": "其他/無法判斷 Other",
         "genreConfidence": 0.79
       }
     },
