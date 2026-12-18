@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:15:41.236+08:00",
+  "updatedAt": "2026-12-18T21:20:41.414+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-18T20:50:38.270+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.82
+        "videoId": "96dHWJFaXWk",
+        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA)",
+        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
+        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
+        "durationSeconds": 118,
+        "publishedAt": "2026-12-12T19:00:03.000+08:00",
+        "fetchedAt": "2026-12-18T21:20:37.874+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.27
       }
     },
     {
