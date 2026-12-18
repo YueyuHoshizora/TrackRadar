@@ -1,19 +1,49 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-18T09:50:39.130+08:00",
+  "lastUpdated": "2026-12-18T10:00:39.162+08:00",
   "latestVideo": {
-    "videoId": "tyGHcaGfx1Y",
-    "title": "충심이의 이야기",
-    "url": "https://www.youtube.com/watch?v=tyGHcaGfx1Y",
-    "thumbnail": "https://i.ytimg.com/vi_webp/tyGHcaGfx1Y/maxresdefault.webp",
+    "videoId": "2TGLZhTDzUI",
+    "title": "傷はそのまま",
+    "url": "https://www.youtube.com/watch?v=2TGLZhTDzUI",
+    "thumbnail": "https://i.ytimg.com/vi/2TGLZhTDzUI/maxresdefault.jpg",
     "durationSeconds": 180,
-    "publishedAt": "2026-12-14T11:37:57.000+08:00",
-    "fetchedAt": "2026-12-18T09:50:38.431+08:00",
+    "publishedAt": "2026-12-18T09:55:35.000+08:00",
+    "fetchedAt": "2026-12-18T10:00:37.494+08:00",
     "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.68
+    "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "2TGLZhTDzUI",
+      "title": "傷はそのまま",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
+    },
+    {
+      "videoId": "3eEgd7F6b08",
+      "title": "紙の灯台",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.53
+    },
+    {
+      "videoId": "4qPP8CMernM",
+      "title": "赤で止まれない",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.48
+    },
+    {
+      "videoId": "oXl4cog7Ggg",
+      "title": "半分、鳴らせ",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
+    },
+    {
+      "videoId": "r-j6-svpAn8",
+      "title": "まわれ、コイン",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.63
+    },
     {
       "videoId": "KVc5hFD41TY",
       "title": "This Is How He Shows He’s Mad 🐑 #Shorts",
