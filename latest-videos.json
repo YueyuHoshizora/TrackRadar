@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:35:42.616+08:00",
+  "updatedAt": "2026-12-18T21:40:42.543+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K8VvgmjHbnw",
-        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
-        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
-        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
-        "durationSeconds": 237,
-        "publishedAt": "2026-12-14T20:00:03.000+08:00",
-        "fetchedAt": "2026-12-18T13:50:27.182+08:00",
+        "videoId": "K7DOcC1QEsU",
+        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
+        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
+        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CLDvlNkGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLDdBnUB2brApj1zf1P39_kzFleUZg",
+        "durationSeconds": 239,
+        "publishedAt": "2026-11-24T01:10:47.000+08:00",
+        "fetchedAt": "2026-12-18T21:40:28.156+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.34
+        "genreConfidence": 0.43
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "iTTqfTi0gd0",
-        "title": "【如果我說了 MV】- Bre And Be 💎 一切是否會變得不一樣｜深情R&B與流行抒情融合，細膩聲線訴說未盡心事｜R&B Music / 告白邊緣的溫柔心緒",
-        "url": "https://www.youtube.com/watch?v=iTTqfTi0gd0",
-        "thumbnail": "https://i.ytimg.com/vi_webp/iTTqfTi0gd0/maxresdefault.webp",
-        "durationSeconds": 185,
-        "publishedAt": "2026-10-04T11:37:13.000+08:00",
-        "fetchedAt": "2026-12-18T21:35:31.849+08:00",
+        "videoId": "7CfeXr4BR90",
+        "title": "《失重愛情》｜如果墜落，也希望是你接住我｜R&B情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=7CfeXr4BR90",
+        "thumbnail": "https://i.ytimg.com/vi_webp/7CfeXr4BR90/maxresdefault.webp",
+        "durationSeconds": 212,
+        "publishedAt": "2026-10-05T20:37:49.000+08:00",
+        "fetchedAt": "2026-12-18T21:40:31.741+08:00",
         "genre": "R&B/Soul",
-        "genreConfidence": 0.95
+        "genreConfidence": 0.99
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "1U6CfgM8OD0",
-        "title": "【完整版】粉紅色的我（言YAN x 玥小岑Yueh-tsen)｜我的故事由我親手上色【Official Original Music】",
-        "url": "https://www.youtube.com/watch?v=1U6CfgM8OD0",
-        "thumbnail": "https://i.ytimg.com/vi_webp/1U6CfgM8OD0/maxresdefault.webp?v=6b10c964",
-        "durationSeconds": 179,
-        "publishedAt": "2026-12-03T19:30:10.000+08:00",
-        "fetchedAt": "2026-12-18T21:35:39.160+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.39
+        "videoId": "mAgOr9jWAH4",
+        "title": "【完整版】愛到了盡頭(玥小岑Yueh-tsen)｜我們都明白再走下去也不會快樂【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=mAgOr9jWAH4",
+        "thumbnail": "https://i.ytimg.com/vi/mAgOr9jWAH4/maxresdefault.jpg?v=6b1e8dcf",
+        "durationSeconds": 278,
+        "publishedAt": "2026-12-14T20:00:08.000+08:00",
+        "fetchedAt": "2026-12-18T21:40:38.457+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.94
       }
     },
     {
