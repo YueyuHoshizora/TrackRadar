@@ -1,7 +1,7 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-15T11:00:44.068+08:00",
+  "lastUpdated": "2026-12-18T11:05:31.231+08:00",
   "latestVideo": {
     "videoId": "EKzuN-R9U2Q",
     "title": "《愛到最後才懂》｜越是深愛越無法放手…一首唱出愛情遺憾的華語情歌 ❤️｜予安YUAN",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "X7LL5BpnxRU",
+      "title": "《從早到晚》｜辦公室戀情最甜抒情歌，3D黏土MV看到心動｜從早到晚眼裡都是你的模樣｜予安YUAN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.98
+    },
     {
       "videoId": "EKzuN-R9U2Q",
       "title": "《愛到最後才懂》｜越是深愛越無法放手…一首唱出愛情遺憾的華語情歌 ❤️｜予安YUAN",
