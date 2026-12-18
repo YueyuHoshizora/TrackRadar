@@ -1,7 +1,7 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-15T11:30:44.311+08:00",
+  "lastUpdated": "2026-12-18T11:30:30.610+08:00",
   "latestVideo": {
     "videoId": "i10MRsl1tgc",
     "title": "《還是會想你》｜明明已經分開了，為什麼心裡還是放不下？🥀｜2026 華語流行情歌・催淚女聲｜EIRYN",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.96
   },
   "allVideoIds": [
+    {
+      "videoId": "mqkDJkvERZs",
+      "title": "《愛錯了時間》｜有些人不是不愛了，只是沒能走到最後 💔｜原創華語流行情歌｜EIRYN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.94
+    },
     {
       "videoId": "i10MRsl1tgc",
       "title": "《還是會想你》｜明明已經分開了，為什麼心裡還是放不下？🥀｜2026 華語流行情歌・催淚女聲｜EIRYN",
