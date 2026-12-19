@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:45:39.012+08:00",
+  "updatedAt": "2026-12-19T10:50:39.167+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "RpGWs1m3dTI",
-        "title": "走散之後 學會將未兌現的諾言化作祝福💜｜原創廣東抒情歌《記得你曾並肩》MV🎧｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
-        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-12-17T07:15:13.000+08:00",
-        "fetchedAt": "2026-12-17T07:15:48.917+08:00",
+        "videoId": "TjBrgFMBwAo",
+        "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=TjBrgFMBwAo",
+        "thumbnail": "https://i.ytimg.com/vi/TjBrgFMBwAo/maxresdefault.jpg",
+        "durationSeconds": 299,
+        "publishedAt": "2026-12-03T07:23:25.000+08:00",
+        "fetchedAt": "2026-12-19T10:50:36.568+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.65
       }
     },
     {
