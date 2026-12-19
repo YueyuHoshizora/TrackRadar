@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:00:44.159+08:00",
+  "updatedAt": "2026-12-19T18:05:43.434+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-19T12:50:30.529+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.6
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-19T18:05:31.508+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.87
       }
     },
     {
@@ -602,7 +602,7 @@
     },
     {
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
-      "channelTitle": "YeNiChang: The Moon’s Rebellion",
+      "channelTitle": "夜霓裳",
       "latestVideo": {
         "videoId": "DRdmu9dqIGI",
         "title": "【🌙夜霓裳 - 偷甜】本夜兔偷吃了供品，你們卻跪謝山神顯靈｜古風原創 【Official Lyric Video】",
