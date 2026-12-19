@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:25:44.667+08:00",
+  "updatedAt": "2026-12-20T01:30:42.991+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "iubk19XBpHI",
-        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
-        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
-        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
-        "durationSeconds": 141,
-        "publishedAt": "2026-11-15T18:30:37.000+08:00",
-        "fetchedAt": "2026-12-20T01:25:30.412+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.6
+        "videoId": "xdDm7Ix4NSQ",
+        "title": "再見前任，只想知道當年到底看上他哪裡《鬼遮眼》｜諷刺饒舌",
+        "url": "https://www.youtube.com/watch?v=xdDm7Ix4NSQ",
+        "thumbnail": "https://i.ytimg.com/vi_webp/xdDm7Ix4NSQ/maxresdefault.webp",
+        "durationSeconds": 235,
+        "publishedAt": "2026-09-28T10:00:26.000+08:00",
+        "fetchedAt": "2026-12-20T01:30:32.253+08:00",
+        "genre": "嘻哈/饒舌 Hip-Hop/Rap",
+        "genreConfidence": 1
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "NbzwFANeiFk",
-        "title": "縱使一切化作塵泥 執念依舊不肯遠飛🥀｜原創暗黑系廣東歌《紫瓣沉石》MV🎧｜Violet紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=NbzwFANeiFk",
-        "thumbnail": "https://i.ytimg.com/vi/NbzwFANeiFk/maxresdefault.jpg",
-        "durationSeconds": 257,
-        "publishedAt": "2026-11-27T08:20:19.000+08:00",
-        "fetchedAt": "2026-12-20T01:25:39.812+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.36
+        "videoId": "5lKHwTgRDZ0",
+        "title": "空音x紫羅蘭x橙雨《單身魔王的平安夜大掃除》👾 MV🎧｜聖誕原創廣東歌",
+        "url": "https://www.youtube.com/watch?v=5lKHwTgRDZ0",
+        "thumbnail": "https://i.ytimg.com/vi/5lKHwTgRDZ0/maxresdefault.jpg",
+        "durationSeconds": 230,
+        "publishedAt": "2026-12-13T08:07:32.000+08:00",
+        "fetchedAt": "2026-12-20T01:30:40.190+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.52
       }
     },
     {
