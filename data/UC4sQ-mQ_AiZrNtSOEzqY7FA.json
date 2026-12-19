@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-19T23:30:27.185+08:00",
+  "lastUpdated": "2026-12-19T23:35:26.957+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
+      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -40,7 +40,7 @@
     },
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
+      "title": "展覽名單上，出現了離開多年的你｜《名單上的秋天》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -52,25 +52,25 @@
     },
     {
       "videoId": "gnhqJldHz3g",
-      "title": "冬至那晚，我把放包的椅子讓給新朋友｜《多添一副碗筷》｜Yu Stellar｜星語",
+      "title": "《多添一副碗筷》溫暖華語歌曲｜朋友的陪伴，不是誰的替代｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "《朝東的房間》華語民謠流行｜一個人搬家，開始自己的生活｜Yu Stellar｜星語",
+      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
+      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "不再等誰說晚安，今晚先照顧自己｜《末班以前》｜Yu Stellar｜星語",
+      "title": "加班後的公車上，我把通知按成靜音｜《末班以前》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
