@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:35:41.550+08:00",
+  "updatedAt": "2026-12-19T16:40:40.062+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "338djo367Vg",
-        "title": "你還在我身旁，卻一直等著她，原來...不被愛的才是第三者 《我們。你們》｜華語輕搖滾",
-        "url": "https://www.youtube.com/watch?v=338djo367Vg",
-        "thumbnail": "https://i.ytimg.com/vi_webp/338djo367Vg/maxresdefault.webp",
-        "durationSeconds": 193,
-        "publishedAt": "2026-09-16T18:30:25.000+08:00",
-        "fetchedAt": "2026-12-19T16:35:29.828+08:00",
-        "genre": "搖滾 Rock",
-        "genreConfidence": 0.84
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-19T16:40:29.470+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.29
       }
     },
     {
