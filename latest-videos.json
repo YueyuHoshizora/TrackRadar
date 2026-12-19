@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:15:42.313+08:00",
+  "updatedAt": "2026-12-20T04:20:43.967+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K8VvgmjHbnw",
-        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
-        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
-        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
-        "durationSeconds": 237,
-        "publishedAt": "2026-12-14T20:00:03.000+08:00",
-        "fetchedAt": "2026-12-20T01:50:27.537+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.32
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/maxresdefault.jpg",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-20T04:20:28.291+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.64
       }
     },
     {
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "RpGWs1m3dTI",
-        "title": "伴娘席位始終給妳留一份💜送給成長裡走散的摯友｜《記得你曾並肩》 MV｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
-        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-12-17T07:15:13.000+08:00",
-        "fetchedAt": "2026-12-20T01:45:39.790+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.87
+        "videoId": "5lKHwTgRDZ0",
+        "title": "空音x紫羅蘭x橙雨《單身魔王的平安夜大掃除》👾 MV🎧｜聖誕原創廣東歌",
+        "url": "https://www.youtube.com/watch?v=5lKHwTgRDZ0",
+        "thumbnail": "https://i.ytimg.com/vi/5lKHwTgRDZ0/maxresdefault.jpg",
+        "durationSeconds": 230,
+        "publishedAt": "2026-12-13T08:07:32.000+08:00",
+        "fetchedAt": "2026-12-20T04:20:39.524+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.46
       }
     },
     {
