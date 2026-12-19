@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-20T04:45:27.232+08:00",
+  "lastUpdated": "2026-12-20T04:50:27.926+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,19 +16,19 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
+      "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
     {
       "videoId": "lwVQubz2pK4",
-      "title": "再見到你，我不急著問還愛不愛｜《好久不見以後》｜Yu Stellar｜星語",
+      "title": "多年後你來看我的展，我們沒有談復合｜《好久不見以後》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.95
     },
     {
       "videoId": "dpXmT7aHOeQ",
-      "title": "書店門鈴響了，我卻沒追那個背影｜《門鈴晚半拍》｜Yu Stellar｜星語",
+      "title": "《門鈴晚半拍》華語抒情歌｜想重逢，卻不再追趕｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.93
     },
@@ -40,7 +40,7 @@
     },
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
+      "title": "展覽名單上，出現了離開多年的你｜《名單上的秋天》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -58,13 +58,13 @@
     },
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "《朝東的房間》華語民謠流行｜一個人搬家，開始自己的生活｜Yu Stellar｜星語",
+      "title": "搬家那天，另一把鑰匙沒有交給誰｜《朝東的房間》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -76,7 +76,7 @@
     },
     {
       "videoId": "1QObP3Qqpwg",
-      "title": "認錯那把藍傘後，我回家煮了一鍋湯｜《一人份的薑》｜Yu Stellar｜星語",
+      "title": "《一人份的薑》華語抒情歌｜一個人生活，也要好好吃飯｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.44
     },
