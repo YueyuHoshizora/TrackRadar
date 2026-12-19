@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:30:38.016+08:00",
+  "updatedAt": "2026-12-19T12:35:39.199+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "7CfeXr4BR90",
-        "title": "《失重愛情》｜如果墜落，也希望是你接住我｜R&B情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
-        "url": "https://www.youtube.com/watch?v=7CfeXr4BR90",
-        "thumbnail": "https://i.ytimg.com/vi_webp/7CfeXr4BR90/maxresdefault.webp",
-        "durationSeconds": 212,
-        "publishedAt": "2026-10-05T20:37:49.000+08:00",
-        "fetchedAt": "2026-12-19T12:25:30.677+08:00",
-        "genre": "R&B/Soul",
-        "genreConfidence": 0.99
+        "videoId": "etrxB0RbwMM",
+        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
+        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
+        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-02T23:00:20.000+08:00",
+        "fetchedAt": "2026-12-19T12:35:30.467+08:00",
+        "genre": "民謠/Acoustic",
+        "genreConfidence": 0.88
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "7Q4u2dgCA0o",
-        "title": "粉紅色的我（言YAN x 玥小岑Yueh-tsen)｜首次合作",
-        "url": "https://www.youtube.com/watch?v=7Q4u2dgCA0o",
-        "thumbnail": "https://i.ytimg.com/vi/7Q4u2dgCA0o/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGHIgPig5MA8=&rs=AOn4CLAkGzWgscstCryVw3Xbh3Fy3W6wfQ",
-        "durationSeconds": 105,
-        "publishedAt": "2026-12-03T20:17:01.000+08:00",
-        "fetchedAt": "2026-12-19T12:25:36.919+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.59
+        "videoId": "uZTB4kHZ80g",
+        "title": "【完整版MV】專屬聖誕禮物(玥小岑Yueh-tsen feat. LUNARIA)｜這個聖誕我要你陪我倒數 【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=uZTB4kHZ80g",
+        "thumbnail": "https://i.ytimg.com/vi_webp/uZTB4kHZ80g/maxresdefault.webp?v=6b1ad07c",
+        "durationSeconds": 261,
+        "publishedAt": "2026-12-11T20:00:09.000+08:00",
+        "fetchedAt": "2026-12-19T12:35:35.720+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.49
       }
     },
     {
