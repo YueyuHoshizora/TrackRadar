@@ -1,7 +1,7 @@
 {
   "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
   "channelTitle": "安餒An_Nei",
-  "lastUpdated": "2026-12-18T19:35:25.606+08:00",
+  "lastUpdated": "2026-12-19T18:00:26.528+08:00",
   "latestVideo": {
     "videoId": "NBjT4JWvdkU",
     "title": "【華語搖滾 - 半生少年】一轉眼，青春已經走遠 🎧 安餒 An_Nei",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "Ef7am3V4RoI",
+      "title": "【中國風 - 月下故人】世間千萬人，再無人與我把酒論英雄 🎧 安餒 An_Nei",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 1
+    },
     {
       "videoId": "NBjT4JWvdkU",
       "title": "【華語搖滾 - 半生少年】一轉眼，青春已經走遠 🎧 安餒 An_Nei",
