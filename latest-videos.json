@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:35:42.618+08:00",
+  "updatedAt": "2026-12-20T04:40:43.287+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "vVzqUKH6Z4c",
-        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
-        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
-        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
-        "durationSeconds": 224,
-        "publishedAt": "2026-11-02T12:00:23.000+08:00",
-        "fetchedAt": "2026-12-20T04:35:30.055+08:00",
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-20T04:40:30.100+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.71
+        "genreConfidence": 0.27
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "uoEQnBQ5o8w",
-        "title": "Rynn《不值得》｜明明不值得，為什麼還捨不得？｜歇斯底里的心碎女聲",
-        "url": "https://www.youtube.com/watch?v=uoEQnBQ5o8w",
-        "thumbnail": "https://i.ytimg.com/vi/uoEQnBQ5o8w/maxresdefault.jpg",
-        "durationSeconds": 250,
-        "publishedAt": "2026-11-28T00:27:28.000+08:00",
-        "fetchedAt": "2026-12-20T04:35:31.374+08:00",
+        "videoId": "S2x9sVDBfcA",
+        "title": "失去你之後，連呼吸都會痛｜《降落在沒有你的星球》｜傷心情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=S2x9sVDBfcA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/S2x9sVDBfcA/maxresdefault.webp",
+        "durationSeconds": 207,
+        "publishedAt": "2026-10-09T10:03:59.000+08:00",
+        "fetchedAt": "2026-12-20T04:40:31.611+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.91
+        "genreConfidence": 1
       }
     },
     {
