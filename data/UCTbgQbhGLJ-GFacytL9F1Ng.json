@@ -1,7 +1,7 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-18T03:15:42.099+08:00",
+  "lastUpdated": "2026-12-19T10:40:37.973+08:00",
   "latestVideo": {
     "videoId": "BS9MT4Kk7nc",
     "title": "空音《概率為零》｜明知撞唔返你，我仲係行嗰條路｜粵語情歌 OFFICIAL MUSIC VIDEO",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.97
   },
   "allVideoIds": [
+    {
+      "videoId": "np6BjjrTLUQ",
+      "title": "空音 x 橙雨 x 紫羅蘭「原來你不再愛我」Official Music Video",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.56
+    },
     {
       "videoId": "BS9MT4Kk7nc",
       "title": "空音《概率為零》｜明知撞唔返你，我仲係行嗰條路｜粵語情歌 OFFICIAL MUSIC VIDEO",
