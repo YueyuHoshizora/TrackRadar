@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:30:43.447+08:00",
+  "updatedAt": "2026-12-20T04:35:42.618+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-20T04:25:30.449+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.67
+        "videoId": "vVzqUKH6Z4c",
+        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
+        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
+        "durationSeconds": 224,
+        "publishedAt": "2026-11-02T12:00:23.000+08:00",
+        "fetchedAt": "2026-12-20T04:35:30.055+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.71
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-20T04:25:31.164+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.59
+        "videoId": "uoEQnBQ5o8w",
+        "title": "Rynn《不值得》｜明明不值得，為什麼還捨不得？｜歇斯底里的心碎女聲",
+        "url": "https://www.youtube.com/watch?v=uoEQnBQ5o8w",
+        "thumbnail": "https://i.ytimg.com/vi/uoEQnBQ5o8w/maxresdefault.jpg",
+        "durationSeconds": 250,
+        "publishedAt": "2026-11-28T00:27:28.000+08:00",
+        "fetchedAt": "2026-12-20T04:35:31.374+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.91
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "96dHWJFaXWk",
-        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA)",
-        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
-        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
-        "durationSeconds": 118,
-        "publishedAt": "2026-12-12T19:00:03.000+08:00",
-        "fetchedAt": "2026-12-20T04:30:37.911+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.33
+        "videoId": "wf7b3480RLs",
+        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
+        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
+        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
+        "durationSeconds": 84,
+        "publishedAt": "2026-12-15T19:29:38.000+08:00",
+        "fetchedAt": "2026-12-20T04:35:37.418+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.82
       }
     },
     {
