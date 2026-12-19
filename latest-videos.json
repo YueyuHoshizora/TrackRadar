@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:35:43.719+08:00",
+  "updatedAt": "2026-12-19T19:40:42.097+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "Yx-9fyUBWDo",
-        "title": "《未曾抵達的我們》番外｜明知無緣，卻偏向情深處行《思如流火》｜雙女主分鏡 Lyric Video・霧月詞",
-        "url": "https://www.youtube.com/watch?v=Yx-9fyUBWDo",
-        "thumbnail": "https://i.ytimg.com/vi/Yx-9fyUBWDo/maxresdefault.jpg",
-        "durationSeconds": 262,
-        "publishedAt": "2026-12-14T12:00:06.000+08:00",
-        "fetchedAt": "2026-12-19T19:25:35.584+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.52
+        "videoId": "Nytv3Sef_xY",
+        "title": "「別愛上我，因為那走不到妳想要的地方」｜《未曾抵達的我們》番外｜霧月詞【Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=Nytv3Sef_xY",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Nytv3Sef_xY/maxresdefault.webp?v=6b20263f",
+        "durationSeconds": 274,
+        "publishedAt": "2026-12-15T12:00:08.000+08:00",
+        "fetchedAt": "2026-12-19T19:40:34.337+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.69
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "LYZzTo5F7jI",
-        "title": "怕被劃破才強裝糊塗🫧明知走到盡頭卻不敢說穿｜原創廣東歌《言下之意》MV🎧｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=LYZzTo5F7jI",
-        "thumbnail": "https://i.ytimg.com/vi/LYZzTo5F7jI/maxresdefault.jpg",
-        "durationSeconds": 259,
-        "publishedAt": "2026-12-09T11:02:56.000+08:00",
-        "fetchedAt": "2026-12-19T19:35:40.005+08:00",
+        "videoId": "RpGWs1m3dTI",
+        "title": "伴娘席位始終給妳留一份💜送給成長裡走散的摯友｜《記得你曾並肩》 MV｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
+        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
+        "durationSeconds": 223,
+        "publishedAt": "2026-12-17T07:15:13.000+08:00",
+        "fetchedAt": "2026-12-19T19:40:38.123+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.78
+        "genreConfidence": 0.88
       }
     },
     {
