@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:25:44.128+08:00",
+  "updatedAt": "2026-12-20T04:30:43.447+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "xBc_kazSYs0",
-        "title": "她給了一個吻，卻始終沒給這段感情名字｜《思如流火》雙女主百合 GL 音樂微短劇 4K｜霧月 Xiaoloulou",
-        "url": "https://www.youtube.com/watch?v=xBc_kazSYs0",
-        "thumbnail": "https://i.ytimg.com/vi/xBc_kazSYs0/hqdefault.jpg?sqp=-oaymwEcCNACELwBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBfGLPuVwHREHk_SO1G0RmNsNUerw",
-        "durationSeconds": 262,
-        "publishedAt": "2026-12-16T12:00:11.000+08:00",
-        "fetchedAt": "2026-12-20T04:25:35.330+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.46
+        "videoId": "BjjQlR_re0Q",
+        "title": "妳怎麼一見到她們就放手了？｜華語情歌 Playlist・30分鐘 GL 故事合輯｜雨停前，鬆開手 Vol.01｜霧月 Xiaoloulou",
+        "url": "https://www.youtube.com/watch?v=BjjQlR_re0Q",
+        "thumbnail": "https://i.ytimg.com/vi/BjjQlR_re0Q/maxresdefault.jpg",
+        "durationSeconds": 1785,
+        "publishedAt": "2026-12-19T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-20T04:30:34.127+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 1
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-20T01:50:38.022+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.84
+        "videoId": "96dHWJFaXWk",
+        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA)",
+        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
+        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
+        "durationSeconds": 118,
+        "publishedAt": "2026-12-12T19:00:03.000+08:00",
+        "fetchedAt": "2026-12-20T04:30:37.911+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.33
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "6Dxiu5I5hm4",
-        "title": "原創粵語歌《幸福細碎》MV🎧| 溫柔守候 難道也是種原罪 | Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=6Dxiu5I5hm4",
-        "thumbnail": "https://i.ytimg.com/vi/6Dxiu5I5hm4/maxresdefault.jpg",
-        "durationSeconds": 235,
-        "publishedAt": "2026-11-14T10:49:52.000+08:00",
-        "fetchedAt": "2026-12-20T04:25:39.473+08:00",
+        "videoId": "TjBrgFMBwAo",
+        "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=TjBrgFMBwAo",
+        "thumbnail": "https://i.ytimg.com/vi/TjBrgFMBwAo/maxresdefault.jpg",
+        "durationSeconds": 299,
+        "publishedAt": "2026-12-03T07:23:25.000+08:00",
+        "fetchedAt": "2026-12-20T04:30:38.661+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.89
+        "genreConfidence": 0.66
       }
     },
     {
