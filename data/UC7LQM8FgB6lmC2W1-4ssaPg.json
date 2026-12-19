@@ -1,7 +1,7 @@
 {
   "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
   "channelTitle": "夜霓裳",
-  "lastUpdated": "2026-12-19T22:15:39.627+08:00",
+  "lastUpdated": "2026-12-20T00:00:42.040+08:00",
   "latestVideo": {
     "videoId": "DRdmu9dqIGI",
     "title": "【🌙夜霓裳 - 偷甜】本夜兔偷吃了供品，你們卻跪謝山神顯靈｜古風原創 【Official Lyric Video】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "7SzuIgleUvQ",
+      "title": "【🌙夜霓裳 - 醉裡看花 MV】白日說盡雲淡風輕，深夜卻為故人留一盞空杯｜中華風R&B原創 【官方MV】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.75
+    },
     {
       "videoId": "DRdmu9dqIGI",
       "title": "【🌙夜霓裳 - 偷甜】本夜兔偷吃了供品，你們卻跪謝山神顯靈｜古風原創 【Official Lyric Video】",
