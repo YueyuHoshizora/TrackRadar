@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:55:39.601+08:00",
+  "updatedAt": "2026-12-20T18:00:40.298+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "-sHMBRd3WwM",
-        "title": "台語大帝國｜李多娜《查某人的心事》｜女人要的不是道理，而是你好好聽她說話｜唱出女人心聲的台語情歌｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=-sHMBRd3WwM",
-        "thumbnail": "https://i.ytimg.com/vi/-sHMBRd3WwM/maxresdefault.jpg",
-        "durationSeconds": 185,
-        "publishedAt": "2026-12-20T13:16:32.000+08:00",
-        "fetchedAt": "2026-12-20T13:45:27.614+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "videoId": "0xy2I179hjw",
+        "title": "台語大帝國｜Asher 凜《你若認真就輸》｜越聽越豁達的台語人生歌｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=0xy2I179hjw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/0xy2I179hjw/maxresdefault.webp",
+        "durationSeconds": 230,
+        "publishedAt": "2026-12-20T17:56:49.000+08:00",
+        "fetchedAt": "2026-12-20T18:00:27.818+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.46
       }
     },
     {
