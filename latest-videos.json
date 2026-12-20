@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:45:43.120+08:00",
+  "updatedAt": "2026-12-20T21:50:45.741+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "K7DOcC1QEsU",
-        "title": "🔥《你不認得我》｜跨越裂隙卻見她有了新歸宿…｜明日邊界 2147 平行宇宙｜璃沫 × 周寧｜科幻音樂微電影 YOU DON'T KNOW ME",
-        "url": "https://www.youtube.com/watch?v=K7DOcC1QEsU",
-        "thumbnail": "https://i.ytimg.com/vi_lc/K7DOcC1QEsU/maxresdefault_zh-Hant.jpg?sqp=CLC1n9kGovOX_wMyEjBodHRwczovL2kueXRpbWcuY29tL3ZpL0s3RE9jQzFRRXNVL2hxZGVmYXVsdC5qcGc=&rs=AOn4CLBWDaNRDrHrN-wZIL--nKtMrBiaag",
-        "durationSeconds": 239,
-        "publishedAt": "2026-11-24T01:10:47.000+08:00",
-        "fetchedAt": "2026-12-20T21:40:28.541+08:00",
+        "videoId": "K8VvgmjHbnw",
+        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
+        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
+        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
+        "durationSeconds": 237,
+        "publishedAt": "2026-12-14T20:00:03.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:27.486+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.31
+        "genreConfidence": 0.33
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "vVzqUKH6Z4c",
-        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
-        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
-        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
-        "durationSeconds": 224,
-        "publishedAt": "2026-11-02T12:00:23.000+08:00",
-        "fetchedAt": "2026-12-20T21:45:30.217+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.68
+        "videoId": "hF1IEK3jAP8",
+        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
+        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
+        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
+        "durationSeconds": 205,
+        "publishedAt": "2026-11-30T18:00:01.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:30.825+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.69
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "_rUbmQcvdxQ",
-        "title": "我選了愛我的人，卻不是那個我愛的人｜還是會想你，但不會再等你｜華語情歌【動態歌詞】",
-        "url": "https://www.youtube.com/watch?v=_rUbmQcvdxQ",
-        "thumbnail": "https://i.ytimg.com/vi/_rUbmQcvdxQ/maxresdefault.jpg",
-        "durationSeconds": 307,
-        "publishedAt": "2026-09-12T14:21:14.000+08:00",
-        "fetchedAt": "2026-12-20T21:45:31.719+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "videoId": "9a7OEE22f5U",
+        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
+        "durationSeconds": 136,
+        "publishedAt": "2026-12-05T19:22:41.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:31.522+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.56
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "Nytv3Sef_xY",
-        "title": "「別愛上我，因為那走不到妳想要的地方」｜《未曾抵達的我們》番外｜霧月詞【Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=Nytv3Sef_xY",
-        "thumbnail": "https://i.ytimg.com/vi_webp/Nytv3Sef_xY/maxresdefault.webp?v=6b20263f",
-        "durationSeconds": 274,
-        "publishedAt": "2026-12-15T12:00:08.000+08:00",
-        "fetchedAt": "2026-12-20T21:35:35.790+08:00",
+        "videoId": "BjjQlR_re0Q",
+        "title": "妳怎麼一見到她們就放手了？｜華語情歌 Playlist・30分鐘 GL 故事合輯｜雨停前，鬆開手 Vol.01｜霧月 Xiaoloulou",
+        "url": "https://www.youtube.com/watch?v=BjjQlR_re0Q",
+        "thumbnail": "https://i.ytimg.com/vi/BjjQlR_re0Q/maxresdefault.jpg",
+        "durationSeconds": 1785,
+        "publishedAt": "2026-12-19T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:36.174+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.66
+        "genreConfidence": 1
       }
     },
     {
@@ -484,30 +484,30 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "-7EY94pwVCY",
-        "title": "《沒有你的聖誕》沒有你的聖誕，連雪都變得孤單 ❄️ 達絲琪｜聖誕特別企劃 × Christmas Pop【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=-7EY94pwVCY",
-        "thumbnail": "https://i.ytimg.com/vi/-7EY94pwVCY/maxresdefault.jpg",
-        "durationSeconds": 279,
-        "publishedAt": "2026-12-14T19:00:22.000+08:00",
-        "fetchedAt": "2026-12-20T21:45:38.476+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.93
+        "videoId": "LEFXQLxeRCU",
+        "title": "《有妳就不怕》有妳就不怕，我們一起闖天涯 💕 達絲琪 × 玥小岑｜J-Pop Rock × 青春友情【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=LEFXQLxeRCU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/LEFXQLxeRCU/maxresdefault.webp",
+        "durationSeconds": 269,
+        "publishedAt": "2026-12-18T19:00:18.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:37.695+08:00",
+        "genre": "搖滾 Rock",
+        "genreConfidence": 0.61
       }
     },
     {
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "96dHWJFaXWk",
-        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA)",
-        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
-        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
-        "durationSeconds": 118,
-        "publishedAt": "2026-12-12T19:00:03.000+08:00",
-        "fetchedAt": "2026-12-20T21:45:38.635+08:00",
+        "videoId": "wf7b3480RLs",
+        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
+        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
+        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
+        "durationSeconds": 84,
+        "publishedAt": "2026-12-15T19:29:38.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:37.979+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.27
+        "genreConfidence": 0.83
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "5lKHwTgRDZ0",
-        "title": "空音x紫羅蘭x橙雨《單身魔王的平安夜大掃除》👾 MV🎧｜聖誕原創廣東歌",
-        "url": "https://www.youtube.com/watch?v=5lKHwTgRDZ0",
-        "thumbnail": "https://i.ytimg.com/vi/5lKHwTgRDZ0/maxresdefault.jpg",
-        "durationSeconds": 230,
-        "publishedAt": "2026-12-13T08:07:32.000+08:00",
-        "fetchedAt": "2026-12-20T21:40:39.520+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.48
+        "videoId": "RpGWs1m3dTI",
+        "title": "伴娘席位始終給妳留一份💜送給成長裡走散的摯友｜《記得你曾並肩》 MV｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
+        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
+        "durationSeconds": 223,
+        "publishedAt": "2026-12-17T07:15:13.000+08:00",
+        "fetchedAt": "2026-12-20T21:50:41.005+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.87
       }
     },
     {
