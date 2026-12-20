@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-20T23:10:41.510+08:00",
+  "lastUpdated": "2026-12-20T23:30:40.778+08:00",
   "latestVideo": {
     "videoId": "2TGLZhTDzUI",
     "title": "傷はそのまま",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "srMWGGk-n1c",
+      "title": "Should I Open the Car Door Like Nothing Happened?",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.53
+    },
     {
       "videoId": "59La9hzE_kg",
       "title": "AI Gone Wrong A",
