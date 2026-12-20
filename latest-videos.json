@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:10:42.484+08:00",
+  "updatedAt": "2026-12-20T21:15:43.626+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "p8dl9srBUOw",
-        "title": "我講了半天，你只會嗯喔好《單音節動物》｜俏皮情歌",
-        "url": "https://www.youtube.com/watch?v=p8dl9srBUOw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/p8dl9srBUOw/maxresdefault.webp",
-        "durationSeconds": 192,
-        "publishedAt": "2026-10-09T18:00:35.000+08:00",
-        "fetchedAt": "2026-12-20T21:10:30.947+08:00",
+        "videoId": "mYSZrB4YBmc",
+        "title": "那晚如果有人先低頭，我們會不會還在一起《錯過的珍愛》｜男女對唱情歌",
+        "url": "https://www.youtube.com/watch?v=mYSZrB4YBmc",
+        "thumbnail": "https://i.ytimg.com/vi_webp/mYSZrB4YBmc/maxresdefault.webp",
+        "durationSeconds": 240,
+        "publishedAt": "2026-10-29T00:00:35.000+08:00",
+        "fetchedAt": "2026-12-20T21:15:30.989+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.67
+        "genreConfidence": 1
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-20T20:50:37.740+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.83
+        "videoId": "96dHWJFaXWk",
+        "title": "專屬聖誕禮物(玥小岑Yueh-tsen feat.LUNARIA)",
+        "url": "https://www.youtube.com/watch?v=96dHWJFaXWk",
+        "thumbnail": "https://i.ytimg.com/vi/96dHWJFaXWk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHKBYACgAqKAgwIABABGH8gKCgaMA8=&rs=AOn4CLAOjNMwfdZFiCeA9Z8mWGRgaWI29A",
+        "durationSeconds": 118,
+        "publishedAt": "2026-12-12T19:00:03.000+08:00",
+        "fetchedAt": "2026-12-20T21:15:39.302+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.32
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "RpGWs1m3dTI",
-        "title": "伴娘席位始終給妳留一份💜送給成長裡走散的摯友｜《記得你曾並肩》 MV｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
-        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-12-17T07:15:13.000+08:00",
-        "fetchedAt": "2026-12-20T14:40:37.026+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.84
+        "videoId": "tqtG5pq0eT8",
+        "title": "古風原創廣東歌《宵小之輩》MV🎧｜世人偷名偷利 今生我只偷你一段緣｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=tqtG5pq0eT8",
+        "thumbnail": "https://i.ytimg.com/vi/tqtG5pq0eT8/maxresdefault.jpg",
+        "durationSeconds": 213,
+        "publishedAt": "2026-11-21T09:03:33.000+08:00",
+        "fetchedAt": "2026-12-20T21:15:40.852+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 1
       }
     },
     {
