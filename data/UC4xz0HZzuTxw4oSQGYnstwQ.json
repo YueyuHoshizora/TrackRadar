@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-18T10:00:39.162+08:00",
+  "lastUpdated": "2026-12-20T23:10:41.510+08:00",
   "latestVideo": {
     "videoId": "2TGLZhTDzUI",
     "title": "傷はそのまま",
@@ -14,6 +14,18 @@
     "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "59La9hzE_kg",
+      "title": "AI Gone Wrong A",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
+    },
+    {
+      "videoId": "s6Pe3xM-Fvg",
+      "title": "AI Gone Wrong B",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.51
+    },
     {
       "videoId": "2TGLZhTDzUI",
       "title": "傷はそのまま",
