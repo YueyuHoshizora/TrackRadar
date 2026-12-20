@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-21T07:45:26.692+08:00",
+  "lastUpdated": "2026-12-21T07:50:26.252+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,19 +16,19 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
+      "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
     {
       "videoId": "lwVQubz2pK4",
-      "title": "《好久不見以後》華語重逢情歌｜不追問過去，重新認識現在｜Yu Stellar｜星語",
+      "title": "多年後你來看我的展，我們沒有談復合｜《好久不見以後》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.95
     },
     {
       "videoId": "dpXmT7aHOeQ",
-      "title": "書店門鈴響了，我卻沒追那個背影｜《門鈴晚半拍》｜Yu Stellar｜星語",
+      "title": "《門鈴晚半拍》華語抒情歌｜想重逢，卻不再追趕｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.93
     },
@@ -40,7 +40,7 @@
     },
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "還會為你心動，不代表這些年白費了｜《名單上的秋天》｜Yu Stellar｜星語",
+      "title": "展覽名單上，出現了離開多年的你｜《名單上的秋天》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
@@ -58,13 +58,13 @@
     },
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "《朝東的房間》華語民謠流行｜一個人搬家，開始自己的生活｜Yu Stellar｜星語",
+      "title": "有些空間，不必急著找個人填滿｜《朝東的房間》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
     {
       "videoId": "C-zaYRkGNW0",
-      "title": "《我的名字在右下》華語成長歌曲｜學會為自己的努力署名｜Yu Stellar｜星語",
+      "title": "不用誰點頭，我也值得被看見｜《我的名字在右下》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.38
     },
@@ -82,13 +82,13 @@
     },
     {
       "videoId": "o3yy6KVn0nA",
-      "title": "《缺角白杯》鋼琴抒情歌｜分手後，不必逼自己立刻放下｜Yu Stellar｜星語",
+      "title": "還留著你的東西，不代表我沒往前走｜《缺角白杯》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.77
     },
     {
       "videoId": "DIkMD9RCGco",
-      "title": "《你先鬆的手》分手情歌｜不挽留，也不代表不心痛｜Yu Stellar｜星語",
+      "title": "明明還愛，卻沒有開口挽留｜《你先鬆的手》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.97
     },
@@ -106,13 +106,13 @@
     },
     {
       "videoId": "r7yY4MBDUJk",
-      "title": "各自的光｜告別祝福系華語女聲療癒歌｜Yu Stellar｜星語",
+      "title": "各自的光｜最溫柔的結局，是祝福後各自發光｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.84
     },
     {
       "videoId": "TvHH_QOrWCQ",
-      "title": "人群那一邊｜再次夢見他，兩人卻走向不同方向｜Yu Stellar｜星語",
+      "title": "人群那一邊｜隔著人群笑一笑，我們不必再走向彼此｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
@@ -130,7 +130,7 @@
     },
     {
       "videoId": "vlAF6iC8UDE",
-      "title": "睡前留盞燈｜睡前療癒系華語女聲歌曲・夢迴夢｜Yu Stellar｜星語",
+      "title": "睡前留盞燈｜我留一盞燈給夜，不再留一扇門等夢｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.53
     },
