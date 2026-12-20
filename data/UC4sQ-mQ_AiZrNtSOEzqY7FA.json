@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-20T23:50:27.023+08:00",
+  "lastUpdated": "2026-12-20T23:55:27.297+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,7 +16,7 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
+      "title": "重逢後獨自回家，白杯又長了新葉｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -28,31 +28,31 @@
     },
     {
       "videoId": "dpXmT7aHOeQ",
-      "title": "想見你，卻不再拼命追上你｜《門鈴晚半拍》｜Yu Stellar｜星語",
+      "title": "《門鈴晚半拍》華語抒情歌｜想重逢，卻不再追趕｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.93
     },
     {
       "videoId": "vp55u6kULYk",
-      "title": "《失物招領》華語抒情歌｜前任歸還舊物，不替昨天認領明天｜Yu Stellar｜星語",
+      "title": "領回那把藍傘時，我看見你的簽名｜《失物招領》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.56
     },
     {
       "videoId": "NL-TgHT5KcY",
-      "title": "《名單上的秋天》華語抒情歌｜舊愛回城，心動卻不打亂生活｜Yu Stellar｜星語",
+      "title": "展覽名單上，出現了離開多年的你｜《名單上的秋天》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.43
     },
     {
       "videoId": "A5CJXqdKJ6E",
-      "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
+      "title": "《今天不加班》下班放鬆歌曲｜休息一下，你也沒有落後｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.38
     },
     {
       "videoId": "gnhqJldHz3g",
-      "title": "不是有了另一半，才有人惦記你｜《多添一副碗筷》｜Yu Stellar｜星語",
+      "title": "《多添一副碗筷》溫暖華語歌曲｜朋友的陪伴，不是誰的替代｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
@@ -70,7 +70,7 @@
     },
     {
       "videoId": "6OzcMpOQWr8",
-      "title": "《末班以前》華語女聲抒情｜給下班後還在硬撐的你｜Yu Stellar｜星語",
+      "title": "加班後的公車上，我把通知按成靜音｜《末班以前》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.74
     },
