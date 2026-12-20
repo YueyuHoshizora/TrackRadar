@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:30:39.002+08:00",
+  "updatedAt": "2026-12-20T14:35:41.024+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-20T08:15:30.184+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.67
+        "videoId": "p8dl9srBUOw",
+        "title": "我講了半天，你只會嗯喔好《單音節動物》｜俏皮情歌",
+        "url": "https://www.youtube.com/watch?v=p8dl9srBUOw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/p8dl9srBUOw/maxresdefault.webp",
+        "durationSeconds": 192,
+        "publishedAt": "2026-10-09T18:00:35.000+08:00",
+        "fetchedAt": "2026-12-20T14:35:29.883+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.69
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "wf7b3480RLs",
-        "title": "愛到了盡頭(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=wf7b3480RLs",
-        "thumbnail": "https://i.ytimg.com/vi/wf7b3480RLs/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHMBYACgAqKAgwIABABGGUgTChOMA8=&rs=AOn4CLBomZE-2YAcLQP_OPnedwkaznJfqw",
-        "durationSeconds": 84,
-        "publishedAt": "2026-12-15T19:29:38.000+08:00",
-        "fetchedAt": "2026-12-20T13:50:37.100+08:00",
+        "videoId": "mAgOr9jWAH4",
+        "title": "【完整版】愛到了盡頭(玥小岑Yueh-tsen)｜我們都明白再走下去也不會快樂【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=mAgOr9jWAH4",
+        "thumbnail": "https://i.ytimg.com/vi/mAgOr9jWAH4/maxresdefault.jpg?v=6b1e8dcf",
+        "durationSeconds": 278,
+        "publishedAt": "2026-12-14T20:00:08.000+08:00",
+        "fetchedAt": "2026-12-20T14:35:36.630+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.82
+        "genreConfidence": 0.93
       }
     },
     {
@@ -559,15 +559,15 @@
       "channelId": "UCsyq6cM1z7sW6XRcyKQz54A",
       "channelTitle": "Violet 紫羅蘭",
       "latestVideo": {
-        "videoId": "RpGWs1m3dTI",
-        "title": "伴娘席位始終給妳留一份💜送給成長裡走散的摯友｜《記得你曾並肩》 MV｜Violet 紫羅蘭",
-        "url": "https://www.youtube.com/watch?v=RpGWs1m3dTI",
-        "thumbnail": "https://i.ytimg.com/vi/RpGWs1m3dTI/maxresdefault.jpg",
-        "durationSeconds": 223,
-        "publishedAt": "2026-12-17T07:15:13.000+08:00",
-        "fetchedAt": "2026-12-20T13:50:37.789+08:00",
+        "videoId": "TjBrgFMBwAo",
+        "title": "當所有座標歸零  我仍在沒有你的那一端等待🌌｜原創廣東歌《第四維度》MV🎧｜Violet 紫羅蘭",
+        "url": "https://www.youtube.com/watch?v=TjBrgFMBwAo",
+        "thumbnail": "https://i.ytimg.com/vi/TjBrgFMBwAo/maxresdefault.jpg",
+        "durationSeconds": 299,
+        "publishedAt": "2026-12-03T07:23:25.000+08:00",
+        "fetchedAt": "2026-12-20T14:35:38.035+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.87
+        "genreConfidence": 0.61
       }
     },
     {
