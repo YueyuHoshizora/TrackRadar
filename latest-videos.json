@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:10:45.620+08:00",
+  "updatedAt": "2026-12-21T02:15:45.675+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "upk0AEfyQCA",
-        "title": "空音「傻瓜蛋」粵語悲情歌 Official Music Video",
-        "url": "https://www.youtube.com/watch?v=upk0AEfyQCA",
-        "thumbnail": "https://i.ytimg.com/vi/upk0AEfyQCA/maxresdefault.jpg",
-        "durationSeconds": 207,
-        "publishedAt": "2026-12-19T22:02:02.000+08:00",
-        "fetchedAt": "2026-12-19T22:50:38.409+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "videoId": "kAgK_ZoPnT4",
+        "title": "空音「請問我可以哭嗎」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=kAgK_ZoPnT4",
+        "thumbnail": "https://i.ytimg.com/vi/kAgK_ZoPnT4/maxresdefault.jpg",
+        "durationSeconds": 215,
+        "publishedAt": "2026-12-21T01:39:19.000+08:00",
+        "fetchedAt": "2026-12-21T02:15:39.383+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.42
       }
     },
     {
@@ -589,15 +589,15 @@
       "channelId": "UCzNKyNzcM54E5mjw4x84PXw",
       "channelTitle": "janjan128⭐️Jarjar⭐️珈珈",
       "latestVideo": {
-        "videoId": "ANPFkKzmqiE",
-        "title": "❤️《聽老婆的話》不是怕她，是怕把日子吵散｜老公必聽甜蜜情歌 MV🎵藏歌名的歌",
-        "url": "https://www.youtube.com/watch?v=ANPFkKzmqiE",
-        "thumbnail": "https://i.ytimg.com/vi/ANPFkKzmqiE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGHIgSSgjMA8=&rs=AOn4CLBMp8FGMMA1vL7Fw3FIt4oxl6IGEg",
-        "durationSeconds": 280,
-        "publishedAt": "2026-12-18T12:36:28.000+08:00",
-        "fetchedAt": "2026-12-18T13:50:40.711+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.8
+        "videoId": "u_fwM6bJi9c",
+        "title": "🍵《喝茶》茶淡了，也是茶⋯二十歲茶葉一把全抓，後來才懂：淡了,才放得下",
+        "url": "https://www.youtube.com/watch?v=u_fwM6bJi9c",
+        "thumbnail": "https://i.ytimg.com/vi/u_fwM6bJi9c/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGHIgUSg6MA8=&rs=AOn4CLDYgOqWCug4EWn3Qs4idqAbn2kMYg",
+        "durationSeconds": 226,
+        "publishedAt": "2026-12-21T02:01:50.000+08:00",
+        "fetchedAt": "2026-12-21T02:15:40.524+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 0.73
       }
     },
     {
