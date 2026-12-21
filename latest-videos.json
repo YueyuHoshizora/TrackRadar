@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:30:42.825+08:00",
+  "updatedAt": "2026-12-21T23:35:44.890+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "zy5jgi5X4sU",
-        "title": "明早七點，妳還願意跟我拍最後一張嗎？｜華語情歌 Playlist・30分鐘 GL 故事合輯｜再拍一次，好嗎？ Vol.02｜霧月 Xiaoloulou",
-        "url": "https://www.youtube.com/watch?v=zy5jgi5X4sU",
-        "thumbnail": "https://i.ytimg.com/vi/zy5jgi5X4sU/maxresdefault.jpg?v=6b28ab9d",
-        "durationSeconds": 1758,
-        "publishedAt": "2026-12-21T12:00:08.000+08:00",
-        "fetchedAt": "2026-12-21T22:50:35.922+08:00",
+        "videoId": "BjjQlR_re0Q",
+        "title": "妳怎麼一見到她們就放手了？｜華語情歌 Playlist・30分鐘 GL 故事合輯｜雨停前，鬆開手 Vol.01｜霧月 Xiaoloulou",
+        "url": "https://www.youtube.com/watch?v=BjjQlR_re0Q",
+        "thumbnail": "https://i.ytimg.com/vi/BjjQlR_re0Q/maxresdefault.jpg",
+        "durationSeconds": 1785,
+        "publishedAt": "2026-12-19T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-21T23:35:35.239+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "genreConfidence": 1
       }
     },
     {
@@ -544,15 +544,15 @@
       "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
       "channelTitle": "Mini筱琁&羊羊",
       "latestVideo": {
-        "videoId": "F6lBQsomghY",
-        "title": "成熟的模樣｜Mini筱琁&羊羊",
-        "url": "https://www.youtube.com/watch?v=F6lBQsomghY",
-        "thumbnail": "https://i.ytimg.com/vi/F6lBQsomghY/maxresdefault.jpg",
-        "durationSeconds": 207,
-        "publishedAt": "2026-12-21T12:22:38.000+08:00",
-        "fetchedAt": "2026-12-21T22:50:41.079+08:00",
+        "videoId": "UY-UpwN16Mo",
+        "title": "跟著Mini筱琁&羊羊認識聖經中關於「靈魂三部分」與「轉向祂的悔改」｜《奧秘之音》MV｜Mini筱琁&羊羊",
+        "url": "https://www.youtube.com/watch?v=UY-UpwN16Mo",
+        "thumbnail": "https://i.ytimg.com/vi/UY-UpwN16Mo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG2CIACgA-KAgwIABABGH8gICgcMA8=&rs=AOn4CLBZWpJB2PAI8vhBJAC8WDnwpubSDw",
+        "durationSeconds": 167,
+        "publishedAt": "2026-10-06T17:47:58.000+08:00",
+        "fetchedAt": "2026-12-21T23:35:39.709+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.73
+        "genreConfidence": 0.89
       }
     },
     {
