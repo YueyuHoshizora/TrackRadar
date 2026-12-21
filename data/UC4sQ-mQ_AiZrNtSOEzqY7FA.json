@@ -1,7 +1,7 @@
 {
   "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
   "channelTitle": "語音星空",
-  "lastUpdated": "2026-12-21T15:45:26.730+08:00",
+  "lastUpdated": "2026-12-21T15:50:26.720+08:00",
   "latestVideo": {
     "videoId": "JJ0gyJVTDrk",
     "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -16,13 +16,13 @@
   "allVideoIds": [
     {
       "videoId": "JJ0gyJVTDrk",
-      "title": "《微笑停在這裡》華語抒情歌｜重逢不等於復合，溫柔留白｜Yu Stellar｜星語",
+      "title": "重逢後獨自回家，白杯又長了新葉｜《微笑停在這裡》｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.79
     },
     {
       "videoId": "lwVQubz2pK4",
-      "title": "多年後你來看我的展，我們沒有談復合｜《好久不見以後》｜Yu Stellar｜星語",
+      "title": "《好久不見以後》華語重逢情歌｜不追問過去，重新認識現在｜Yu Stellar｜星語",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.95
     },
@@ -46,7 +46,7 @@
     },
     {
       "videoId": "A5CJXqdKJ6E",
-      "title": "《今天不加班》下班放鬆歌曲｜休息一下，你也沒有落後｜Yu Stellar｜星語",
+      "title": "連過得很好，都不用急著證明｜《今天不加班》｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.38
     },
@@ -58,7 +58,7 @@
     },
     {
       "videoId": "X2rMWS0WxdE",
-      "title": "搬家那天，另一把鑰匙沒有交給誰｜《朝東的房間》｜Yu Stellar｜星語",
+      "title": "《朝東的房間》華語民謠流行｜一個人搬家，開始自己的生活｜Yu Stellar｜星語",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.46
     },
