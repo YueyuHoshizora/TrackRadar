@@ -1,7 +1,7 @@
 {
   "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
   "channelTitle": "橙雨",
-  "lastUpdated": "2026-12-20T15:45:37.148+08:00",
+  "lastUpdated": "2026-12-21T14:20:37.987+08:00",
   "latestVideo": {
     "videoId": "kwvu-lEOrPY",
     "title": "《あまつぶと ちいさな おんぷ｜小雨滴與小音符》日文童謠動畫 MV｜Mv完整版｜橙雨 chengyu",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.49
   },
   "allVideoIds": [
+    {
+      "videoId": "inoX9ujSI8I",
+      "title": "即將發布～",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "kwvu-lEOrPY",
       "title": "《あまつぶと ちいさな おんぷ｜小雨滴與小音符》日文童謠動畫 MV｜Mv完整版｜橙雨 chengyu",
