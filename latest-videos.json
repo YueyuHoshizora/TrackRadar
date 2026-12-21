@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:15:41.620+08:00",
+  "updatedAt": "2026-12-22T03:20:42.607+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "2TGLZhTDzUI",
-        "title": "傷はそのまま",
-        "url": "https://www.youtube.com/watch?v=2TGLZhTDzUI",
-        "thumbnail": "https://i.ytimg.com/vi/2TGLZhTDzUI/maxresdefault.jpg",
-        "durationSeconds": 180,
+        "videoId": "oXl4cog7Ggg",
+        "title": "半分、鳴らせ",
+        "url": "https://www.youtube.com/watch?v=oXl4cog7Ggg",
+        "thumbnail": "https://i.ytimg.com/vi/oXl4cog7Ggg/maxresdefault.jpg",
+        "durationSeconds": 158,
         "publishedAt": "2026-12-18T09:55:35.000+08:00",
-        "fetchedAt": "2026-12-22T01:50:42.357+08:00",
+        "fetchedAt": "2026-12-22T03:20:39.249+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.49
+        "genreConfidence": 0.53
       }
     },
     {
