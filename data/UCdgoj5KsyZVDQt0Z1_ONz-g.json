@@ -1,7 +1,7 @@
 {
   "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
   "channelTitle": "迷路的宇宙人",
-  "lastUpdated": "2026-12-07T17:30:49.655+08:00",
+  "lastUpdated": "2026-12-21T22:35:35.398+08:00",
   "latestVideo": {
     "videoId": "fhCQnD3eohE",
     "title": "夢佇斡角 答案攏藏內｜迷宇 Lost Alien《夢真》Official Video",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.29
   },
   "allVideoIds": [
+    {
+      "videoId": "NaGgMAjfQoM",
+      "title": "這首歌還沒紅，是因為尷尬癌發作，如果你不小心聽到~對不起讓你尷尬惹~",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.77
+    },
     {
       "videoId": "fhCQnD3eohE",
       "title": "風雨中，有你陪阮來過日｜迷宇 Lost Alien《夢真》Official Video",
