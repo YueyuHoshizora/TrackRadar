@@ -1,19 +1,25 @@
 {
   "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
   "channelTitle": "Zoe. G",
-  "lastUpdated": "2026-12-16T16:55:42.751+08:00",
+  "lastUpdated": "2026-12-21T11:45:27.638+08:00",
   "latestVideo": {
-    "videoId": "Jbdbcw6LbVE",
-    "title": "《三秒》我燃盡了自己，只為換你看我三秒｜Zoe. G｜韓文抒情歌 MV",
-    "url": "https://www.youtube.com/watch?v=Jbdbcw6LbVE",
-    "thumbnail": "https://i.ytimg.com/vi/Jbdbcw6LbVE/maxresdefault.jpg",
-    "durationSeconds": 239,
-    "publishedAt": "2026-12-16T16:32:37.000+08:00",
-    "fetchedAt": "2026-12-16T16:55:41.343+08:00",
+    "videoId": "8geyablsNQQ",
+    "title": "哪怕軀殼燒成灰燼，一個眼神就認出你｜《宿命》- Zoe. G - 我是ZOE｜輪迴重逢情歌｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+    "url": "https://www.youtube.com/watch?v=8geyablsNQQ",
+    "thumbnail": "https://i.ytimg.com/vi/8geyablsNQQ/maxresdefault.jpg",
+    "durationSeconds": 235,
+    "publishedAt": "2026-12-21T11:42:07.000+08:00",
+    "fetchedAt": "2026-12-21T11:45:26.602+08:00",
     "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 1
+    "genreConfidence": 0.97
   },
   "allVideoIds": [
+    {
+      "videoId": "8geyablsNQQ",
+      "title": "哪怕軀殼燒成灰燼，一個眼神就認出你｜《宿命》- Zoe. G - 我是ZOE｜輪迴重逢情歌｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.97
+    },
     {
       "videoId": "Jbdbcw6LbVE",
       "title": "《三秒》我燃盡了自己，只為換你看我三秒｜Zoe. G｜韓文抒情歌 MV",
