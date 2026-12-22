@@ -1,7 +1,7 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-21T02:15:40.517+08:00",
+  "lastUpdated": "2026-12-22T12:05:39.108+08:00",
   "latestVideo": {
     "videoId": "kAgK_ZoPnT4",
     "title": "空音「請問我可以哭嗎」Official Music Video",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.42
   },
   "allVideoIds": [
+    {
+      "videoId": "JmuFoFh1uH8",
+      "title": "空音「玄關」Official Music Video",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.59
+    },
     {
       "videoId": "kAgK_ZoPnT4",
       "title": "空音「請問我可以哭嗎」Official Music Video",
