@@ -1,7 +1,7 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-21T19:50:29.594+08:00",
+  "lastUpdated": "2026-12-22T11:50:29.162+08:00",
   "latestVideo": {
     "videoId": "ynrHBlFsCew",
     "title": "台語大帝國｜《阮欠你一个明仔載》俊豪｜寫給離世毛孩的台語催淚歌曲｜牠等了你一輩子，你卻欠牠一個明天｜筠芙得利【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.98
   },
   "allVideoIds": [
+    {
+      "videoId": "XksTfG4a-Yc",
+      "title": "台語大帝國｜俊豪《冬至減兩雙箸》｜思念父母的台語催淚歌曲・冬至團圓的遺憾｜筠芙得利【Official MV】",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.95
+    },
     {
       "videoId": "ynrHBlFsCew",
       "title": "台語大帝國｜《阮欠你一个明仔載》俊豪｜寫給離世毛孩的台語催淚歌曲｜牠等了你一輩子，你卻欠牠一個明天｜筠芙得利【Official MV】",
