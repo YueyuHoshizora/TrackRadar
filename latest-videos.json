@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:20:43.215+08:00",
+  "updatedAt": "2026-12-23T01:25:44.033+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "安餒An_Nei",
+      "channelTitle": "An Nei",
       "latestVideo": {
         "videoId": "Ef7am3V4RoI",
         "title": "【中國風 - 月下故人】世間千萬人，再無人與我把酒論英雄 🎧 安餒 An_Nei",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "S2x9sVDBfcA",
-        "title": "失去你之後，連呼吸都會痛｜《降落在沒有你的星球》｜傷心情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
-        "url": "https://www.youtube.com/watch?v=S2x9sVDBfcA",
-        "thumbnail": "https://i.ytimg.com/vi_webp/S2x9sVDBfcA/maxresdefault.webp",
-        "durationSeconds": 207,
-        "publishedAt": "2026-10-09T10:03:59.000+08:00",
-        "fetchedAt": "2026-12-23T00:10:31.846+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "videoId": "iTTqfTi0gd0",
+        "title": "【如果我說了 MV】- Bre And Be 💎 一切是否會變得不一樣｜深情R&B與流行抒情融合，細膩聲線訴說未盡心事｜R&B Music / 告白邊緣的溫柔心緒",
+        "url": "https://www.youtube.com/watch?v=iTTqfTi0gd0",
+        "thumbnail": "https://i.ytimg.com/vi_webp/iTTqfTi0gd0/maxresdefault.webp",
+        "durationSeconds": 185,
+        "publishedAt": "2026-10-04T11:37:13.000+08:00",
+        "fetchedAt": "2026-12-23T01:25:31.186+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.96
       }
     },
     {
