@@ -1,7 +1,7 @@
 {
   "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
   "channelTitle": "橙雨",
-  "lastUpdated": "2026-12-22T11:40:39.018+08:00",
+  "lastUpdated": "2026-12-22T12:35:38.619+08:00",
   "latestVideo": {
     "videoId": "3WhpSHF339k",
     "title": "《GEMINI》한국어 노래｜전체 가사｜橙雨 chengyu × 空音 Ѕкуℓιηє",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.62
   },
   "allVideoIds": [
+    {
+      "videoId": "0hYaMt4zBeE",
+      "title": "《圖文不符》今天冬至～記得要吃湯圓～",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.83
+    },
     {
       "videoId": "inoX9ujSI8I",
       "title": "下首歌曲 #虛擬歌手 #原創音樂",
