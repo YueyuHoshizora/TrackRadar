@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-23T01:00:42.695+08:00",
+  "lastUpdated": "2026-12-23T01:05:40.782+08:00",
   "latestVideo": {
     "videoId": "2TGLZhTDzUI",
     "title": "傷はそのまま",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.53
   },
   "allVideoIds": [
+    {
+      "videoId": "9ApSJgZvEdQ",
+      "title": "我也記得｜Buddy · 2026",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.42
+    },
     {
       "videoId": "kqqog0Y8zTE",
       "title": "The Town That Wheeled Away",
