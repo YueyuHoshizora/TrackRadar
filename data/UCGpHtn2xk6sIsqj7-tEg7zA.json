@@ -1,7 +1,7 @@
 {
   "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
   "channelTitle": "ChillVibes",
-  "lastUpdated": "2026-12-15T21:00:42.083+08:00",
+  "lastUpdated": "2026-12-22T21:05:32.160+08:00",
   "latestVideo": {
     "videoId": "rT4FoL2QE9A",
     "title": "心動不用打勾｜喜歡從來不照表格來【華語 Dance Pop ｜Official Music Video】｜心動・曖昧・輕甜戀愛",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.91
   },
   "allVideoIds": [
+    {
+      "videoId": "3J6cgNPZ0kE",
+      "title": "一律視為仰望｜你越想定義我，我越活得不一樣【華語  × K-Pop｜Official Music Video】｜不再討好・停止內耗・找回自信",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.87
+    },
     {
       "videoId": "rT4FoL2QE9A",
       "title": "心動不用打勾｜喜歡從來不照表格來【華語 Dance Pop ｜Official Music Video】｜心動・曖昧・輕甜戀愛",
