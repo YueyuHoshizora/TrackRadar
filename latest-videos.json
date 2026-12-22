@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:25:44.033+08:00",
+  "updatedAt": "2026-12-23T01:30:45.739+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "An Nei",
+      "channelTitle": "安餒An_Nei",
       "latestVideo": {
         "videoId": "Ef7am3V4RoI",
         "title": "【中國風 - 月下故人】世間千萬人，再無人與我把酒論英雄 🎧 安餒 An_Nei",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "iubk19XBpHI",
-        "title": "十八般武藝都要會，薪水卻低到想翻桌？《Beep Beep BOOP》｜慣老闆退散，職場吐槽洗腦舞曲",
-        "url": "https://www.youtube.com/watch?v=iubk19XBpHI",
-        "thumbnail": "https://i.ytimg.com/vi/iubk19XBpHI/maxresdefault.jpg",
-        "durationSeconds": 141,
-        "publishedAt": "2026-11-15T18:30:37.000+08:00",
-        "fetchedAt": "2026-12-23T00:10:30.378+08:00",
-        "genre": "電子 Electronic",
-        "genreConfidence": 0.6
+        "videoId": "mYSZrB4YBmc",
+        "title": "那晚如果有人先低頭，我們會不會還在一起《錯過的珍愛》｜男女對唱情歌",
+        "url": "https://www.youtube.com/watch?v=mYSZrB4YBmc",
+        "thumbnail": "https://i.ytimg.com/vi_webp/mYSZrB4YBmc/maxresdefault.webp",
+        "durationSeconds": 240,
+        "publishedAt": "2026-10-29T00:00:35.000+08:00",
+        "fetchedAt": "2026-12-23T01:30:31.308+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.99
       }
     },
     {
