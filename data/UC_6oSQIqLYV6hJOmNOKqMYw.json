@@ -1,19 +1,25 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-18T13:50:29.683+08:00",
+  "lastUpdated": "2026-12-22T11:35:30.609+08:00",
   "latestVideo": {
-    "videoId": "mqkDJkvERZs",
-    "title": "《愛錯了時間》｜有些人不是不愛了，只是沒能走到最後 💔｜原創華語流行情歌｜EIRYN",
-    "url": "https://www.youtube.com/watch?v=mqkDJkvERZs",
-    "thumbnail": "https://i.ytimg.com/vi/mqkDJkvERZs/maxresdefault.jpg",
-    "durationSeconds": 246,
-    "publishedAt": "2026-12-18T11:30:07.000+08:00",
-    "fetchedAt": "2026-12-18T13:50:29.142+08:00",
+    "videoId": "EmVhLiVfvUk",
+    "title": "《隔著整個世界想你》有些人明明很愛，卻只能隔著螢幕說晚安🥺｜遠距離戀愛必聽催淚情歌｜",
+    "url": "https://www.youtube.com/watch?v=EmVhLiVfvUk",
+    "thumbnail": "https://i.ytimg.com/vi/EmVhLiVfvUk/maxresdefault.jpg",
+    "durationSeconds": 253,
+    "publishedAt": "2026-12-08T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T11:35:29.850+08:00",
     "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.94
+    "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "ut4Qn1A5_bg",
+      "title": "《雪落下來》｜雪落下來雪落下來❄️聖誕最甜抒情歌 Merry Christmas my love｜EIRYN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.99
+    },
     {
       "videoId": "mqkDJkvERZs",
       "title": "《愛錯了時間》｜有些人不是不愛了，只是沒能走到最後 💔｜原創華語流行情歌｜EIRYN",
