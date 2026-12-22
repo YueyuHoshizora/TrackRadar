@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:15:44.681+08:00",
+  "updatedAt": "2026-12-22T11:20:39.973+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "X7LL5BpnxRU",
-        "title": "《從早到晚》｜辦公室戀情最甜抒情歌，3D黏土MV看到心動｜從早到晚眼裡都是你的模樣｜予安YUAN",
-        "url": "https://www.youtube.com/watch?v=X7LL5BpnxRU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/X7LL5BpnxRU/maxresdefault.webp",
-        "durationSeconds": 209,
-        "publishedAt": "2026-12-18T11:00:31.000+08:00",
-        "fetchedAt": "2026-12-18T13:50:29.722+08:00",
+        "videoId": "ug84qxophD8",
+        "title": "《聖誕夜想你》｜Merry Merry Christmas想你想你🎄聖誕最甜抒情歌，副歌一聽就洗腦｜予安YUAN",
+        "url": "https://www.youtube.com/watch?v=ug84qxophD8",
+        "thumbnail": "https://i.ytimg.com/vi/ug84qxophD8/maxresdefault.jpg",
+        "durationSeconds": 214,
+        "publishedAt": "2026-12-22T11:00:32.000+08:00",
+        "fetchedAt": "2026-12-22T11:20:29.245+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "genreConfidence": 0.97
       }
     },
     {
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "etrxB0RbwMM",
-        "title": "Rynn〈偷偷〉喜歡都藏在你看不見的背面｜月亮背面・木吉他情歌",
-        "url": "https://www.youtube.com/watch?v=etrxB0RbwMM",
-        "thumbnail": "https://i.ytimg.com/vi/etrxB0RbwMM/maxresdefault.jpg",
-        "durationSeconds": 224,
-        "publishedAt": "2026-12-02T23:00:20.000+08:00",
-        "fetchedAt": "2026-12-22T11:15:30.683+08:00",
-        "genre": "民謠/Acoustic",
-        "genreConfidence": 0.88
+        "videoId": "9a7OEE22f5U",
+        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
+        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
+        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
+        "durationSeconds": 136,
+        "publishedAt": "2026-12-05T19:22:41.000+08:00",
+        "fetchedAt": "2026-12-22T11:20:30.745+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.58
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "ZpdTmkhEdvQ",
-        "title": "藏紅妝｜第51集：師父的女兒，真的是她？",
-        "url": "https://www.youtube.com/watch?v=ZpdTmkhEdvQ",
-        "thumbnail": "https://i.ytimg.com/vi/ZpdTmkhEdvQ/maxresdefault.jpg",
-        "durationSeconds": 167,
-        "publishedAt": "2026-12-19T15:00:50.000+08:00",
-        "fetchedAt": "2026-12-22T11:15:36.437+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.54
+        "videoId": "sEXHVuoaFmk",
+        "title": "《完美情人：Thoth》EP05｜誰允許妳幫我寄信的？",
+        "url": "https://www.youtube.com/watch?v=sEXHVuoaFmk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/sEXHVuoaFmk/maxresdefault.webp",
+        "durationSeconds": 178,
+        "publishedAt": "2026-12-20T21:13:04.000+08:00",
+        "fetchedAt": "2026-12-22T11:20:34.237+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.81
       }
     },
     {
