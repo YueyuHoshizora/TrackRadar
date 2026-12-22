@@ -1,7 +1,7 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-18T13:50:30.370+08:00",
+  "lastUpdated": "2026-12-22T11:05:30.952+08:00",
   "latestVideo": {
     "videoId": "X7LL5BpnxRU",
     "title": "《從早到晚》｜辦公室戀情最甜抒情歌，3D黏土MV看到心動｜從早到晚眼裡都是你的模樣｜予安YUAN",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "ug84qxophD8",
+      "title": "《聖誕夜想你》｜Merry Merry Christmas想你想你🎄聖誕最甜抒情歌，副歌一聽就洗腦｜予安YUAN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.97
+    },
     {
       "videoId": "X7LL5BpnxRU",
       "title": "《從早到晚》｜辦公室戀情最甜抒情歌，3D黏土MV看到心動｜從早到晚眼裡都是你的模樣｜予安YUAN",
