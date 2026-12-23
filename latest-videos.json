@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:30:38.895+08:00",
+  "updatedAt": "2026-12-23T10:35:41.159+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -484,15 +484,15 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "LEFXQLxeRCU",
-        "title": "《有妳就不怕》有妳就不怕，我們一起闖天涯 💕 達絲琪 × 玥小岑｜J-Pop Rock × 青春友情【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=LEFXQLxeRCU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/LEFXQLxeRCU/maxresdefault.webp",
-        "durationSeconds": 269,
-        "publishedAt": "2026-12-18T19:00:18.000+08:00",
-        "fetchedAt": "2026-12-23T02:50:39.997+08:00",
-        "genre": "搖滾 Rock",
-        "genreConfidence": 0.64
+        "videoId": "-7EY94pwVCY",
+        "title": "《沒有你的聖誕》沒有你的聖誕，連雪都變得孤單 ❄️ 達絲琪｜聖誕特別企劃 × Christmas Pop【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=-7EY94pwVCY",
+        "thumbnail": "https://i.ytimg.com/vi/-7EY94pwVCY/maxresdefault.jpg",
+        "durationSeconds": 279,
+        "publishedAt": "2026-12-14T19:00:22.000+08:00",
+        "fetchedAt": "2026-12-23T10:35:35.329+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.95
       }
     },
     {
@@ -544,15 +544,15 @@
       "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
       "channelTitle": "Mini筱琁&羊羊",
       "latestVideo": {
-        "videoId": "9KeDXjVc_DA",
-        "title": "生命的轉折｜Mini筱琁&羊羊",
-        "url": "https://www.youtube.com/watch?v=9KeDXjVc_DA",
-        "thumbnail": "https://i.ytimg.com/vi/9KeDXjVc_DA/maxresdefault.jpg",
-        "durationSeconds": 146,
-        "publishedAt": "2026-12-22T14:30:37.000+08:00",
-        "fetchedAt": "2026-12-23T05:50:38.671+08:00",
+        "videoId": "F6lBQsomghY",
+        "title": "成熟的模樣｜Mini筱琁&羊羊",
+        "url": "https://www.youtube.com/watch?v=F6lBQsomghY",
+        "thumbnail": "https://i.ytimg.com/vi/F6lBQsomghY/maxresdefault.jpg",
+        "durationSeconds": 207,
+        "publishedAt": "2026-12-21T12:22:38.000+08:00",
+        "fetchedAt": "2026-12-23T10:35:36.639+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.84
+        "genreConfidence": 0.76
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "kqqog0Y8zTE",
-        "title": "The Town That Wheeled Away",
-        "url": "https://www.youtube.com/watch?v=kqqog0Y8zTE",
-        "thumbnail": "https://i.ytimg.com/vi/kqqog0Y8zTE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGB0gRih_MA8=&rs=AOn4CLD7a3RvMWofN-K2N_vkXEijyp5Bow",
+        "videoId": "VSZiGvwiGi4",
+        "title": "Let the Siren Wind Down",
+        "url": "https://www.youtube.com/watch?v=VSZiGvwiGi4",
+        "thumbnail": "https://i.ytimg.com/vi/VSZiGvwiGi4/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGH8gRigyMA8=&rs=AOn4CLCxVg-u8sW7BObBNu9lsUzvSLqDng",
         "durationSeconds": 160,
-        "publishedAt": "2026-12-23T00:58:11.000+08:00",
-        "fetchedAt": "2026-12-23T06:50:41.978+08:00",
+        "publishedAt": "2026-12-23T00:57:42.000+08:00",
+        "fetchedAt": "2026-12-23T10:35:37.522+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.6
+        "genreConfidence": 0.52
       }
     },
     {
