@@ -1,7 +1,7 @@
 {
   "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
   "channelTitle": "Mini筱琁&羊羊",
-  "lastUpdated": "2026-12-23T15:35:39.810+08:00",
+  "lastUpdated": "2026-12-23T17:40:43.806+08:00",
   "latestVideo": {
     "videoId": "T8Wwys0kkDw",
     "title": "《神啊 我們如何變成熟》Mini筱琁&羊羊",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.53
   },
   "allVideoIds": [
+    {
+      "videoId": "LriF5aC5ReA",
+      "title": "《神啊 我們如何變成熟》Mini筱琁&羊羊",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
+    },
     {
       "videoId": "xaMR75-dpWg",
       "title": "《神啊 我們如何變成熟》Mini筱琁&羊羊",
