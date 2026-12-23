@@ -1,7 +1,7 @@
 {
   "channelId": "UCvOVEpggU-7WXQ-K38eQGGQ",
   "channelTitle": "Moyamina",
-  "lastUpdated": "2026-12-23T21:50:42.009+08:00",
+  "lastUpdated": "2026-12-24T00:05:40.389+08:00",
   "latestVideo": {
     "videoId": "FrrmWwl_37U",
     "title": "親愛的，先讓你領舞《If You Move, I Move》｜性感探戈",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.86
   },
   "allVideoIds": [
+    {
+      "videoId": "d2z9dSEgZs4",
+      "title": "想主導這場舞？真可愛。《All eyes on me》｜暗黑探戈",
+      "genre": "拉丁 Latin",
+      "genreConfidence": 0.51
+    },
     {
       "videoId": "bmpS9CHWkHM",
       "title": "那一天早已過去，我卻依然困在裡面《Yesterday Has Fangs》",
