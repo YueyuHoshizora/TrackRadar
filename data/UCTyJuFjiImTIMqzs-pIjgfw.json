@@ -1,7 +1,7 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-22T16:50:28.932+08:00",
+  "lastUpdated": "2026-12-23T14:35:29.626+08:00",
   "latestVideo": {
     "videoId": "unv9sIJj3Hc",
     "title": "台語大帝國｜Asher 凜《灶跤的人》｜煮飯給千百人吃，卻沒時間陪家人吃飯｜唱出廚師心聲的台語職人饒舌｜筠芙得利【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "-UWvh8b6vbc",
+      "title": "台語大帝國｜Aurora 葵《我連怨你嘛袂曉》｜明明是你先放手，我卻還怪自己｜台語搖滾情歌｜筠芙得利【Official MV】",
+      "genre": "搖滾 Rock",
+      "genreConfidence": 0.75
+    },
     {
       "videoId": "unv9sIJj3Hc",
       "title": "台語大帝國｜Asher 凜《灶跤的人》｜煮飯給千百人吃，卻沒時間陪家人吃飯｜唱出廚師心聲的台語職人饒舌｜筠芙得利【Official MV】",
