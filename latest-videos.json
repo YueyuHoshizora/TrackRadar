@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:00:38.809+08:00",
+  "updatedAt": "2026-12-23T15:05:40.365+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -544,15 +544,15 @@
       "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
       "channelTitle": "Mini筱琁&羊羊",
       "latestVideo": {
-        "videoId": "9KeDXjVc_DA",
-        "title": "生命的轉折｜Mini筱琁&羊羊",
-        "url": "https://www.youtube.com/watch?v=9KeDXjVc_DA",
-        "thumbnail": "https://i.ytimg.com/vi/9KeDXjVc_DA/maxresdefault.jpg",
-        "durationSeconds": 146,
-        "publishedAt": "2026-12-22T14:30:37.000+08:00",
-        "fetchedAt": "2026-12-23T12:50:38.996+08:00",
+        "videoId": "T8Wwys0kkDw",
+        "title": "《神啊 我們如何變成熟》Mini筱琁&羊羊",
+        "url": "https://www.youtube.com/watch?v=T8Wwys0kkDw",
+        "thumbnail": "https://i.ytimg.com/vi/T8Wwys0kkDw/maxresdefault.jpg",
+        "durationSeconds": 188,
+        "publishedAt": "2026-12-23T15:01:32.000+08:00",
+        "fetchedAt": "2026-12-23T15:05:36.764+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.82
+        "genreConfidence": 0.53
       }
     },
     {
