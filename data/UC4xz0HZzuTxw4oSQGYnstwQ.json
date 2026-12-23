@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-23T06:50:42.845+08:00",
+  "lastUpdated": "2026-12-23T08:00:40.601+08:00",
   "latestVideo": {
     "videoId": "kqqog0Y8zTE",
     "title": "The Town That Wheeled Away",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.6
   },
   "allVideoIds": [
+    {
+      "videoId": "Au-suWj33Bk",
+      "title": "My Cat Shut Down My Laptop 😼",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.75
+    },
     {
       "videoId": "9ApSJgZvEdQ",
       "title": "我也記得｜Buddy · 2026",
