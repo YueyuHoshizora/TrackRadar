@@ -1,7 +1,7 @@
 {
   "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
   "channelTitle": "EIRYN",
-  "lastUpdated": "2026-12-22T13:45:29.894+08:00",
+  "lastUpdated": "2026-12-23T19:05:31.636+08:00",
   "latestVideo": {
     "videoId": "ut4Qn1A5_bg",
     "title": "《雪落下來》｜雪落下來雪落下來❄️聖誕最甜抒情歌 Merry Christmas my love｜EIRYN",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "57jDB8fEqqk",
+      "title": "《土地公》｜土地公為什麼台灣到處都有？每月初二、十六「做牙」，拜的其實不是牙齒",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.95
+    },
     {
       "videoId": "ut4Qn1A5_bg",
       "title": "《雪落下來》｜雪落下來雪落下來❄️聖誕最甜抒情歌 Merry Christmas my love｜EIRYN",
