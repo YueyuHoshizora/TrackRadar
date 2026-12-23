@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-23T22:10:42.262+08:00",
+  "lastUpdated": "2026-12-24T00:00:42.696+08:00",
   "latestVideo": {
     "videoId": "VSZiGvwiGi4",
     "title": "Let the Siren Wind Down",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "MAQlXeO7fAo",
+      "title": "The Shelter Was Right There 🐮 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.74
+    },
     {
       "videoId": "YwhRviCRJhw",
       "title": "My Cat Failed the Doorbell Camera’s Face ID 😹 #Shorts",
