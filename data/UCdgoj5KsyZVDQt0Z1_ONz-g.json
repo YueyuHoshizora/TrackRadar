@@ -1,7 +1,7 @@
 {
   "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
   "channelTitle": "迷路的宇宙人",
-  "lastUpdated": "2026-12-23T22:10:34.500+08:00",
+  "lastUpdated": "2026-12-23T23:20:34.376+08:00",
   "latestVideo": {
     "videoId": "FDdnUyB5nOM",
     "title": "【迷宇】 數位情歌 | 港都電台落選歌曲😵‍💫，當AI陪伴變成真實悸動 (Official Lyric Video) #AI戀愛 #迷宇 #情歌",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.97
   },
   "allVideoIds": [
+    {
+      "videoId": "mHBMz3dl6cI",
+      "title": "這首歌還沒紅～～如果你不小心被帥到惹～算我幸運",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.83
+    },
     {
       "videoId": "NaGgMAjfQoM",
       "title": "這首歌還沒紅，是因為尷尬癌發作，如果你不小心聽到~對不起讓你尷尬惹~",
