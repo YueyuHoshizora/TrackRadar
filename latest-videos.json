@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:20:41.954+08:00",
+  "updatedAt": "2026-12-24T08:25:43.702+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "6OeMWeyz46c",
-        "title": "別再舊帳重提(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=6OeMWeyz46c",
-        "thumbnail": "https://i.ytimg.com/vi/6OeMWeyz46c/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYAC_gmKAgwIABABGGUgTyhDMA8=&rs=AOn4CLBRztOxCCQaSsZ2FKl5_GYaIIATYA",
-        "durationSeconds": 69,
-        "publishedAt": "2026-12-21T20:00:16.000+08:00",
-        "fetchedAt": "2026-12-24T04:50:40.149+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.36
+        "videoId": "1PbjJmSVtGE",
+        "title": "【完整版】別再舊帳重提(玥小岑Yueh-tsen)｜舊事不必再提舊人不必再記【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=1PbjJmSVtGE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1PbjJmSVtGE/maxresdefault.webp",
+        "durationSeconds": 227,
+        "publishedAt": "2026-12-21T19:30:14.000+08:00",
+        "fetchedAt": "2026-12-24T08:25:38.702+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.65
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "kqqog0Y8zTE",
-        "title": "The Town That Wheeled Away",
-        "url": "https://www.youtube.com/watch?v=kqqog0Y8zTE",
-        "thumbnail": "https://i.ytimg.com/vi/kqqog0Y8zTE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGB0gRih_MA8=&rs=AOn4CLD7a3RvMWofN-K2N_vkXEijyp5Bow",
-        "durationSeconds": 160,
-        "publishedAt": "2026-12-23T00:58:11.000+08:00",
-        "fetchedAt": "2026-12-24T03:50:39.590+08:00",
+        "videoId": "Of9nNZRiHkc",
+        "title": "Receiver on the Floor",
+        "url": "https://www.youtube.com/watch?v=Of9nNZRiHkc",
+        "thumbnail": "https://i.ytimg.com/vi/Of9nNZRiHkc/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGHIgVyguMA8=&rs=AOn4CLCk86Kk_HvjVjfS1MygzekOVYHwcw",
+        "durationSeconds": 175,
+        "publishedAt": "2026-12-23T00:57:30.000+08:00",
+        "fetchedAt": "2026-12-24T08:25:40.581+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.59
+        "genreConfidence": 0.66
       }
     },
     {
