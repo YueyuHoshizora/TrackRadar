@@ -1,28 +1,28 @@
 {
   "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
   "channelTitle": "Aria艾莉亞",
-  "lastUpdated": "2026-12-24T13:10:29.910+08:00",
+  "lastUpdated": "2026-12-24T13:15:30.013+08:00",
   "latestVideo": {
-    "videoId": "CFMEtqn1-8M",
-    "title": "你隨口說的以後，我記在備忘錄好久｜《是我太認真了》Aria艾莉亞 Official Lyric Video",
-    "url": "https://www.youtube.com/watch?v=CFMEtqn1-8M",
-    "thumbnail": "https://i.ytimg.com/vi_webp/CFMEtqn1-8M/maxresdefault.webp",
-    "durationSeconds": 177,
-    "publishedAt": "2026-12-14T12:00:30.000+08:00",
-    "fetchedAt": "2026-12-14T12:00:53.003+08:00",
-    "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.85
+    "videoId": "UlbURuzFg4E",
+    "title": "連個名字，都沒擁有過｜《某某某》Aria艾莉亞 Official Music Video",
+    "url": "https://www.youtube.com/watch?v=UlbURuzFg4E",
+    "thumbnail": "https://i.ytimg.com/vi/UlbURuzFg4E/maxresdefault.jpg",
+    "durationSeconds": 265,
+    "publishedAt": "2026-12-24T12:00:24.000+08:00",
+    "fetchedAt": "2026-12-24T13:15:29.290+08:00",
+    "genre": "其他/無法判斷 Other",
+    "genreConfidence": 0.62
   },
   "allVideoIds": [
     {
       "videoId": "UlbURuzFg4E",
-      "title": "深夜單曲循環｜Aria艾莉亞《某某某》把名字還給你｜失戀療癒情歌",
+      "title": "連個名字，都沒擁有過｜《某某某》Aria艾莉亞 Official Music Video",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 1
     },
     {
       "videoId": "CFMEtqn1-8M",
-      "title": "深夜單曲循環｜Aria艾莉亞《是我太認真了》清空備忘錄，放過自己｜I Took It Too Seriously｜深夜治癒情歌",
+      "title": "《是我太認真了》把你的敷衍，當成了停留｜華語失戀情歌｜Aria艾莉亞 I Took It Too Seriously",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
