@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-24T03:50:40.447+08:00",
+  "lastUpdated": "2026-12-24T08:00:40.785+08:00",
   "latestVideo": {
     "videoId": "kqqog0Y8zTE",
     "title": "The Town That Wheeled Away",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.59
   },
   "allVideoIds": [
+    {
+      "videoId": "_yR5Ulcd95o",
+      "title": "Should I Tell Them Where the Restroom Is? 🦧 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.91
+    },
     {
       "videoId": "MAQlXeO7fAo",
       "title": "The Shelter Was Right There 🐮 #Shorts",
