@@ -1,7 +1,7 @@
 {
   "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
   "channelTitle": "Aria艾莉亞",
-  "lastUpdated": "2026-12-24T11:55:29.173+08:00",
+  "lastUpdated": "2026-12-24T12:00:30.621+08:00",
   "latestVideo": {
     "videoId": "CFMEtqn1-8M",
     "title": "你隨口說的以後，我記在備忘錄好久｜《是我太認真了》Aria艾莉亞 Official Lyric Video",
@@ -15,8 +15,14 @@
   },
   "allVideoIds": [
     {
+      "videoId": "UlbURuzFg4E",
+      "title": "深夜單曲循環｜Aria艾莉亞《某某某》把名字還給你｜失戀療癒情歌",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
+    {
       "videoId": "CFMEtqn1-8M",
-      "title": "《是我太認真了》把你的敷衍，當成了停留｜華語失戀情歌｜Aria艾莉亞 I Took It Too Seriously",
+      "title": "你隨口說的以後，我記在備忘錄好久｜《是我太認真了》Aria艾莉亞 Official Lyric Video",
       "genre": "抒情/情歌 Ballad",
       "genreConfidence": 0.85
     },
