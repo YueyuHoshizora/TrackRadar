@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:30:44.974+08:00",
+  "updatedAt": "2026-12-24T09:35:43.215+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -289,30 +289,30 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "9a7OEE22f5U",
-        "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-        "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-        "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-        "durationSeconds": 136,
-        "publishedAt": "2026-12-05T19:22:41.000+08:00",
-        "fetchedAt": "2026-12-24T08:50:30.312+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.64
+        "videoId": "S2x9sVDBfcA",
+        "title": "失去你之後，連呼吸都會痛｜《降落在沒有你的星球》｜傷心情歌｜Official MV｜官方動態歌詞｜失重漫遊專輯",
+        "url": "https://www.youtube.com/watch?v=S2x9sVDBfcA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/S2x9sVDBfcA/maxresdefault.webp",
+        "durationSeconds": 207,
+        "publishedAt": "2026-10-09T10:03:59.000+08:00",
+        "fetchedAt": "2026-12-24T09:35:31.163+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 1
       }
     },
     {
       "channelId": "UCfHGjnH3G-Gwjh9kj281FZQ",
       "channelTitle": "Savage Canary Nova ",
       "latestVideo": {
-        "videoId": "hXzdwka04ZE",
-        "title": "「一笠遮天，一身渡夜」🌙｜《影渡町異聞：黑笠藏月》｜異聞最終章｜日式武俠・原創歌曲Savage Canary Nova",
-        "url": "https://www.youtube.com/watch?v=hXzdwka04ZE",
-        "thumbnail": "https://i.ytimg.com/vi/hXzdwka04ZE/maxresdefault.jpg",
-        "durationSeconds": 379,
-        "publishedAt": "2026-11-24T22:11:50.000+08:00",
-        "fetchedAt": "2026-12-24T09:30:32.122+08:00",
+        "videoId": "TfonyavXfJM",
+        "title": "「月光能照亮長街，卻未必能照透人心。」｜影渡町傳說 — 月有盲處｜Original Song ｜ Savage Canary Nova",
+        "url": "https://www.youtube.com/watch?v=TfonyavXfJM",
+        "thumbnail": "https://i.ytimg.com/vi_webp/TfonyavXfJM/maxresdefault.webp",
+        "durationSeconds": 309,
+        "publishedAt": "2026-12-01T09:43:33.000+08:00",
+        "fetchedAt": "2026-12-24T09:35:32.341+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.63
+        "genreConfidence": 0.46
       }
     },
     {
@@ -364,15 +364,15 @@
       "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
       "channelTitle": "迷路的宇宙人",
       "latestVideo": {
-        "videoId": "eThegsgcWkE",
-        "title": "像從沒被愛｜迷宇 Lost Alien《等你一句話》Official Video",
-        "url": "https://www.youtube.com/watch?v=eThegsgcWkE",
-        "thumbnail": "https://i.ytimg.com/vi/eThegsgcWkE/maxresdefault.jpg",
-        "durationSeconds": 230,
-        "publishedAt": "2026-11-08T18:14:45.000+08:00",
-        "fetchedAt": "2026-12-24T09:30:32.631+08:00",
+        "videoId": "82QgWZVN3dQ",
+        "title": "你說愛就像迷宮，我卻學會安靜地錯過｜迷宇 Lost Alien《線索》Official Video",
+        "url": "https://www.youtube.com/watch?v=82QgWZVN3dQ",
+        "thumbnail": "https://i.ytimg.com/vi/82QgWZVN3dQ/maxresdefault.jpg",
+        "durationSeconds": 209,
+        "publishedAt": "2026-09-09T16:01:23.000+08:00",
+        "fetchedAt": "2026-12-24T09:35:34.280+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.67
+        "genreConfidence": 0.57
       }
     },
     {
