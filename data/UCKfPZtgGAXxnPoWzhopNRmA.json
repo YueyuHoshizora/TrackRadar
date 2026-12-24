@@ -1,19 +1,25 @@
 {
   "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
   "channelTitle": "Breathe And Be",
-  "lastUpdated": "2026-12-24T21:50:33.709+08:00",
+  "lastUpdated": "2026-12-24T22:25:31.910+08:00",
   "latestVideo": {
-    "videoId": "9a7OEE22f5U",
-    "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
-    "url": "https://www.youtube.com/watch?v=9a7OEE22f5U",
-    "thumbnail": "https://i.ytimg.com/vi_webp/9a7OEE22f5U/maxresdefault.webp",
-    "durationSeconds": 136,
-    "publishedAt": "2026-12-05T19:22:41.000+08:00",
-    "fetchedAt": "2026-12-24T21:50:33.086+08:00",
-    "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.62
+    "videoId": "pCIOIjPX5sw",
+    "title": "《學不會忘》「忘」寫著寫著，就變成了「想」｜動態歌詞 Lyric Video",
+    "url": "https://www.youtube.com/watch?v=pCIOIjPX5sw",
+    "thumbnail": "https://i.ytimg.com/vi/pCIOIjPX5sw/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGH8gQCgrMA8=&rs=AOn4CLB_7pvs2HuIz9x0zlWbLNg7U72o0Q",
+    "durationSeconds": 247,
+    "publishedAt": "2026-12-24T22:20:33.000+08:00",
+    "fetchedAt": "2026-12-24T22:25:31.145+08:00",
+    "genre": "抒情/情歌 Ballad",
+    "genreConfidence": 0.71
   },
   "allVideoIds": [
+    {
+      "videoId": "pCIOIjPX5sw",
+      "title": "《學不會忘》「忘」寫著寫著，就變成了「想」｜動態歌詞 Lyric Video",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.71
+    },
     {
       "videoId": "8XjFi9mZFsA",
       "title": "ALI-ABBA! \"Do You Think Elvis Is Still Alive?\" — Jensen Huang Senate Hearing Meme Remix (NVDL ±60%)",
