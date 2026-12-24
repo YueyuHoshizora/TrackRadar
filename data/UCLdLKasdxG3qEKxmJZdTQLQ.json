@@ -1,7 +1,7 @@
 {
   "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
   "channelTitle": "璃煙",
-  "lastUpdated": "2026-12-24T15:05:35.421+08:00",
+  "lastUpdated": "2026-12-24T15:15:37.336+08:00",
   "latestVideo": {
     "videoId": "k5tvGdT4VQU",
     "title": "《完美情人：Thoth》1～8集合集｜真的有完美情人嗎？｜百合短劇",
@@ -15,16 +15,16 @@
   },
   "allVideoIds": [
     {
-      "videoId": "k5tvGdT4VQU",
-      "title": "《完美情人：Thoth》1～8集合集｜真的有完美情人嗎？｜百合短劇",
-      "genre": "其他/無法判斷 Other",
-      "genreConfidence": 0.95
-    },
-    {
       "videoId": "2jH79gbZSVo",
       "title": "璃煙音樂台❄️虛擬主持人時晨曦陪你聽歌聊天・歡迎點歌～｜金勾杯與雪夜來信",
       "genre": "其他/無法判斷 Other",
       "genreConfidence": 0.6
+    },
+    {
+      "videoId": "k5tvGdT4VQU",
+      "title": "《完美情人：Thoth》1～8集合集｜真的有完美情人嗎？｜百合短劇",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.95
     },
     {
       "videoId": "z-4zXx8Ihzc",
@@ -34,7 +34,7 @@
     },
     {
       "videoId": "h7OOjxZFpgk",
-      "title": "《老衲的聖誕劫》🎄 空山和尚 × 九黎月 × 璃煙｜聖誕聯動原創曲｜PixAI Studio 動畫 MV",
+      "title": "三隻狐狸闖進寺廟過聖誕，和尚崩潰了🤣《老衲的聖誕劫》｜空山和尚 × 九黎月 × 璃煙｜聖誕聯動原創曲｜PixAI Studio",
       "genre": "動漫/ACG",
       "genreConfidence": 0.53
     },
