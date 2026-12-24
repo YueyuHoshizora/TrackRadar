@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:05:41.565+08:00",
+  "updatedAt": "2026-12-25T02:10:43.092+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -35,15 +35,15 @@
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
       "channelTitle": "COYA可夜",
       "latestVideo": {
-        "videoId": "gkR7bOzDAh0",
-        "title": "40分鍾合輯｜十殿閻羅降世！十王審判人間善惡｜《神鬼誌2 十殿》｜暗黑新國風・東方神話原創音樂｜可夜｜Official MV",
-        "url": "https://www.youtube.com/watch?v=gkR7bOzDAh0",
-        "thumbnail": "https://i.ytimg.com/vi/gkR7bOzDAh0/maxresdefault.jpg",
-        "durationSeconds": 2358,
-        "publishedAt": "2026-12-21T09:45:13.000+08:00",
-        "fetchedAt": "2026-12-24T21:50:25.789+08:00",
+        "videoId": "HXiIOom88D4",
+        "title": "「喊得最兇的那一套，往往才是最該挨的一敲。」⚖️｜《巧言》｜Zoe.G x 可夜｜新國風｜Official MV｜人性諷刺｜活地獄",
+        "url": "https://www.youtube.com/watch?v=HXiIOom88D4",
+        "thumbnail": "https://i.ytimg.com/vi/HXiIOom88D4/maxresdefault.jpg",
+        "durationSeconds": 222,
+        "publishedAt": "2026-12-13T09:45:24.000+08:00",
+        "fetchedAt": "2026-12-25T02:10:25.229+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 1
+        "genreConfidence": 0.99
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-24T21:50:31.485+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.65
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-25T02:10:31.430+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.34
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "k5tvGdT4VQU",
-        "title": "《完美情人：Thoth》1～8集合集｜真的有完美情人嗎？｜百合短劇",
-        "url": "https://www.youtube.com/watch?v=k5tvGdT4VQU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/k5tvGdT4VQU/maxresdefault.webp",
-        "durationSeconds": 1380,
-        "publishedAt": "2026-12-24T11:01:29.000+08:00",
-        "fetchedAt": "2026-12-24T22:20:33.946+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.96
+        "videoId": "h7OOjxZFpgk",
+        "title": "《老衲的聖誕劫》🎄 空山和尚 × 九黎月 × 璃煙｜聖誕聯動原創曲｜PixAI Studio 動畫 MV",
+        "url": "https://www.youtube.com/watch?v=h7OOjxZFpgk",
+        "thumbnail": "https://i.ytimg.com/vi/h7OOjxZFpgk/maxresdefault.jpg",
+        "durationSeconds": 264,
+        "publishedAt": "2026-12-22T13:15:16.000+08:00",
+        "fetchedAt": "2026-12-25T02:10:36.943+08:00",
+        "genre": "動漫/ACG",
+        "genreConfidence": 0.53
       }
     },
     {
