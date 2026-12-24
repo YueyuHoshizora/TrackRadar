@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T13:40:45.469+08:00",
+  "updatedAt": "2026-12-24T13:45:44.579+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
-      "channelTitle": "Yu Starry Music",
+      "channelTitle": "語音星空",
       "latestVideo": {
         "videoId": "JJ0gyJVTDrk",
         "title": "見面不一定要有答案，今天已經很好｜《微笑停在這裡》｜Yu Stellar｜星語",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "Jm-W2cpjUsA",
-        "title": "💔你高興就好（純聽歌向・留言關閉）｜送不出去的在乎｜連自己都覺得好笑|孤單這種事|慢慢習慣就好了| #傷心痛哭歌曲",
-        "url": "https://www.youtube.com/watch?v=Jm-W2cpjUsA",
-        "thumbnail": "https://i.ytimg.com/vi_webp/Jm-W2cpjUsA/maxresdefault.webp",
-        "durationSeconds": 259,
-        "publishedAt": "2026-12-22T16:57:12.000+08:00",
-        "fetchedAt": "2026-12-24T13:25:26.866+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "videoId": "K8VvgmjHbnw",
+        "title": "🔥《原諒我的罪》｜佔有是不是一種罪?｜明日邊界 2147｜璃沫 × 予安｜科幻音樂微電影 FORGIVE MY SIN(Office MV)",
+        "url": "https://www.youtube.com/watch?v=K8VvgmjHbnw",
+        "thumbnail": "https://i.ytimg.com/vi/K8VvgmjHbnw/maxresdefault.jpg",
+        "durationSeconds": 237,
+        "publishedAt": "2026-12-14T20:00:03.000+08:00",
+        "fetchedAt": "2026-12-24T13:45:27.668+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.37
       }
     },
     {
@@ -304,15 +304,15 @@
       "channelId": "UCfHGjnH3G-Gwjh9kj281FZQ",
       "channelTitle": "Savage Canary Nova ",
       "latestVideo": {
-        "videoId": "TfonyavXfJM",
-        "title": "「月光能照亮長街，卻未必能照透人心。」｜影渡町傳說 — 月有盲處｜Original Song ｜ Savage Canary Nova",
-        "url": "https://www.youtube.com/watch?v=TfonyavXfJM",
-        "thumbnail": "https://i.ytimg.com/vi_webp/TfonyavXfJM/maxresdefault.webp",
-        "durationSeconds": 309,
-        "publishedAt": "2026-12-01T09:43:33.000+08:00",
-        "fetchedAt": "2026-12-24T13:40:31.006+08:00",
+        "videoId": "Wf3w0xN9Xvw",
+        "title": "「規矩若天天都要改，那就不叫規矩，叫心情。」｜今日規矩｜古風說書・人性諷刺｜Savage Canary Nova",
+        "url": "https://www.youtube.com/watch?v=Wf3w0xN9Xvw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Wf3w0xN9Xvw/maxresdefault.webp",
+        "durationSeconds": 225,
+        "publishedAt": "2026-12-18T23:16:20.000+08:00",
+        "fetchedAt": "2026-12-24T13:45:31.817+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.43
+        "genreConfidence": 0.81
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "kqqog0Y8zTE",
-        "title": "The Town That Wheeled Away",
-        "url": "https://www.youtube.com/watch?v=kqqog0Y8zTE",
-        "thumbnail": "https://i.ytimg.com/vi/kqqog0Y8zTE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGB0gRih_MA8=&rs=AOn4CLD7a3RvMWofN-K2N_vkXEijyp5Bow",
-        "durationSeconds": 160,
-        "publishedAt": "2026-12-23T00:58:11.000+08:00",
-        "fetchedAt": "2026-12-24T13:40:41.032+08:00",
+        "videoId": "Of9nNZRiHkc",
+        "title": "Receiver on the Floor",
+        "url": "https://www.youtube.com/watch?v=Of9nNZRiHkc",
+        "thumbnail": "https://i.ytimg.com/vi/Of9nNZRiHkc/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGHIgVyguMA8=&rs=AOn4CLCk86Kk_HvjVjfS1MygzekOVYHwcw",
+        "durationSeconds": 175,
+        "publishedAt": "2026-12-23T00:57:30.000+08:00",
+        "fetchedAt": "2026-12-24T13:45:39.628+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.58
+        "genreConfidence": 0.63
       }
     },
     {
