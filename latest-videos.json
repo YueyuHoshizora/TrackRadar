@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:15:45.044+08:00",
+  "updatedAt": "2026-12-24T13:20:41.707+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "Jm-W2cpjUsA",
-        "title": "💔你高興就好（純聽歌向・留言關閉）｜送不出去的在乎｜連自己都覺得好笑|孤單這種事|慢慢習慣就好了| #傷心痛哭歌曲",
-        "url": "https://www.youtube.com/watch?v=Jm-W2cpjUsA",
-        "thumbnail": "https://i.ytimg.com/vi_webp/Jm-W2cpjUsA/maxresdefault.webp",
-        "durationSeconds": 259,
-        "publishedAt": "2026-12-22T16:57:12.000+08:00",
-        "fetchedAt": "2026-12-24T13:15:27.027+08:00",
+        "videoId": "HZMO27XCqhM",
+        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
+        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
+        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/maxresdefault.jpg",
+        "durationSeconds": 295,
+        "publishedAt": "2026-12-04T20:56:37.000+08:00",
+        "fetchedAt": "2026-12-24T13:20:27.301+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.98
+        "genreConfidence": 0.67
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-24T11:40:28.697+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.64
+        "videoId": "vUD5_RD0huI",
+        "title": "超人拯救世界，操人毀了我的週末《超人與操人》｜職場吐槽歌",
+        "url": "https://www.youtube.com/watch?v=vUD5_RD0huI",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vUD5_RD0huI/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2026-11-06T17:00:36.000+08:00",
+        "fetchedAt": "2026-12-24T13:20:30.280+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.31
       }
     },
     {
@@ -499,15 +499,15 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "6OeMWeyz46c",
-        "title": "別再舊帳重提(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=6OeMWeyz46c",
-        "thumbnail": "https://i.ytimg.com/vi/6OeMWeyz46c/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYAC_gmKAgwIABABGGUgTyhDMA8=&rs=AOn4CLBRztOxCCQaSsZ2FKl5_GYaIIATYA",
-        "durationSeconds": 69,
-        "publishedAt": "2026-12-21T20:00:16.000+08:00",
-        "fetchedAt": "2026-12-24T09:40:35.899+08:00",
+        "videoId": "1PbjJmSVtGE",
+        "title": "【完整版】別再舊帳重提(玥小岑Yueh-tsen)｜舊事不必再提舊人不必再記【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=1PbjJmSVtGE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1PbjJmSVtGE/maxresdefault.webp",
+        "durationSeconds": 227,
+        "publishedAt": "2026-12-21T19:30:14.000+08:00",
+        "fetchedAt": "2026-12-24T13:20:38.441+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.37
+        "genreConfidence": 0.67
       }
     },
     {
