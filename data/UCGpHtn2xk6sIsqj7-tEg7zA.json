@@ -1,7 +1,7 @@
 {
   "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
   "channelTitle": "ChillVibes",
-  "lastUpdated": "2026-12-22T22:50:30.785+08:00",
+  "lastUpdated": "2026-12-25T21:01:01.599+08:00",
   "latestVideo": {
     "videoId": "3J6cgNPZ0kE",
     "title": "一律視為仰望｜你越想定義我，我越活得不一樣【華語  × K-Pop｜Official Music Video】｜不再討好・停止內耗・找回自信",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.87
   },
   "allVideoIds": [
+    {
+      "videoId": "1laoSbPAvsQ",
+      "title": "暫時，別急著回到日常｜給自己喘口氣，好嗎？【華語 City Pop × Chill R&B｜Official Music Video】",
+      "genre": "R&B/Soul",
+      "genreConfidence": 0.93
+    },
     {
       "videoId": "3J6cgNPZ0kE",
       "title": "一律視為仰望｜你越想定義我，我越活得不一樣【華語  × K-Pop｜Official Music Video】｜不再討好・停止內耗・找回自信",
