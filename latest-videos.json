@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:11:14.801+08:00",
+  "updatedAt": "2026-12-26T07:16:15.584+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -304,15 +304,15 @@
       "channelId": "UCfHGjnH3G-Gwjh9kj281FZQ",
       "channelTitle": "Savage Canary Nova ",
       "latestVideo": {
-        "videoId": "TfonyavXfJM",
-        "title": "「月光能照亮長街，卻未必能照透人心。」｜影渡町傳說 — 月有盲處｜Original Song ｜ Savage Canary Nova",
-        "url": "https://www.youtube.com/watch?v=TfonyavXfJM",
-        "thumbnail": "https://i.ytimg.com/vi_webp/TfonyavXfJM/maxresdefault.webp",
-        "durationSeconds": 309,
-        "publishedAt": "2026-12-01T09:43:33.000+08:00",
-        "fetchedAt": "2026-12-26T02:01:04.630+08:00",
+        "videoId": "Wf3w0xN9Xvw",
+        "title": "「規矩若天天都要改，那就不叫規矩，叫心情。」｜今日規矩｜古風說書・人性諷刺｜Savage Canary Nova",
+        "url": "https://www.youtube.com/watch?v=Wf3w0xN9Xvw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Wf3w0xN9Xvw/maxresdefault.webp",
+        "durationSeconds": 225,
+        "publishedAt": "2026-12-18T23:16:20.000+08:00",
+        "fetchedAt": "2026-12-26T07:16:02.409+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.43
+        "genreConfidence": 0.81
       }
     },
     {
