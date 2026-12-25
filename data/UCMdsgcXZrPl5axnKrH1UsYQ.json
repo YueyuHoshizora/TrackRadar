@@ -1,7 +1,7 @@
 {
   "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
   "channelTitle": "修卡迪特AI_創作",
-  "lastUpdated": "2026-12-15T20:00:36.986+08:00",
+  "lastUpdated": "2026-12-25T13:45:26.358+08:00",
   "latestVideo": {
     "videoId": "geJb4328EYg",
     "title": "A4URA – I'll Catch the Snow for You | Official Christmas Music Video",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.29
   },
   "allVideoIds": [
+    {
+      "videoId": "325C___uI68",
+      "title": "A4URA – I'll Catch the Snow for You  #a4ura #aivideo #ai女團",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.53
+    },
     {
       "videoId": "geJb4328EYg",
       "title": "A4URA – I'll Catch the Snow for You | Official Christmas Music Video",
