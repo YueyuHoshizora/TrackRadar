@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:35:44.405+08:00",
+  "updatedAt": "2026-12-25T13:40:40.641+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "hF1IEK3jAP8",
-        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
-        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
-        "durationSeconds": 205,
-        "publishedAt": "2026-11-30T18:00:01.000+08:00",
-        "fetchedAt": "2026-12-25T07:50:29.776+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.67
+        "videoId": "vVzqUKH6Z4c",
+        "title": "一滴水，也能匯成洋流《小水滴》｜台灣加油！🇹🇼",
+        "url": "https://www.youtube.com/watch?v=vVzqUKH6Z4c",
+        "thumbnail": "https://i.ytimg.com/vi_webp/vVzqUKH6Z4c/maxresdefault.webp",
+        "durationSeconds": 224,
+        "publishedAt": "2026-11-02T12:00:23.000+08:00",
+        "fetchedAt": "2026-12-25T13:40:29.628+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.69
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "k5tvGdT4VQU",
-        "title": "《完美情人：Thoth》1～8集合集｜真的有完美情人嗎？｜百合短劇",
-        "url": "https://www.youtube.com/watch?v=k5tvGdT4VQU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/k5tvGdT4VQU/maxresdefault.webp",
-        "durationSeconds": 1380,
-        "publishedAt": "2026-12-24T11:01:29.000+08:00",
-        "fetchedAt": "2026-12-25T12:45:38.307+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.96
+        "videoId": "ZpdTmkhEdvQ",
+        "title": "藏紅妝｜第51集：師父的女兒，真的是她？",
+        "url": "https://www.youtube.com/watch?v=ZpdTmkhEdvQ",
+        "thumbnail": "https://i.ytimg.com/vi/ZpdTmkhEdvQ/maxresdefault.jpg",
+        "durationSeconds": 167,
+        "publishedAt": "2026-12-19T15:00:50.000+08:00",
+        "fetchedAt": "2026-12-25T13:40:34.405+08:00",
+        "genre": "古風/國風 Chinese Style",
+        "genreConfidence": 0.49
       }
     },
     {
@@ -484,15 +484,15 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "-7EY94pwVCY",
-        "title": "《沒有你的聖誕》沒有你的聖誕，連雪都變得孤單 ❄️ 達絲琪｜聖誕特別企劃 × Christmas Pop【Official Music Video】",
-        "url": "https://www.youtube.com/watch?v=-7EY94pwVCY",
-        "thumbnail": "https://i.ytimg.com/vi/-7EY94pwVCY/maxresdefault.jpg",
-        "durationSeconds": 279,
-        "publishedAt": "2026-12-14T19:00:22.000+08:00",
-        "fetchedAt": "2026-12-25T13:35:39.953+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.94
+        "videoId": "LEFXQLxeRCU",
+        "title": "《有妳就不怕》有妳就不怕，我們一起闖天涯 💕 達絲琪 × 玥小岑｜J-Pop Rock × 青春友情【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=LEFXQLxeRCU",
+        "thumbnail": "https://i.ytimg.com/vi_webp/LEFXQLxeRCU/maxresdefault.webp",
+        "durationSeconds": 269,
+        "publishedAt": "2026-12-18T19:00:18.000+08:00",
+        "fetchedAt": "2026-12-25T13:40:36.642+08:00",
+        "genre": "搖滾 Rock",
+        "genreConfidence": 0.65
       }
     },
     {
