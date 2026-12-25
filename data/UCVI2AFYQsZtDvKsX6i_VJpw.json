@@ -1,7 +1,7 @@
 {
   "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
   "channelTitle": "橙雨",
-  "lastUpdated": "2026-12-25T10:10:37.217+08:00",
+  "lastUpdated": "2026-12-25T20:46:10.490+08:00",
   "latestVideo": {
     "videoId": "LVYjXBrpaBY",
     "title": "《天使與惡魔的對白》歌詞雙羽舞動完整版｜橙雨 chengyu",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.62
   },
   "allVideoIds": [
+    {
+      "videoId": "MeH5o19iCZQ",
+      "title": "《橙雨的幻想日記》歌詞完整版｜橙雨 chengyu",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.8
+    },
     {
       "videoId": "LVYjXBrpaBY",
       "title": "《天使與惡魔的對白》歌詞雙羽舞動完整版｜橙雨 chengyu",
