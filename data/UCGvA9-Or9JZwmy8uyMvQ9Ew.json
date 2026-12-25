@@ -1,7 +1,7 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-22T11:20:29.813+08:00",
+  "lastUpdated": "2026-12-25T11:30:31.389+08:00",
   "latestVideo": {
     "videoId": "ug84qxophD8",
     "title": "《聖誕夜想你》｜Merry Merry Christmas想你想你🎄聖誕最甜抒情歌，副歌一聽就洗腦｜予安YUAN",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.97
   },
   "allVideoIds": [
+    {
+      "videoId": "pL88eKMBDcs",
+      "title": "《愛在冬天裡》｜愛在冬天裡雪花落下來❄️女聲抒情歌，副歌一聽就心動｜予安YUAN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "ug84qxophD8",
       "title": "《聖誕夜想你》｜Merry Merry Christmas想你想你🎄聖誕最甜抒情歌，副歌一聽就洗腦｜予安YUAN",
