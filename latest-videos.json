@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:46:14.746+08:00",
+  "updatedAt": "2026-12-25T21:51:15.854+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -184,15 +184,15 @@
       "channelId": "UCGpHtn2xk6sIsqj7-tEg7zA",
       "channelTitle": "ChillVibes",
       "latestVideo": {
-        "videoId": "3J6cgNPZ0kE",
-        "title": "一律視為仰望｜你越想定義我，我越活得不一樣【華語  × K-Pop｜Official Music Video】｜不再討好・停止內耗・找回自信",
-        "url": "https://www.youtube.com/watch?v=3J6cgNPZ0kE",
-        "thumbnail": "https://i.ytimg.com/vi_webp/3J6cgNPZ0kE/maxresdefault.webp",
-        "durationSeconds": 228,
-        "publishedAt": "2026-12-22T21:00:38.000+08:00",
-        "fetchedAt": "2026-12-22T22:50:29.671+08:00",
-        "genre": "流行 Pop",
-        "genreConfidence": 0.87
+        "videoId": "mJssV9t9PTo",
+        "title": "訊號收不到的地方｜今晚先不回答，讓自己安靜一下【華語電子 Chill Pop｜Official Music Video】｜兜風・獨處・放空",
+        "url": "https://www.youtube.com/watch?v=mJssV9t9PTo",
+        "thumbnail": "https://i.ytimg.com/vi_webp/mJssV9t9PTo/maxresdefault.webp",
+        "durationSeconds": 233,
+        "publishedAt": "2026-12-04T21:00:39.000+08:00",
+        "fetchedAt": "2026-12-25T21:50:59.618+08:00",
+        "genre": "電子 Electronic",
+        "genreConfidence": 0.96
       }
     },
     {
@@ -244,15 +244,15 @@
       "channelId": "UCX-yDZrgJr3_JZDft-VUsrw",
       "channelTitle": "田井魚",
       "latestVideo": {
-        "videoId": "mYSZrB4YBmc",
-        "title": "那晚如果有人先低頭，我們會不會還在一起《錯過的珍愛》｜男女對唱情歌",
-        "url": "https://www.youtube.com/watch?v=mYSZrB4YBmc",
-        "thumbnail": "https://i.ytimg.com/vi_webp/mYSZrB4YBmc/maxresdefault.webp",
-        "durationSeconds": 240,
-        "publishedAt": "2026-10-29T00:00:35.000+08:00",
-        "fetchedAt": "2026-12-25T15:06:02.157+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "videoId": "hF1IEK3jAP8",
+        "title": "只要我們齊心，未來就能更好《光塑新界》｜正能量勵志歌曲",
+        "url": "https://www.youtube.com/watch?v=hF1IEK3jAP8",
+        "thumbnail": "https://i.ytimg.com/vi_webp/hF1IEK3jAP8/maxresdefault.webp",
+        "durationSeconds": 205,
+        "publishedAt": "2026-11-30T18:00:01.000+08:00",
+        "fetchedAt": "2026-12-25T21:51:00.245+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.64
       }
     },
     {
@@ -334,13 +334,13 @@
       "channelId": "UCrEwP2D4GSuahg3la3Lbprw",
       "channelTitle": "弦斷誰聽",
       "latestVideo": {
-        "videoId": "rOIk8SPHtTs",
-        "title": "【古風OST】《天下與我何干》｜絕美紅顏宿命覺醒！貂蟬 奉命入局卻動了真心，極致虐心必聽單曲循環｜#傷感歌單｜弦斷誰聽",
-        "url": "https://www.youtube.com/watch?v=rOIk8SPHtTs",
-        "thumbnail": "https://i.ytimg.com/vi_webp/rOIk8SPHtTs/maxresdefault.webp",
-        "durationSeconds": 217,
-        "publishedAt": "2026-12-07T18:30:38.000+08:00",
-        "fetchedAt": "2026-12-25T19:16:03.636+08:00",
+        "videoId": "Kh8RRtIVBtk",
+        "title": "【虐心古風】《酒醒還是想你》🍶｜你不知道的李清照 超好聽到心疼！原來最深不是別離，是往後事事都少了你｜#古風音樂OST｜弦斷誰聽",
+        "url": "https://www.youtube.com/watch?v=Kh8RRtIVBtk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Kh8RRtIVBtk/maxresdefault.webp",
+        "durationSeconds": 222,
+        "publishedAt": "2026-12-25T18:30:10.000+08:00",
+        "fetchedAt": "2026-12-25T21:51:03.797+08:00",
         "genre": "古風/國風 Chinese Style",
         "genreConfidence": 1
       }
