@@ -1,7 +1,7 @@
 {
   "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
   "channelTitle": "筠芙得利",
-  "lastUpdated": "2026-12-26T13:16:01.492+08:00",
+  "lastUpdated": "2026-12-26T17:31:02.042+08:00",
   "latestVideo": {
     "videoId": "7GCLJWAyGzo",
     "title": "台語大帝國｜《你遐爾愛伊》紀時宇｜明明還愛著，卻假裝沒事的台語情歌｜2000年代經典KTV風台語情歌｜筠芙得利【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.98
   },
   "allVideoIds": [
+    {
+      "videoId": "ICjK7OX5REA",
+      "title": "📀 台語大帝國｜《李多娜》12首人氣台語歌精選合輯 第2輯｜就知道你還聽不夠！近40分鐘舞曲、情歌與態度一次聽｜筠芙得利",
+      "genre": "流行 Pop",
+      "genreConfidence": 0.62
+    },
     {
       "videoId": "ZWk768Nt8Fo",
       "title": "台語大帝國｜三太子《風火輪轉起來》｜電音三太子 × 台語廟會電音｜嗩吶鑼鼓炸全場！｜你跳一擺！我跳兩擺！｜筠芙得利【Official MV】",
