@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:56:15.750+08:00",
+  "updatedAt": "2026-12-26T18:01:15.915+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -110,15 +110,15 @@
       "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
       "channelTitle": "Zoe. G",
       "latestVideo": {
-        "videoId": "MQfj5TQaAFs",
-        "title": "就算沒有明天，也要盛開一夜｜《盛開一夜》- Zoe. G - 我是ZOE｜明知會灼傷還是靠近的歌｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
-        "url": "https://www.youtube.com/watch?v=MQfj5TQaAFs",
-        "thumbnail": "https://i.ytimg.com/vi/MQfj5TQaAFs/maxresdefault.jpg",
-        "durationSeconds": 195,
-        "publishedAt": "2026-11-30T12:00:00.000+08:00",
-        "fetchedAt": "2026-12-26T17:50:59.076+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.68
+        "videoId": "pjjIZ71sKj8",
+        "title": "沒說出口的話，壓進袖中線｜《袖中線》- Zoe. G - 我是ZOE｜新古風 R&B｜動態歌詞 MV【Official Lyric Video】｜Zoe.G 中文原創單曲",
+        "url": "https://www.youtube.com/watch?v=pjjIZ71sKj8",
+        "thumbnail": "https://i.ytimg.com/vi/pjjIZ71sKj8/maxresdefault.jpg",
+        "durationSeconds": 202,
+        "publishedAt": "2026-12-11T14:05:29.000+08:00",
+        "fetchedAt": "2026-12-26T18:00:58.083+08:00",
+        "genre": "R&B/Soul",
+        "genreConfidence": 0.49
       }
     },
     {
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "A0y3TPd1PQg",
-        "title": "妳睡著了，我就多坐一站｜華語情歌 Playlist・16 分鐘 GL 音樂電影《再坐一站》Vol.03｜霧月 Xiaoloulou",
-        "url": "https://www.youtube.com/watch?v=A0y3TPd1PQg",
-        "thumbnail": "https://i.ytimg.com/vi/A0y3TPd1PQg/maxresdefault.jpg?v=6b2bc348",
-        "durationSeconds": 959,
-        "publishedAt": "2026-12-24T12:00:07.000+08:00",
-        "fetchedAt": "2026-12-24T13:15:34.392+08:00",
+        "videoId": "f5eL2uHK6eg",
+        "title": "那天，妳沒按下快門《陽光是心的倒影》｜華語療癒抒情歌｜霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=f5eL2uHK6eg",
+        "thumbnail": "https://i.ytimg.com/vi/f5eL2uHK6eg/maxresdefault.jpg?v=6b2e797c",
+        "durationSeconds": 253,
+        "publishedAt": "2026-12-26T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-26T18:01:05.553+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "genreConfidence": 1
       }
     },
     {
