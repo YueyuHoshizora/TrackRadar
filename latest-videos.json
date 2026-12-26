@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:01:15.915+08:00",
+  "updatedAt": "2026-12-26T18:06:15.923+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -304,15 +304,15 @@
       "channelId": "UCfHGjnH3G-Gwjh9kj281FZQ",
       "channelTitle": "Savage Canary Nova ",
       "latestVideo": {
-        "videoId": "Wf3w0xN9Xvw",
-        "title": "「規矩若天天都要改，那就不叫規矩，叫心情。」｜今日規矩｜古風說書・人性諷刺｜Savage Canary Nova",
-        "url": "https://www.youtube.com/watch?v=Wf3w0xN9Xvw",
-        "thumbnail": "https://i.ytimg.com/vi_webp/Wf3w0xN9Xvw/maxresdefault.webp",
-        "durationSeconds": 225,
-        "publishedAt": "2026-12-18T23:16:20.000+08:00",
-        "fetchedAt": "2026-12-26T07:16:02.409+08:00",
+        "videoId": "hXzdwka04ZE",
+        "title": "「一笠遮天，一身渡夜」🌙｜《影渡町異聞：黑笠藏月》｜異聞最終章｜日式武俠・原創歌曲Savage Canary Nova",
+        "url": "https://www.youtube.com/watch?v=hXzdwka04ZE",
+        "thumbnail": "https://i.ytimg.com/vi/hXzdwka04ZE/maxresdefault.jpg",
+        "durationSeconds": 379,
+        "publishedAt": "2026-11-24T22:11:50.000+08:00",
+        "fetchedAt": "2026-12-26T18:06:04.023+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.81
+        "genreConfidence": 0.62
       }
     },
     {
@@ -439,15 +439,15 @@
       "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
       "channelTitle": "璃煙",
       "latestVideo": {
-        "videoId": "ZpdTmkhEdvQ",
-        "title": "藏紅妝｜第51集：師父的女兒，真的是她？",
-        "url": "https://www.youtube.com/watch?v=ZpdTmkhEdvQ",
-        "thumbnail": "https://i.ytimg.com/vi/ZpdTmkhEdvQ/maxresdefault.jpg",
-        "durationSeconds": 167,
-        "publishedAt": "2026-12-19T15:00:50.000+08:00",
-        "fetchedAt": "2026-12-25T13:40:34.405+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.49
+        "videoId": "sEXHVuoaFmk",
+        "title": "《完美情人：Thoth》EP05｜誰允許妳幫我寄信的？",
+        "url": "https://www.youtube.com/watch?v=sEXHVuoaFmk",
+        "thumbnail": "https://i.ytimg.com/vi_webp/sEXHVuoaFmk/maxresdefault.webp",
+        "durationSeconds": 178,
+        "publishedAt": "2026-12-20T21:13:04.000+08:00",
+        "fetchedAt": "2026-12-26T18:06:08.246+08:00",
+        "genre": "其他/無法判斷 Other",
+        "genreConfidence": 0.82
       }
     },
     {
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "yBtgKMxt3lQ",
-        "title": "MERRY CHRISTMAS  ♡ 聖誕快樂 ｜ 空音 Sorane《九十三面鏡》｜鏡裡沒有你，我才看見自己｜93 首歌・七章副歌合輯 ♡ 移動端版",
-        "url": "https://www.youtube.com/watch?v=yBtgKMxt3lQ",
-        "thumbnail": "https://i.ytimg.com/vi/yBtgKMxt3lQ/maxresdefault.jpg",
-        "durationSeconds": 2960,
-        "publishedAt": "2026-12-25T19:05:17.000+08:00",
-        "fetchedAt": "2026-12-26T12:51:11.508+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.27
+        "videoId": "wkrbOu5VGp8",
+        "title": "空音 Sorane《共犯》｜他要改的不是婚期，而是新娘的名字。｜粵語微電影 Official Music Video【2K】",
+        "url": "https://www.youtube.com/watch?v=wkrbOu5VGp8",
+        "thumbnail": "https://i.ytimg.com/vi/wkrbOu5VGp8/maxresdefault.jpg",
+        "durationSeconds": 319,
+        "publishedAt": "2026-12-23T03:37:52.000+08:00",
+        "fetchedAt": "2026-12-26T18:06:11.912+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.38
       }
     },
     {
