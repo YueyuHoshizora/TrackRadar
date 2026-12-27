@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-27T12:01:13.453+08:00",
+  "lastUpdated": "2026-12-27T13:06:13.322+08:00",
   "latestVideo": {
     "videoId": "f5eL2uHK6eg",
     "title": "那天，妳沒按下快門《陽光是心的倒影》｜華語療癒抒情歌｜霧月 Xiaoloulou【Official MV】",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "yubr-1wfLJY",
+      "title": "妳不在了，傘還是往妳那邊偏《傘猶偏》｜古風電子情歌｜霧月 Xiaoloulou【Official MV】",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.93
+    },
     {
       "videoId": "PlZDoQ4pA-o",
       "title": "妳一拿起相機，我就忘了怎麼笑。｜《陽光是心的倒影》換妳看我",
