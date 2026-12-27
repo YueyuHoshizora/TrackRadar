@@ -1,7 +1,7 @@
 {
   "channelId": "UCO8HFoUmglawehAj2u8j7AA",
   "channelTitle": "玥小岑Yueh-tsen",
-  "lastUpdated": "2026-12-25T18:16:09.236+08:00",
+  "lastUpdated": "2026-12-27T17:31:11.430+08:00",
   "latestVideo": {
     "videoId": "6OeMWeyz46c",
     "title": "別再舊帳重提(玥小岑Yueh-tsen)",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.35
   },
   "allVideoIds": [
+    {
+      "videoId": "FcrLMr2zk54",
+      "title": "花園搗蛋日記🌷",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.88
+    },
     {
       "videoId": "wekg2F0t2Wo",
       "title": "聖誕節禮物(岑大岳x玥小岑)",
