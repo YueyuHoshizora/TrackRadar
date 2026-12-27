@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-27T20:01:13.278+08:00",
+  "lastUpdated": "2026-12-28T00:01:15.687+08:00",
   "latestVideo": {
     "videoId": "rzBFfDEgXk8",
     "title": "The River Took the Fence",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.54
   },
   "allVideoIds": [
+    {
+      "videoId": "AtvPrrZrzpg",
+      "title": "NOZEO – A New Year in Our Pockets (Official Audio)",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.49
+    },
     {
       "videoId": "pSsYOESrhLI",
       "title": "NOZEO 04 | CHENG XUYE — Debut Teaser",
