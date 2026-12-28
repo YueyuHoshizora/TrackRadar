@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:21:15.079+08:00",
+  "updatedAt": "2026-12-28T21:26:15.510+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -199,15 +199,15 @@
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
       "channelTitle": "Aria艾莉亞",
       "latestVideo": {
-        "videoId": "UlbURuzFg4E",
-        "title": "連個名字，都沒擁有過｜《某某某》Aria艾莉亞 Official Music Video",
-        "url": "https://www.youtube.com/watch?v=UlbURuzFg4E",
-        "thumbnail": "https://i.ytimg.com/vi/UlbURuzFg4E/maxresdefault.jpg",
-        "durationSeconds": 265,
-        "publishedAt": "2026-12-24T12:00:24.000+08:00",
-        "fetchedAt": "2026-12-24T13:15:29.290+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.62
+        "videoId": "rV6HIcHTtdQ",
+        "title": "算了吧，學會及時收回喜歡｜《原來沉默就是答案》Aria艾莉亞 Official Lyric Video",
+        "url": "https://www.youtube.com/watch?v=rV6HIcHTtdQ",
+        "thumbnail": "https://i.ytimg.com/vi/rV6HIcHTtdQ/maxresdefault.jpg",
+        "durationSeconds": 213,
+        "publishedAt": "2026-10-07T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-28T21:26:00.850+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.76
       }
     },
     {
