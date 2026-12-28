@@ -1,7 +1,7 @@
 {
   "channelId": "UCLdLKasdxG3qEKxmJZdTQLQ",
   "channelTitle": "璃煙",
-  "lastUpdated": "2026-12-28T19:06:08.539+08:00",
+  "lastUpdated": "2026-12-28T19:11:07.376+08:00",
   "latestVideo": {
     "videoId": "sEXHVuoaFmk",
     "title": "《完美情人：Thoth》EP05｜誰允許妳幫我寄信的？",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.82
   },
   "allVideoIds": [
+    {
+      "videoId": "QNc3wxzP5OM",
+      "title": "《藏紅妝》51～55集合集｜一夜醉酒，醒來時枕邊已空？｜古裝百合短劇",
+      "genre": "古風/國風 Chinese Style",
+      "genreConfidence": 0.54
+    },
     {
       "videoId": "sCf2B7LimfM",
       "title": "糖葫蘆好甜！｜《藏紅妝》新年番外｜緋雪 × 徵羽｜PixAI Studio",
@@ -40,7 +46,7 @@
     },
     {
       "videoId": "h7OOjxZFpgk",
-      "title": "《老衲的聖誕劫》🎄 空山和尚 × 九黎月 × 璃煙｜聖誕聯動原創曲｜PixAI Studio 動畫 MV",
+      "title": "三隻狐狸闖進寺廟過聖誕，和尚崩潰了🤣《老衲的聖誕劫》｜空山和尚 × 九黎月 × 璃煙｜聖誕聯動原創曲｜PixAI Studio",
       "genre": "動漫/ACG",
       "genreConfidence": 0.53
     },
