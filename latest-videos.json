@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:06:14.926+08:00",
+  "updatedAt": "2026-12-28T20:11:15.792+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,13 +154,13 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "p_UUK8TElf0",
-        "title": "台語大帝國｜李多娜《聖誕快樂，平安就好》｜歡樂台語聖誕舞曲｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=p_UUK8TElf0",
-        "thumbnail": "https://i.ytimg.com/vi/p_UUK8TElf0/maxresdefault.jpg",
-        "durationSeconds": 226,
-        "publishedAt": "2026-12-23T18:45:29.000+08:00",
-        "fetchedAt": "2026-12-28T17:00:59.482+08:00",
+        "videoId": "ICjK7OX5REA",
+        "title": "📀 台語大帝國｜《李多娜》12首人氣台語歌精選合輯 第2輯｜就知道你還聽不夠！近40分鐘舞曲、情歌與態度一次聽｜筠芙得利",
+        "url": "https://www.youtube.com/watch?v=ICjK7OX5REA",
+        "thumbnail": "https://i.ytimg.com/vi/ICjK7OX5REA/maxresdefault.jpg",
+        "durationSeconds": 2320,
+        "publishedAt": "2026-12-26T17:30:32.000+08:00",
+        "fetchedAt": "2026-12-28T20:10:59.255+08:00",
         "genre": "流行 Pop",
         "genreConfidence": 0.58
       }
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "57jDB8fEqqk",
-        "title": "《土地公》｜土地公為什麼台灣到處都有？每月初二、十六「做牙」，拜的其實不是牙齒",
-        "url": "https://www.youtube.com/watch?v=57jDB8fEqqk",
-        "thumbnail": "https://i.ytimg.com/vi/57jDB8fEqqk/maxresdefault.jpg",
-        "durationSeconds": 471,
-        "publishedAt": "2026-12-23T19:00:28.000+08:00",
-        "fetchedAt": "2026-12-23T20:50:29.053+08:00",
+        "videoId": "q-2pJddj-Xk",
+        "title": "2027犯太歲的是哪幾個生肖？安太歲到底在安什麼，拜錯時間等於白拜｜台灣民俗故事",
+        "url": "https://www.youtube.com/watch?v=q-2pJddj-Xk",
+        "thumbnail": "https://i.ytimg.com/vi/q-2pJddj-Xk/maxresdefault.jpg",
+        "durationSeconds": 540,
+        "publishedAt": "2026-12-26T19:00:00.000+08:00",
+        "fetchedAt": "2026-12-28T20:10:59.649+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.95
+        "genreConfidence": 0.88
       }
     },
     {
