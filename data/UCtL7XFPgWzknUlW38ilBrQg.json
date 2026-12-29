@@ -1,7 +1,7 @@
 {
   "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
   "channelTitle": "Xiaoloulou",
-  "lastUpdated": "2026-12-28T16:01:12.658+08:00",
+  "lastUpdated": "2026-12-29T12:01:13.676+08:00",
   "latestVideo": {
     "videoId": "A0y3TPd1PQg",
     "title": "妳睡著了，我就多坐一站｜華語情歌 Playlist・16 分鐘 GL 音樂電影《再坐一站》Vol.03｜霧月 Xiaoloulou",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.99
   },
   "allVideoIds": [
+    {
+      "videoId": "7YFtDH7KrT8",
+      "title": "她在看煙火，我在看她。｜說好了，每一年。｜幾乎是永遠",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.74
+    },
     {
       "videoId": "9yX01KtcBuE",
       "title": "海那麼漂亮，妳怎麼都不拍？｜《海明年還在》露兒與霧月的日常",
