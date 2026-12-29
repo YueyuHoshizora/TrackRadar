@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:51:15.459+08:00",
+  "updatedAt": "2026-12-29T19:56:13.502+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -199,15 +199,15 @@
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
       "channelTitle": "Aria艾莉亞",
       "latestVideo": {
-        "videoId": "j290RGLI_lE",
-        "title": "看到你流淚，我的心像被撕裂啊｜《別哭我會捨不得》Aria艾莉亞 Official Lyric Video",
-        "url": "https://www.youtube.com/watch?v=j290RGLI_lE",
-        "thumbnail": "https://i.ytimg.com/vi/j290RGLI_lE/maxresdefault.jpg",
-        "durationSeconds": 245,
-        "publishedAt": "2026-09-09T12:00:02.000+08:00",
-        "fetchedAt": "2026-12-29T15:01:02.231+08:00",
+        "videoId": "rV6HIcHTtdQ",
+        "title": "算了吧，學會及時收回喜歡｜《原來沉默就是答案》Aria艾莉亞 Official Lyric Video",
+        "url": "https://www.youtube.com/watch?v=rV6HIcHTtdQ",
+        "thumbnail": "https://i.ytimg.com/vi/rV6HIcHTtdQ/maxresdefault.jpg",
+        "durationSeconds": 213,
+        "publishedAt": "2026-10-07T12:00:22.000+08:00",
+        "fetchedAt": "2026-12-29T19:55:59.825+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.97
+        "genreConfidence": 0.78
       }
     },
     {
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "gd6Gz53hig8",
-        "title": "《回來吧》｜2026最催淚K-Pop抒情神曲，副歌一出直接破防｜予安YUAN 原創歌曲",
-        "url": "https://www.youtube.com/watch?v=gd6Gz53hig8",
-        "thumbnail": "https://i.ytimg.com/vi/gd6Gz53hig8/maxresdefault.jpg",
-        "durationSeconds": 190,
-        "publishedAt": "2026-12-11T11:00:00.000+08:00",
-        "fetchedAt": "2026-12-29T17:51:01.400+08:00",
+        "videoId": "EKzuN-R9U2Q",
+        "title": "《愛到最後才懂》｜越是深愛越無法放手…一首唱出愛情遺憾的華語情歌 ❤️｜予安YUAN",
+        "url": "https://www.youtube.com/watch?v=EKzuN-R9U2Q",
+        "thumbnail": "https://i.ytimg.com/vi/EKzuN-R9U2Q/maxresdefault.jpg",
+        "durationSeconds": 243,
+        "publishedAt": "2026-12-15T11:00:05.000+08:00",
+        "fetchedAt": "2026-12-29T19:56:00.102+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.99
+        "genreConfidence": 1
       }
     },
     {
@@ -364,15 +364,15 @@
       "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
       "channelTitle": "迷路的宇宙人",
       "latestVideo": {
-        "videoId": "bOTMU8Ep3Jg",
-        "title": "小時候期待颱風，長大才懂那是別人的災難｜迷宇 Lost Alien《風漫雨長》Official Lyric Video",
-        "url": "https://www.youtube.com/watch?v=bOTMU8Ep3Jg",
-        "thumbnail": "https://i.ytimg.com/vi_webp/bOTMU8Ep3Jg/maxresdefault.webp",
-        "durationSeconds": 178,
-        "publishedAt": "2026-06-22T17:03:38.000+08:00",
-        "fetchedAt": "2026-12-29T19:36:05.724+08:00",
+        "videoId": "82QgWZVN3dQ",
+        "title": "你說愛就像迷宮，我卻學會安靜地錯過｜迷宇 Lost Alien《線索》Official Video",
+        "url": "https://www.youtube.com/watch?v=82QgWZVN3dQ",
+        "thumbnail": "https://i.ytimg.com/vi/82QgWZVN3dQ/maxresdefault.jpg",
+        "durationSeconds": 209,
+        "publishedAt": "2026-09-09T16:01:23.000+08:00",
+        "fetchedAt": "2026-12-29T19:56:05.161+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.4
+        "genreConfidence": 0.58
       }
     },
     {
