@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:46:16.465+08:00",
+  "updatedAt": "2026-12-29T17:51:17.367+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "pL88eKMBDcs",
-        "title": "《愛在冬天裡》｜愛在冬天裡雪花落下來❄️女聲抒情歌，副歌一聽就心動｜予安YUAN",
-        "url": "https://www.youtube.com/watch?v=pL88eKMBDcs",
-        "thumbnail": "https://i.ytimg.com/vi/pL88eKMBDcs/maxresdefault.jpg",
-        "durationSeconds": 213,
-        "publishedAt": "2026-12-25T11:30:21.000+08:00",
-        "fetchedAt": "2026-12-25T12:50:31.155+08:00",
+        "videoId": "gd6Gz53hig8",
+        "title": "《回來吧》｜2026最催淚K-Pop抒情神曲，副歌一出直接破防｜予安YUAN 原創歌曲",
+        "url": "https://www.youtube.com/watch?v=gd6Gz53hig8",
+        "thumbnail": "https://i.ytimg.com/vi/gd6Gz53hig8/maxresdefault.jpg",
+        "durationSeconds": 190,
+        "publishedAt": "2026-12-11T11:00:00.000+08:00",
+        "fetchedAt": "2026-12-29T17:51:01.400+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.99
       }
     },
     {
@@ -422,7 +422,7 @@
     },
     {
       "channelId": "UCfTRxp7lFW4CkK7s8-BV0eQ",
-      "channelTitle": "RE:IGN(十二弦月 | 舞月)",
+      "channelTitle": "RE:IGN",
       "latestVideo": {
         "videoId": "SQdiIjYbfnk",
         "title": "Emotional Dark R&B｜我在回憶裡失聲｜RE:IGN｜傷感 KPOP女團中文原創｜破碎情歌｜YT十二弦月 x 舞月 | Official Lyric Video",
