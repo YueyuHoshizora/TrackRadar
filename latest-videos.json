@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:26:14.254+08:00",
+  "updatedAt": "2026-12-29T20:31:14.971+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -469,15 +469,15 @@
       "channelId": "UCvOVEpggU-7WXQ-K38eQGGQ",
       "channelTitle": "Moyamina",
       "latestVideo": {
-        "videoId": "d2z9dSEgZs4",
-        "title": "想主導這場舞？真可愛。《All eyes on me》｜暗黑探戈",
-        "url": "https://www.youtube.com/watch?v=d2z9dSEgZs4",
-        "thumbnail": "https://i.ytimg.com/vi/d2z9dSEgZs4/maxresdefault.jpg",
-        "durationSeconds": 240,
-        "publishedAt": "2026-12-24T00:00:37.000+08:00",
-        "fetchedAt": "2026-12-29T19:36:09.790+08:00",
+        "videoId": "ZVIwLVNBPzg",
+        "title": "Dark Cinematic Tango Collection | The Last Step, Don't Go & More | 26 Min Tango Songs | Moyamina",
+        "url": "https://www.youtube.com/watch?v=ZVIwLVNBPzg",
+        "thumbnail": "https://i.ytimg.com/vi_webp/ZVIwLVNBPzg/maxresdefault.webp",
+        "durationSeconds": 1577,
+        "publishedAt": "2026-11-19T19:00:11.000+08:00",
+        "fetchedAt": "2026-12-29T20:31:09.131+08:00",
         "genre": "拉丁 Latin",
-        "genreConfidence": 0.38
+        "genreConfidence": 0.96
       }
     },
     {
