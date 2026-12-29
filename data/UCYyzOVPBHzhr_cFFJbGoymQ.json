@@ -1,7 +1,7 @@
 {
   "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
   "channelTitle": "安餒An_Nei",
-  "lastUpdated": "2026-12-28T10:30:55.795+08:00",
+  "lastUpdated": "2026-12-29T11:00:58.261+08:00",
   "latestVideo": {
     "videoId": "Fr3gJP0TV-A",
     "title": "【華語流行搖滾 - 說好等我一年】不是距離，而是你已經不想等了 🎧 安餒 An_Nei",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.63
   },
   "allVideoIds": [
+    {
+      "videoId": "t54m5MpFvo4",
+      "title": "【華語抒情 - 你還記得我嗎？】最熟悉的親人，卻再也認不出我 🎧 安餒 An_Nei",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 1
+    },
     {
       "videoId": "Fr3gJP0TV-A",
       "title": "【華語流行搖滾 - 說好等我一年】不是距離，而是你已經不想等了 🎧 安餒 An_Nei",
