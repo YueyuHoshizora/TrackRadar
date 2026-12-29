@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:51:15.841+08:00",
+  "updatedAt": "2026-12-29T10:56:18.110+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -499,30 +499,30 @@
       "channelId": "UCO8HFoUmglawehAj2u8j7AA",
       "channelTitle": "玥小岑Yueh-tsen",
       "latestVideo": {
-        "videoId": "6OeMWeyz46c",
-        "title": "別再舊帳重提(玥小岑Yueh-tsen)",
-        "url": "https://www.youtube.com/watch?v=6OeMWeyz46c",
-        "thumbnail": "https://i.ytimg.com/vi/6OeMWeyz46c/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYAC_gmKAgwIABABGGUgTyhDMA8=&rs=AOn4CLBRztOxCCQaSsZ2FKl5_GYaIIATYA",
-        "durationSeconds": 69,
-        "publishedAt": "2026-12-21T20:00:16.000+08:00",
-        "fetchedAt": "2026-12-25T14:56:09.958+08:00",
+        "videoId": "1PbjJmSVtGE",
+        "title": "【完整版】別再舊帳重提(玥小岑Yueh-tsen)｜舊事不必再提舊人不必再記【Official Original Music】",
+        "url": "https://www.youtube.com/watch?v=1PbjJmSVtGE",
+        "thumbnail": "https://i.ytimg.com/vi_webp/1PbjJmSVtGE/maxresdefault.webp",
+        "durationSeconds": 227,
+        "publishedAt": "2026-12-21T19:30:14.000+08:00",
+        "fetchedAt": "2026-12-29T10:56:14.110+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.35
+        "genreConfidence": 0.65
       }
     },
     {
       "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
       "channelTitle": "橙雨",
       "latestVideo": {
-        "videoId": "LVYjXBrpaBY",
-        "title": "《天使與惡魔的對白》歌詞雙羽舞動完整版｜橙雨 chengyu",
-        "url": "https://www.youtube.com/watch?v=LVYjXBrpaBY",
-        "thumbnail": "https://i.ytimg.com/vi_webp/LVYjXBrpaBY/maxresdefault.webp",
-        "durationSeconds": 184,
-        "publishedAt": "2026-12-23T18:37:10.000+08:00",
-        "fetchedAt": "2026-12-23T18:40:36.589+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.62
+        "videoId": "lX2YsTkSbMU",
+        "title": "《서울의 비, 타이베이의 바람｜首爾的雨，台北的風》韓文歌曲｜歌詞完整版｜橙雨 chengyu",
+        "url": "https://www.youtube.com/watch?v=lX2YsTkSbMU",
+        "thumbnail": "https://i.ytimg.com/vi/lX2YsTkSbMU/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgSyhNMA8=&rs=AOn4CLBvoYMoYXfh3-_mFPSD_WaDRDGdXg",
+        "durationSeconds": 193,
+        "publishedAt": "2026-11-29T07:38:23.000+08:00",
+        "fetchedAt": "2026-12-29T10:56:14.110+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.45
       }
     },
     {
