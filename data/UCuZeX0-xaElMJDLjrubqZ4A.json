@@ -1,7 +1,7 @@
 {
   "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
   "channelTitle": "Mini筱琁&羊羊",
-  "lastUpdated": "2026-12-29T18:06:15.184+08:00",
+  "lastUpdated": "2026-12-29T18:11:13.914+08:00",
   "latestVideo": {
     "videoId": "LriF5aC5ReA",
     "title": "《神啊 我們如何變成熟》Mini筱琁&羊羊",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.56
   },
   "allVideoIds": [
+    {
+      "videoId": "5kmE-HGlWMY",
+      "title": "羅得&路得（副歌）｜Mini筱琁&羊羊",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.45
+    },
     {
       "videoId": "RgS2RBYgAUU",
       "title": "羅得&路得｜Mini筱琁&羊羊",
