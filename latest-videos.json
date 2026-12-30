@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:56:05.867+08:00",
+  "updatedAt": "2026-12-30T18:01:10.695+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -482,7 +482,7 @@
     },
     {
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
-      "channelTitle": "達絲琪 Dasuki",
+      "channelTitle": "Dasuki",
       "latestVideo": {
         "videoId": "EYT08Wtb7wU",
         "title": "《讓你久等了》這一次，我們一起回家 🐈‍⬛ 達絲琪【Official Music Video】｜《靈契》萬妖企業篇 片尾曲",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "AtvPrrZrzpg",
-        "title": "NOZEO – A New Year in Our Pockets (Official Audio)",
-        "url": "https://www.youtube.com/watch?v=AtvPrrZrzpg",
-        "thumbnail": "https://i.ytimg.com/vi/AtvPrrZrzpg/maxresdefault.jpg",
-        "durationSeconds": 163,
-        "publishedAt": "2026-12-28T00:00:12.000+08:00",
-        "fetchedAt": "2026-12-29T19:36:15.570+08:00",
+        "videoId": "rSLe2-Xfyyk",
+        "title": "コインランドリー午前二時",
+        "url": "https://www.youtube.com/watch?v=rSLe2-Xfyyk",
+        "thumbnail": "https://i.ytimg.com/vi/rSLe2-Xfyyk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGBkgSSh_MA8=&rs=AOn4CLDOmg5N39N8BdhgGNcF8aNDg6D0NA",
+        "durationSeconds": 150,
+        "publishedAt": "2026-12-30T18:00:32.000+08:00",
+        "fetchedAt": "2026-12-30T18:01:02.232+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.58
+        "genreConfidence": 0.44
       }
     },
     {
