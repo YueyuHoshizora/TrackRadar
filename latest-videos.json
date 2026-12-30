@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:21:03.221+08:00",
+  "updatedAt": "2026-12-30T20:26:01.317+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "q-2pJddj-Xk",
-        "title": "2027犯太歲的是哪幾個生肖？安太歲到底在安什麼，拜錯時間等於白拜｜台灣民俗故事",
-        "url": "https://www.youtube.com/watch?v=q-2pJddj-Xk",
-        "thumbnail": "https://i.ytimg.com/vi/q-2pJddj-Xk/maxresdefault.jpg",
-        "durationSeconds": 540,
-        "publishedAt": "2026-12-26T19:00:00.000+08:00",
-        "fetchedAt": "2026-12-28T20:10:59.649+08:00",
+        "videoId": "yezghsyEOi8",
+        "title": "鹿港「送肉粽」到底在送什麼？深夜封街、家家關門窗的原因｜台灣民俗故事",
+        "url": "https://www.youtube.com/watch?v=yezghsyEOi8",
+        "thumbnail": "https://i.ytimg.com/vi/yezghsyEOi8/maxresdefault.jpg",
+        "durationSeconds": 487,
+        "publishedAt": "2026-12-30T19:00:13.000+08:00",
+        "fetchedAt": "2026-12-30T20:25:46.520+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.88
+        "genreConfidence": 0.95
       }
     },
     {
@@ -484,14 +484,14 @@
       "channelId": "UCMnJRS4rX8Hc5c5zZETWOfw",
       "channelTitle": "達絲琪 Dasuki",
       "latestVideo": {
-        "videoId": "EYT08Wtb7wU",
-        "title": "《讓你久等了》這一次，我們一起回家 🐈‍⬛ 達絲琪【Official Music Video】｜《靈契》萬妖企業篇 片尾曲",
-        "url": "https://www.youtube.com/watch?v=EYT08Wtb7wU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/EYT08Wtb7wU/maxresdefault.webp",
-        "durationSeconds": 277,
-        "publishedAt": "2026-12-26T12:00:13.000+08:00",
-        "fetchedAt": "2026-12-30T15:25:57.645+08:00",
-        "genre": "動漫/ACG",
+        "videoId": "oe1g-ECTlsI",
+        "title": "《例外》我不想活成誰的期待，就算被世界當成例外 🎸 達絲琪｜英式搖滾 × 流行搖滾【Official Music Video】",
+        "url": "https://www.youtube.com/watch?v=oe1g-ECTlsI",
+        "thumbnail": "https://i.ytimg.com/vi/oe1g-ECTlsI/maxresdefault.jpg",
+        "durationSeconds": 261,
+        "publishedAt": "2026-12-30T19:00:33.000+08:00",
+        "fetchedAt": "2026-12-30T20:25:56.237+08:00",
+        "genre": "搖滾 Rock",
         "genreConfidence": 1
       }
     },
