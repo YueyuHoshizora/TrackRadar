@@ -1,19 +1,79 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-29T19:36:16.311+08:00",
+  "lastUpdated": "2026-12-30T18:01:06.462+08:00",
   "latestVideo": {
-    "videoId": "AtvPrrZrzpg",
-    "title": "NOZEO – A New Year in Our Pockets (Official Audio)",
-    "url": "https://www.youtube.com/watch?v=AtvPrrZrzpg",
-    "thumbnail": "https://i.ytimg.com/vi/AtvPrrZrzpg/maxresdefault.jpg",
-    "durationSeconds": 163,
-    "publishedAt": "2026-12-28T00:00:12.000+08:00",
-    "fetchedAt": "2026-12-29T19:36:15.570+08:00",
+    "videoId": "rSLe2-Xfyyk",
+    "title": "コインランドリー午前二時",
+    "url": "https://www.youtube.com/watch?v=rSLe2-Xfyyk",
+    "thumbnail": "https://i.ytimg.com/vi/rSLe2-Xfyyk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGBkgSSh_MA8=&rs=AOn4CLDOmg5N39N8BdhgGNcF8aNDg6D0NA",
+    "durationSeconds": 150,
+    "publishedAt": "2026-12-30T18:00:32.000+08:00",
+    "fetchedAt": "2026-12-30T18:01:02.232+08:00",
     "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.58
+    "genreConfidence": 0.44
   },
   "allVideoIds": [
+    {
+      "videoId": "rSLe2-Xfyyk",
+      "title": "コインランドリー午前二時",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.44
+    },
+    {
+      "videoId": "gjBy_DC7JFI",
+      "title": "画面越しの判決",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.71
+    },
+    {
+      "videoId": "XGiyzahXNd8",
+      "title": "星を縫う糸",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.56
+    },
+    {
+      "videoId": "p_YmAu0qNYk",
+      "title": "青色を食べる街",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.45
+    },
+    {
+      "videoId": "0FhRY_LBHHY",
+      "title": "月を預ける部屋",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
+    },
+    {
+      "videoId": "Hyy8V-0duIY",
+      "title": "夜明けの修理屋",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
+    },
+    {
+      "videoId": "bQnokpdVcZ4",
+      "title": "明け方の鍵",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.61
+    },
+    {
+      "videoId": "BOJDYh1VxnI",
+      "title": "逆さまの信号",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.74
+    },
+    {
+      "videoId": "OQtGonsxzlY",
+      "title": "濡れない切手",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.55
+    },
+    {
+      "videoId": "Q4wS-LV3-T8",
+      "title": "障子に二人",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.46
+    },
     {
       "videoId": "K-KHzRuzRKo",
       "title": "NOZEO | A New Year in Our Pockets — Debut Celebration #Shorts",
