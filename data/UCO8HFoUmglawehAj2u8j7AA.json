@@ -1,19 +1,25 @@
 {
   "channelId": "UCO8HFoUmglawehAj2u8j7AA",
   "channelTitle": "玥小岑Yueh-tsen",
-  "lastUpdated": "2026-12-29T19:36:11.191+08:00",
+  "lastUpdated": "2026-12-30T17:20:58.784+08:00",
   "latestVideo": {
-    "videoId": "VR0C1HTFM00",
-    "title": "【完整版】忘了怎麼懂事(玥小岑Yueh-tsen)｜欲哭無淚是我最後的明白【Official Original Music】",
-    "url": "https://www.youtube.com/watch?v=VR0C1HTFM00",
-    "thumbnail": "https://i.ytimg.com/vi/VR0C1HTFM00/maxresdefault.jpg",
-    "durationSeconds": 293,
-    "publishedAt": "2026-12-29T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:36:10.248+08:00",
+    "videoId": "uvUY-utfIW4",
+    "title": "忘了怎麼懂事(玥小岑Yueh-tsen)",
+    "url": "https://www.youtube.com/watch?v=uvUY-utfIW4",
+    "thumbnail": "https://i.ytimg.com/vi/uvUY-utfIW4/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHABYACgAqKAgwIABABGFEgSihlMA8=&rs=AOn4CLCCDWLih-KlBo14fICbUny2n7SHpQ",
+    "durationSeconds": 110,
+    "publishedAt": "2026-12-30T17:18:44.000+08:00",
+    "fetchedAt": "2026-12-30T17:20:57.396+08:00",
     "genre": "抒情/情歌 Ballad",
-    "genreConfidence": 0.91
+    "genreConfidence": 0.48
   },
   "allVideoIds": [
+    {
+      "videoId": "uvUY-utfIW4",
+      "title": "忘了怎麼懂事(玥小岑Yueh-tsen)",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.48
+    },
     {
       "videoId": "VR0C1HTFM00",
       "title": "【完整版】忘了怎麼懂事(玥小岑Yueh-tsen)｜欲哭無淚是我最後的明白【Official Original Music】",
