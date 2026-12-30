@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:26:01.317+08:00",
+  "updatedAt": "2026-12-30T20:31:04.118+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -199,15 +199,15 @@
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
       "channelTitle": "Aria艾莉亞",
       "latestVideo": {
-        "videoId": "KEsbISgeHhI",
-        "title": "《閣拚一擺》台語勵志搖滾｜獻給為生活流汗、還沒放棄夢想的你｜Aria艾莉亞 Official MV",
-        "url": "https://www.youtube.com/watch?v=KEsbISgeHhI",
-        "thumbnail": "https://i.ytimg.com/vi/KEsbISgeHhI/maxresdefault.jpg",
-        "durationSeconds": 197,
-        "publishedAt": "2026-12-28T19:30:25.000+08:00",
-        "fetchedAt": "2026-12-29T21:20:59.372+08:00",
-        "genre": "搖滾 Rock",
-        "genreConfidence": 1
+        "videoId": "MWxFDaJpc9Y",
+        "title": "《有點羊》2027羊年新歌｜給不想只聽傳統過年歌的你｜Aria艾莉亞 Official MV",
+        "url": "https://www.youtube.com/watch?v=MWxFDaJpc9Y",
+        "thumbnail": "https://i.ytimg.com/vi/MWxFDaJpc9Y/maxresdefault.jpg",
+        "durationSeconds": 155,
+        "publishedAt": "2026-12-30T20:30:30.000+08:00",
+        "fetchedAt": "2026-12-30T20:30:48.497+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.58
       }
     },
     {
