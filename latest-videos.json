@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:11:04.638+08:00",
+  "updatedAt": "2026-12-30T16:16:03.871+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "rJQA5G1q1FA",
-        "title": "台語大帝國｜Asher 凜《出海的人》｜唱出討海人心聲的台語饒舌｜他盼滿載而歸，她只盼他平安回家｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=rJQA5G1q1FA",
-        "thumbnail": "https://i.ytimg.com/vi_webp/rJQA5G1q1FA/maxresdefault.webp",
-        "durationSeconds": 278,
-        "publishedAt": "2026-12-30T11:15:33.000+08:00",
-        "fetchedAt": "2026-12-30T11:15:45.588+08:00",
-        "genre": "嘻哈/饒舌 Hip-Hop/Rap",
-        "genreConfidence": 1
+        "videoId": "2b7YxyD0LM8",
+        "title": "台語大帝國｜李多娜《一條歌唱兩冬》｜2027台語跨年歌曲｜2027跨年倒數，陪你從今年唱到明年！｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=2b7YxyD0LM8",
+        "thumbnail": "https://i.ytimg.com/vi_webp/2b7YxyD0LM8/maxresdefault.webp",
+        "durationSeconds": 286,
+        "publishedAt": "2026-12-30T16:15:03.000+08:00",
+        "fetchedAt": "2026-12-30T16:15:46.760+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.54
       }
     },
     {
