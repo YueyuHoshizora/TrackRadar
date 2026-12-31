@@ -1,7 +1,7 @@
 {
   "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
   "channelTitle": "空音 Ѕкуℓιηє",
-  "lastUpdated": "2026-12-31T13:45:58.516+08:00",
+  "lastUpdated": "2027-01-01T00:06:01.803+08:00",
   "latestVideo": {
     "videoId": "AR_9rBqV1Bw",
     "title": "空音 x 橙雨「飛行模式」Official Music Video",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.4
   },
   "allVideoIds": [
+    {
+      "videoId": "QVcZUjNZRS4",
+      "title": "空音 x 橙雨 x 紫羅蘭「愚者舞台之光」Official Music Video",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.41
+    },
     {
       "videoId": "AR_9rBqV1Bw",
       "title": "空音 x 橙雨「飛行模式」Official Music Video",
