@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:51:00.742+08:00",
+  "updatedAt": "2026-12-31T13:56:01.445+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -197,7 +197,7 @@
     },
     {
       "channelId": "UCvRzuPyI5vaNDaHlRXXVRLg",
-      "channelTitle": "Aria艾莉亞",
+      "channelTitle": "Aria",
       "latestVideo": {
         "videoId": "MWxFDaJpc9Y",
         "title": "《有點羊》2027羊年新歌｜給不想只聽傳統過年歌的你｜Aria艾莉亞 Official MV",
@@ -289,15 +289,15 @@
       "channelId": "UCKfPZtgGAXxnPoWzhopNRmA",
       "channelTitle": "Breathe And Be",
       "latestVideo": {
-        "videoId": "pCIOIjPX5sw",
-        "title": "《學不會忘》「忘」寫著寫著，就變成了「想」｜動態歌詞 Lyric Video",
-        "url": "https://www.youtube.com/watch?v=pCIOIjPX5sw",
-        "thumbnail": "https://i.ytimg.com/vi/pCIOIjPX5sw/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGH8gQCgrMA8=&rs=AOn4CLB_7pvs2HuIz9x0zlWbLNg7U72o0Q",
-        "durationSeconds": 247,
-        "publishedAt": "2026-12-24T22:20:33.000+08:00",
-        "fetchedAt": "2026-12-24T22:25:31.145+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.71
+        "videoId": "eUyUFQbNIyw",
+        "title": "《一次又一次》也不過是世界末日，就陪你瘋一場吧｜MV｜Rynn",
+        "url": "https://www.youtube.com/watch?v=eUyUFQbNIyw",
+        "thumbnail": "https://i.ytimg.com/vi_webp/eUyUFQbNIyw/maxresdefault.webp",
+        "durationSeconds": 227,
+        "publishedAt": "2026-12-31T13:51:20.000+08:00",
+        "fetchedAt": "2026-12-31T13:55:47.848+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.25
       }
     },
     {
