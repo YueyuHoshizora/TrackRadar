@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:40:59.902+08:00",
+  "updatedAt": "2026-12-31T13:46:01.365+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "mNsFydX9uqM",
-        "title": "空音「如果已沒有如果」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=mNsFydX9uqM",
-        "thumbnail": "https://i.ytimg.com/vi/mNsFydX9uqM/maxresdefault.jpg",
-        "durationSeconds": 273,
-        "publishedAt": "2026-12-30T13:46:20.000+08:00",
-        "fetchedAt": "2026-12-30T13:50:58.338+08:00",
+        "videoId": "AR_9rBqV1Bw",
+        "title": "空音 x 橙雨「飛行模式」Official Music Video",
+        "url": "https://www.youtube.com/watch?v=AR_9rBqV1Bw",
+        "thumbnail": "https://i.ytimg.com/vi/AR_9rBqV1Bw/maxresdefault.jpg",
+        "durationSeconds": 209,
+        "publishedAt": "2026-12-31T13:45:37.000+08:00",
+        "fetchedAt": "2026-12-31T13:45:57.240+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.53
+        "genreConfidence": 0.4
       }
     },
     {
