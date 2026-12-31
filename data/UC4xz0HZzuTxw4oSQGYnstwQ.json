@@ -1,19 +1,25 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-30T18:01:06.462+08:00",
+  "lastUpdated": "2026-12-31T12:01:00.162+08:00",
   "latestVideo": {
-    "videoId": "rSLe2-Xfyyk",
-    "title": "コインランドリー午前二時",
-    "url": "https://www.youtube.com/watch?v=rSLe2-Xfyyk",
-    "thumbnail": "https://i.ytimg.com/vi/rSLe2-Xfyyk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGBkgSSh_MA8=&rs=AOn4CLDOmg5N39N8BdhgGNcF8aNDg6D0NA",
-    "durationSeconds": 150,
-    "publishedAt": "2026-12-30T18:00:32.000+08:00",
-    "fetchedAt": "2026-12-30T18:01:02.232+08:00",
+    "videoId": "OUHJxXHLeGI",
+    "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
+    "url": "https://www.youtube.com/watch?v=OUHJxXHLeGI",
+    "thumbnail": "https://i.ytimg.com/vi/OUHJxXHLeGI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgZShlMA8=&rs=AOn4CLCVXoxJ8ME9nt99iZG7azKx62nbJg",
+    "durationSeconds": 170,
+    "publishedAt": "2026-12-31T12:00:16.000+08:00",
+    "fetchedAt": "2026-12-31T12:00:58.779+08:00",
     "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.44
+    "genreConfidence": 0.86
   },
   "allVideoIds": [
+    {
+      "videoId": "OUHJxXHLeGI",
+      "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.86
+    },
     {
       "videoId": "rSLe2-Xfyyk",
       "title": "コインランドリー午前二時",
