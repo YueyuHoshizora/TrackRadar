@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:30:59.434+08:00",
+  "updatedAt": "2026-12-31T12:36:02.005+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "2b7YxyD0LM8",
-        "title": "台語大帝國｜李多娜《一條歌唱兩冬》｜2027台語跨年歌曲｜2027跨年倒數，陪你從今年唱到明年！｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=2b7YxyD0LM8",
-        "thumbnail": "https://i.ytimg.com/vi_webp/2b7YxyD0LM8/maxresdefault.webp",
-        "durationSeconds": 286,
-        "publishedAt": "2026-12-30T16:15:03.000+08:00",
-        "fetchedAt": "2026-12-30T16:15:46.760+08:00",
+        "videoId": "VYDzBkbjVwQ",
+        "title": "台語大帝國｜Aurora 葵《你的明年有我無》｜跨年夜最想問你的那句話｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=VYDzBkbjVwQ",
+        "thumbnail": "https://i.ytimg.com/vi_webp/VYDzBkbjVwQ/maxresdefault.webp",
+        "durationSeconds": 224,
+        "publishedAt": "2026-12-31T12:35:24.000+08:00",
+        "fetchedAt": "2026-12-31T12:35:45.715+08:00",
         "genre": "流行 Pop",
-        "genreConfidence": 0.54
+        "genreConfidence": 0.36
       }
     },
     {
