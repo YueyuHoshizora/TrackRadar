@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:11:03.065+08:00",
+  "updatedAt": "2026-12-31T23:16:06.578+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -33,7 +33,7 @@
     },
     {
       "channelId": "UCdUiLDnjJc3fcH-0wT7CFpg",
-      "channelTitle": "COYA可夜",
+      "channelTitle": "COYA",
       "latestVideo": {
         "videoId": "2vPIco0k_QE",
         "title": "福德正神笑眉開，踏遍街頭送喜來 🧧 | 《福德正神》 | 可夜 | 新國風・喜慶民俗 | 土地公迎春・祈福納財 | 新春賀歲原創歌曲 | Official MV 神鬼誌EP3",
@@ -214,15 +214,15 @@
       "channelId": "UC_6oSQIqLYV6hJOmNOKqMYw",
       "channelTitle": "EIRYN",
       "latestVideo": {
-        "videoId": "yezghsyEOi8",
-        "title": "鹿港「送肉粽」到底在送什麼？深夜封街、家家關門窗的原因｜台灣民俗故事",
-        "url": "https://www.youtube.com/watch?v=yezghsyEOi8",
-        "thumbnail": "https://i.ytimg.com/vi/yezghsyEOi8/maxresdefault.jpg",
-        "durationSeconds": 487,
-        "publishedAt": "2026-12-30T19:00:13.000+08:00",
-        "fetchedAt": "2026-12-30T20:25:46.520+08:00",
+        "videoId": "q-2pJddj-Xk",
+        "title": "2027犯太歲的是誰？羊牛狗鼠注意｜台灣民俗故事",
+        "url": "https://www.youtube.com/watch?v=q-2pJddj-Xk",
+        "thumbnail": "https://i.ytimg.com/vi/q-2pJddj-Xk/maxresdefault.jpg",
+        "durationSeconds": 540,
+        "publishedAt": "2026-12-26T19:00:00.000+08:00",
+        "fetchedAt": "2026-12-31T23:15:50.045+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.95
+        "genreConfidence": 0.85
       }
     },
     {
