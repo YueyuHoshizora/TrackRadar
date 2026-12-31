@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:55:59.167+08:00",
+  "updatedAt": "2026-12-31T12:01:04.112+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -394,15 +394,15 @@
       "channelId": "UCtL7XFPgWzknUlW38ilBrQg",
       "channelTitle": "Xiaoloulou",
       "latestVideo": {
-        "videoId": "yubr-1wfLJY",
-        "title": "妳不在了，傘還是往妳那邊偏《傘猶偏》｜古風電子情歌｜霧月 Xiaoloulou【Official MV】",
-        "url": "https://www.youtube.com/watch?v=yubr-1wfLJY",
-        "thumbnail": "https://i.ytimg.com/vi/yubr-1wfLJY/maxresdefault.jpg?v=6b309c24",
-        "durationSeconds": 223,
-        "publishedAt": "2026-12-28T12:00:08.000+08:00",
-        "fetchedAt": "2026-12-31T01:25:53.054+08:00",
-        "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.92
+        "videoId": "94fNdN2tl3Y",
+        "title": "《一身蘭香》那年妳靠過的肩，還留著花香｜雙女主原創情歌｜霧月 Xiaoloulou【Official MV】",
+        "url": "https://www.youtube.com/watch?v=94fNdN2tl3Y",
+        "thumbnail": "https://i.ytimg.com/vi/94fNdN2tl3Y/maxresdefault.jpg",
+        "durationSeconds": 260,
+        "publishedAt": "2026-12-31T12:00:12.000+08:00",
+        "fetchedAt": "2026-12-31T12:00:53.655+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.84
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "rSLe2-Xfyyk",
-        "title": "コインランドリー午前二時",
-        "url": "https://www.youtube.com/watch?v=rSLe2-Xfyyk",
-        "thumbnail": "https://i.ytimg.com/vi/rSLe2-Xfyyk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGBkgSSh_MA8=&rs=AOn4CLDOmg5N39N8BdhgGNcF8aNDg6D0NA",
-        "durationSeconds": 150,
-        "publishedAt": "2026-12-30T18:00:32.000+08:00",
-        "fetchedAt": "2026-12-30T18:01:02.232+08:00",
+        "videoId": "OUHJxXHLeGI",
+        "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
+        "url": "https://www.youtube.com/watch?v=OUHJxXHLeGI",
+        "thumbnail": "https://i.ytimg.com/vi/OUHJxXHLeGI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgZShlMA8=&rs=AOn4CLCVXoxJ8ME9nt99iZG7azKx62nbJg",
+        "durationSeconds": 170,
+        "publishedAt": "2026-12-31T12:00:16.000+08:00",
+        "fetchedAt": "2026-12-31T12:00:58.779+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.44
+        "genreConfidence": 0.86
       }
     },
     {
