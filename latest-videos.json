@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:31:02.979+08:00",
+  "updatedAt": "2026-12-31T15:36:03.516+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -544,15 +544,15 @@
       "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
       "channelTitle": "Mini筱琁&羊羊",
       "latestVideo": {
-        "videoId": "RgS2RBYgAUU",
-        "title": "羅得&路得｜Mini筱琁&羊羊",
-        "url": "https://www.youtube.com/watch?v=RgS2RBYgAUU",
-        "thumbnail": "https://i.ytimg.com/vi/RgS2RBYgAUU/maxresdefault.jpg",
-        "durationSeconds": 222,
-        "publishedAt": "2026-12-29T18:05:45.000+08:00",
-        "fetchedAt": "2026-12-29T19:36:12.670+08:00",
+        "videoId": "ah1vu_rJAy8",
+        "title": "不一樣的祝福｜Mini筱琁&羊羊",
+        "url": "https://www.youtube.com/watch?v=ah1vu_rJAy8",
+        "thumbnail": "https://i.ytimg.com/vi/ah1vu_rJAy8/maxresdefault.jpg",
+        "durationSeconds": 292,
+        "publishedAt": "2026-12-31T15:32:01.000+08:00",
+        "fetchedAt": "2026-12-31T15:35:58.350+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.76
+        "genreConfidence": 0.83
       }
     },
     {
