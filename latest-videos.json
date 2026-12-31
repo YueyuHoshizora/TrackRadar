@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:55:57.095+08:00",
+  "updatedAt": "2026-12-31T11:01:01.712+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -110,15 +110,15 @@
       "channelId": "UCTrgJME6bNivRn8-rERa9Ww",
       "channelTitle": "Zoe. G",
       "latestVideo": {
-        "videoId": "VKD3zZfr9ng",
-        "title": "我再也不敢越界，半步都不敢往前｜《越界》- Zoe. G - 我是ZOE｜守在朋友的邊緣｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
-        "url": "https://www.youtube.com/watch?v=VKD3zZfr9ng",
-        "thumbnail": "https://i.ytimg.com/vi/VKD3zZfr9ng/maxresdefault.jpg",
-        "durationSeconds": 179,
-        "publishedAt": "2026-12-26T11:00:39.000+08:00",
-        "fetchedAt": "2026-12-28T05:55:57.201+08:00",
+        "videoId": "HPGwsmmc888",
+        "title": "一敗塗地，卻又滿心歡喜｜《抗體 Antibody》- Zoe. G - 我是ZOE｜越清醒越沉溺的歌｜官方MV【Official Music Video】｜Zoe.G 中文原創單曲",
+        "url": "https://www.youtube.com/watch?v=HPGwsmmc888",
+        "thumbnail": "https://i.ytimg.com/vi/HPGwsmmc888/maxresdefault.jpg",
+        "durationSeconds": 240,
+        "publishedAt": "2026-12-31T11:00:39.000+08:00",
+        "fetchedAt": "2026-12-31T11:00:45.651+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.4
+        "genreConfidence": 0.42
       }
     },
     {
