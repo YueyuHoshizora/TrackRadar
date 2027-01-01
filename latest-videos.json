@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:25:33.386+08:00",
+  "updatedAt": "2027-01-01T23:30:37.630+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "OUHJxXHLeGI",
-        "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
-        "url": "https://www.youtube.com/watch?v=OUHJxXHLeGI",
-        "thumbnail": "https://i.ytimg.com/vi/OUHJxXHLeGI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACgAqKAgwIABABGGUgZShlMA8=&rs=AOn4CLCVXoxJ8ME9nt99iZG7azKx62nbJg",
-        "durationSeconds": 170,
-        "publishedAt": "2026-12-31T12:00:16.000+08:00",
-        "fetchedAt": "2026-12-31T12:00:58.779+08:00",
+        "videoId": "0FhRY_LBHHY",
+        "title": "月を預ける部屋",
+        "url": "https://www.youtube.com/watch?v=0FhRY_LBHHY",
+        "thumbnail": "https://i.ytimg.com/vi/0FhRY_LBHHY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGF0gOihyMA8=&rs=AOn4CLBv4KqR54sYiZYpUmwP9oSMRRYWvw",
+        "durationSeconds": 164,
+        "publishedAt": "2026-12-30T18:00:17.000+08:00",
+        "fetchedAt": "2027-01-01T23:30:33.870+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.86
+        "genreConfidence": 0.49
       }
     },
     {
