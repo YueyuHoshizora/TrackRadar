@@ -1,7 +1,7 @@
 {
   "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
   "channelTitle": "予安YUAN",
-  "lastUpdated": "2026-12-29T21:21:01.260+08:00",
+  "lastUpdated": "2027-01-01T11:00:49.165+08:00",
   "latestVideo": {
     "videoId": "7JFDBrhfMXY",
     "title": "《陪你到明年》｜明年你還會陪我嗎？🎆這首歌唱給想陪一輩子的人｜2027跨年必聽抒情歌｜予安YUAN",
@@ -14,6 +14,12 @@
     "genreConfidence": 1
   },
   "allVideoIds": [
+    {
+      "videoId": "Ej6or7PbrGI",
+      "title": "《有你在身邊》｜下班有人等你回家，是什麼感覺？｜予安YUAN",
+      "genre": "抒情/情歌 Ballad",
+      "genreConfidence": 0.78
+    },
     {
       "videoId": "7JFDBrhfMXY",
       "title": "《陪你到明年》｜明年你還會陪我嗎？🎆這首歌唱給想陪一輩子的人｜2027跨年必聽抒情歌｜予安YUAN",
