@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:55:35.369+08:00",
+  "updatedAt": "2027-01-02T03:00:38.636+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -18,7 +18,7 @@
     },
     {
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
-      "channelTitle": "安餒An_Nei",
+      "channelTitle": "An Nei",
       "latestVideo": {
         "videoId": "YGdF-kUz0_o",
         "title": "【中國風 - 姑娘莫要笑】公子與姑娘的浪漫相遇 🎧 安餒 An_Nei",
@@ -364,15 +364,15 @@
       "channelId": "UCdgoj5KsyZVDQt0Z1_ONz-g",
       "channelTitle": "迷路的宇宙人",
       "latestVideo": {
-        "videoId": "5EIXC68e2ZU",
-        "title": "大灰狼說：那你為什麼像我的咩咩？｜迷宇 Lost Alien《咩啦咩啦》Official Video",
-        "url": "https://www.youtube.com/watch?v=5EIXC68e2ZU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/5EIXC68e2ZU/maxresdefault.webp",
-        "durationSeconds": 200,
-        "publishedAt": "2026-12-31T17:49:46.000+08:00",
-        "fetchedAt": "2027-01-01T14:40:14.890+08:00",
-        "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.36
+        "videoId": "82QgWZVN3dQ",
+        "title": "你說愛就像迷宮，我卻學會安靜地錯過｜迷宇 Lost Alien《線索》Official Video",
+        "url": "https://www.youtube.com/watch?v=82QgWZVN3dQ",
+        "thumbnail": "https://i.ytimg.com/vi/82QgWZVN3dQ/maxresdefault.jpg",
+        "durationSeconds": 209,
+        "publishedAt": "2026-09-09T16:01:23.000+08:00",
+        "fetchedAt": "2027-01-02T03:00:23.567+08:00",
+        "genre": "抒情/情歌 Ballad",
+        "genreConfidence": 0.57
       }
     },
     {
