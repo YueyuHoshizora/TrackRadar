@@ -1,7 +1,7 @@
 {
   "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
   "channelTitle": "MaiSequence Music",
-  "lastUpdated": "2026-12-31T12:01:00.162+08:00",
+  "lastUpdated": "2027-01-01T20:05:29.518+08:00",
   "latestVideo": {
     "videoId": "OUHJxXHLeGI",
     "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.86
   },
   "allVideoIds": [
+    {
+      "videoId": "bEBmpWA5mz4",
+      "title": "When They Hear You Coming Home 🐾 #Shorts",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.72
+    },
     {
       "videoId": "OUHJxXHLeGI",
       "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
