@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:50:27.984+08:00",
+  "updatedAt": "2027-01-01T16:55:26.934+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -50,15 +50,15 @@
       "channelId": "UCMdsgcXZrPl5axnKrH1UsYQ",
       "channelTitle": "修卡迪特AI_創作",
       "latestVideo": {
-        "videoId": "PPcwg_H7Pwk",
-        "title": "2027年-Happy New Year",
-        "url": "https://www.youtube.com/watch?v=PPcwg_H7Pwk",
-        "thumbnail": "https://i.ytimg.com/vi/PPcwg_H7Pwk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-HYAC8BCKAgwIABABGHIgUSg_MA8=&rs=AOn4CLBmskJzI9y8PDQLqQjuzieSBFqKZg",
-        "durationSeconds": 90,
-        "publishedAt": "2027-01-01T04:13:19.000+08:00",
-        "fetchedAt": "2027-01-01T04:15:42.354+08:00",
+        "videoId": "B5xIdBCFXdY",
+        "title": "A4URA 《Say it plain, say it now》｜ 4K AI Music Video ｜AI女團",
+        "url": "https://www.youtube.com/watch?v=B5xIdBCFXdY",
+        "thumbnail": "https://i.ytimg.com/vi_webp/B5xIdBCFXdY/maxresdefault.webp",
+        "durationSeconds": 199,
+        "publishedAt": "2027-01-01T16:54:11.000+08:00",
+        "fetchedAt": "2027-01-01T16:55:05.325+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.85
+        "genreConfidence": 0.39
       }
     },
     {
@@ -125,15 +125,15 @@
       "channelId": "UCSop8F751Q9bfYy-NAwPfiA",
       "channelTitle": "Lume vei 璃沫",
       "latestVideo": {
-        "videoId": "HZMO27XCqhM",
-        "title": "💔「笑我太過認真」對你而言｜我只是你遊戲中的NPC|你已經到了下一個關卡|留下我的心碎",
-        "url": "https://www.youtube.com/watch?v=HZMO27XCqhM",
-        "thumbnail": "https://i.ytimg.com/vi/HZMO27XCqhM/maxresdefault.jpg",
-        "durationSeconds": 295,
-        "publishedAt": "2026-12-04T20:56:37.000+08:00",
-        "fetchedAt": "2027-01-01T16:25:08.655+08:00",
+        "videoId": "Jm-W2cpjUsA",
+        "title": "💔你高興就好（純聽歌向・留言關閉）｜送不出去的在乎｜連自己都覺得好笑|孤單這種事|慢慢習慣就好了| #傷心歌曲#華語新歌",
+        "url": "https://www.youtube.com/watch?v=Jm-W2cpjUsA",
+        "thumbnail": "https://i.ytimg.com/vi_webp/Jm-W2cpjUsA/maxresdefault.webp",
+        "durationSeconds": 259,
+        "publishedAt": "2026-12-22T16:57:12.000+08:00",
+        "fetchedAt": "2027-01-01T16:55:08.840+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.62
+        "genreConfidence": 0.98
       }
     },
     {
@@ -604,15 +604,15 @@
       "channelId": "UC7LQM8FgB6lmC2W1-4ssaPg",
       "channelTitle": "夜霓裳",
       "latestVideo": {
-        "videoId": "3xKVGByNJUo",
-        "title": "【🌙夜霓裳 - 醉笑不歸】江湖夜話｜越是在乎越要笑著轉身，凡人總把死局演成瀟灑的遠行｜中華風R&B原創 【Official Lyric Video】",
-        "url": "https://www.youtube.com/watch?v=3xKVGByNJUo",
-        "thumbnail": "https://i.ytimg.com/vi/3xKVGByNJUo/maxresdefault.jpg",
-        "durationSeconds": 282,
-        "publishedAt": "2026-12-29T16:30:24.000+08:00",
-        "fetchedAt": "2026-12-29T19:36:18.282+08:00",
+        "videoId": "VZ3Ys3IT2Vc",
+        "title": "【🌙夜霓裳 - 沉水梅香】最難戒的從來不是誰，而是你留在呼吸裡的習慣｜中華風R&B原創 【Official Lyric Video】",
+        "url": "https://www.youtube.com/watch?v=VZ3Ys3IT2Vc",
+        "thumbnail": "https://i.ytimg.com/vi/VZ3Ys3IT2Vc/maxresdefault.jpg",
+        "durationSeconds": 248,
+        "publishedAt": "2027-01-01T16:30:03.000+08:00",
+        "fetchedAt": "2027-01-01T16:55:23.640+08:00",
         "genre": "古風/國風 Chinese Style",
-        "genreConfidence": 0.6
+        "genreConfidence": 0.51
       }
     }
   ]
