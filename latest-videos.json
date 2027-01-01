@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:05:37.698+08:00",
+  "updatedAt": "2027-01-02T03:10:35.626+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "OUHJxXHLeGI",
-        "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
-        "url": "https://www.youtube.com/watch?v=OUHJxXHLeGI",
-        "thumbnail": "https://i.ytimg.com/vi/OUHJxXHLeGI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACgAqKAgwIABABGHIgVyg-MA8=&rs=AOn4CLAvs3fQ0RTV7fsKgWcbYkpYL7MZhw",
-        "durationSeconds": 170,
-        "publishedAt": "2026-12-31T12:00:16.000+08:00",
-        "fetchedAt": "2027-01-02T00:25:29.362+08:00",
+        "videoId": "bQnokpdVcZ4",
+        "title": "明け方の鍵",
+        "url": "https://www.youtube.com/watch?v=bQnokpdVcZ4",
+        "thumbnail": "https://i.ytimg.com/vi/bQnokpdVcZ4/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGGUgWChLMA8=&rs=AOn4CLBS1pUtxUbmBuhHAYcybZm5umP7iw",
+        "durationSeconds": 156,
+        "publishedAt": "2026-12-30T18:00:15.000+08:00",
+        "fetchedAt": "2027-01-02T03:10:31.477+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.89
+        "genreConfidence": 0.56
       }
     },
     {
