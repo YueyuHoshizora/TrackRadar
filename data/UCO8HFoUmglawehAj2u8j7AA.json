@@ -1,7 +1,7 @@
 {
   "channelId": "UCO8HFoUmglawehAj2u8j7AA",
   "channelTitle": "玥小岑Yueh-tsen",
-  "lastUpdated": "2027-01-01T14:40:21.784+08:00",
+  "lastUpdated": "2027-01-01T16:45:22.888+08:00",
   "latestVideo": {
     "videoId": "uvUY-utfIW4",
     "title": "忘了怎麼懂事(玥小岑Yueh-tsen)",
@@ -14,6 +14,12 @@
     "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "AAmCAHbptbU",
+      "title": "元旦一飛沖天(岑大岳x玥小岑)",
+      "genre": "其他/無法判斷 Other",
+      "genreConfidence": 0.64
+    },
     {
       "videoId": "T5mc6Nmth04",
       "title": "祝大家新年快樂♥(玥小岑Yueh-tsen)",
