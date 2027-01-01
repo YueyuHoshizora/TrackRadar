@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:01:01.572+08:00",
+  "updatedAt": "2027-01-01T11:05:20.483+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -20,14 +20,14 @@
       "channelId": "UCYyzOVPBHzhr_cFFJbGoymQ",
       "channelTitle": "安餒An_Nei",
       "latestVideo": {
-        "videoId": "t54m5MpFvo4",
-        "title": "【華語抒情 - 你還記得我嗎？】最熟悉的親人，卻再也認不出我 🎧 安餒 An_Nei",
-        "url": "https://www.youtube.com/watch?v=t54m5MpFvo4",
-        "thumbnail": "https://i.ytimg.com/vi_webp/t54m5MpFvo4/maxresdefault.webp",
-        "durationSeconds": 207,
-        "publishedAt": "2026-12-29T11:00:34.000+08:00",
-        "fetchedAt": "2026-12-29T19:25:55.841+08:00",
-        "genre": "抒情/情歌 Ballad",
+        "videoId": "YGdF-kUz0_o",
+        "title": "【中國風 - 姑娘莫要笑】公子與姑娘的浪漫相遇 🎧 安餒 An_Nei",
+        "url": "https://www.youtube.com/watch?v=YGdF-kUz0_o",
+        "thumbnail": "https://i.ytimg.com/vi/YGdF-kUz0_o/maxresdefault.jpg",
+        "durationSeconds": 209,
+        "publishedAt": "2027-01-01T11:00:15.000+08:00",
+        "fetchedAt": "2027-01-01T11:05:05.454+08:00",
+        "genre": "古風/國風 Chinese Style",
         "genreConfidence": 1
       }
     },
@@ -229,15 +229,15 @@
       "channelId": "UCGvA9-Or9JZwmy8uyMvQ9Ew",
       "channelTitle": "予安YUAN",
       "latestVideo": {
-        "videoId": "7JFDBrhfMXY",
-        "title": "《陪你到明年》｜明年你還會陪我嗎？🎆這首歌唱給想陪一輩子的人｜2027跨年必聽抒情歌｜予安YUAN",
-        "url": "https://www.youtube.com/watch?v=7JFDBrhfMXY",
-        "thumbnail": "https://i.ytimg.com/vi/7JFDBrhfMXY/maxresdefault.jpg",
-        "durationSeconds": 194,
-        "publishedAt": "2026-12-29T11:00:22.000+08:00",
-        "fetchedAt": "2026-12-29T21:21:00.630+08:00",
+        "videoId": "Ej6or7PbrGI",
+        "title": "《有你在身邊》｜下班有人等你回家，是什麼感覺？｜予安YUAN",
+        "url": "https://www.youtube.com/watch?v=Ej6or7PbrGI",
+        "thumbnail": "https://i.ytimg.com/vi/Ej6or7PbrGI/maxresdefault.jpg",
+        "durationSeconds": 207,
+        "publishedAt": "2027-01-01T11:00:36.000+08:00",
+        "fetchedAt": "2027-01-01T11:05:09.810+08:00",
         "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 1
+        "genreConfidence": 0.77
       }
     },
     {
