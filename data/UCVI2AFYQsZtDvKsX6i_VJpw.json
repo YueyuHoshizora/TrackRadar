@@ -1,19 +1,25 @@
 {
   "channelId": "UCVI2AFYQsZtDvKsX6i_VJpw",
   "channelTitle": "橙雨",
-  "lastUpdated": "2027-01-02T11:05:19.623+08:00",
+  "lastUpdated": "2027-01-02T15:20:20.652+08:00",
   "latestVideo": {
-    "videoId": "Gj-s2xH8rj8",
-    "title": "【2027 跨年特別篇】本來只想跨個年，結果穿越了！？｜橙雨 Chengyu《跨年穿越中》｜單身女子宿舍",
-    "url": "https://www.youtube.com/watch?v=Gj-s2xH8rj8",
-    "thumbnail": "https://i.ytimg.com/vi/Gj-s2xH8rj8/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGGUgTihIMA8=&rs=AOn4CLATs-Do7LzYbz6TU1UQL_TPWAvl0w",
-    "durationSeconds": 218,
-    "publishedAt": "2026-12-31T18:20:47.000+08:00",
-    "fetchedAt": "2027-01-02T11:05:19.011+08:00",
-    "genre": "其他/無法判斷 Other",
-    "genreConfidence": 0.82
+    "videoId": "H87MTdV31Y0",
+    "title": "如果世界已經結束，我們還可以慶祝新年嗎？｜LUNARIA「世界のあとで、あけまして」空音 Sorane x橙雨 Chengyu",
+    "url": "https://www.youtube.com/watch?v=H87MTdV31Y0",
+    "thumbnail": "https://i.ytimg.com/vi_webp/H87MTdV31Y0/maxresdefault.webp",
+    "durationSeconds": 370,
+    "publishedAt": "2027-01-02T15:18:30.000+08:00",
+    "fetchedAt": "2027-01-02T15:20:19.820+08:00",
+    "genre": "Vocaloid",
+    "genreConfidence": 0.51
   },
   "allVideoIds": [
+    {
+      "videoId": "H87MTdV31Y0",
+      "title": "如果世界已經結束，我們還可以慶祝新年嗎？｜LUNARIA「世界のあとで、あけまして」空音 Sorane x橙雨 Chengyu",
+      "genre": "Vocaloid",
+      "genreConfidence": 0.51
+    },
     {
       "videoId": "m-Z_fuOV4ME",
       "title": "如果還能回到從前，你想做些什麼？｜橙雨 × 空音・前導預告",
