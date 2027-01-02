@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-03T00:20:37.422+08:00",
+  "updatedAt": "2027-01-03T00:25:35.853+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -544,15 +544,15 @@
       "channelId": "UCuZeX0-xaElMJDLjrubqZ4A",
       "channelTitle": "Mini筱琁&羊羊",
       "latestVideo": {
-        "videoId": "9KeDXjVc_DA",
-        "title": "生命的轉折｜Mini筱琁&羊羊",
-        "url": "https://www.youtube.com/watch?v=9KeDXjVc_DA",
-        "thumbnail": "https://i.ytimg.com/vi/9KeDXjVc_DA/maxresdefault.jpg",
-        "durationSeconds": 146,
-        "publishedAt": "2026-12-22T14:30:37.000+08:00",
-        "fetchedAt": "2027-01-03T00:05:32.794+08:00",
+        "videoId": "ah1vu_rJAy8",
+        "title": "不一樣的祝福｜Mini筱琁&羊羊",
+        "url": "https://www.youtube.com/watch?v=ah1vu_rJAy8",
+        "thumbnail": "https://i.ytimg.com/vi/ah1vu_rJAy8/maxresdefault.jpg",
+        "durationSeconds": 292,
+        "publishedAt": "2026-12-31T15:32:01.000+08:00",
+        "fetchedAt": "2027-01-03T00:25:30.618+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.85
+        "genreConfidence": 0.81
       }
     },
     {
@@ -574,15 +574,15 @@
       "channelId": "UC4xz0HZzuTxw4oSQGYnstwQ",
       "channelTitle": "MaiSequence Music",
       "latestVideo": {
-        "videoId": "rSLe2-Xfyyk",
-        "title": "コインランドリー午前二時",
-        "url": "https://www.youtube.com/watch?v=rSLe2-Xfyyk",
-        "thumbnail": "https://i.ytimg.com/vi/rSLe2-Xfyyk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGBkgSSh_MA8=&rs=AOn4CLDOmg5N39N8BdhgGNcF8aNDg6D0NA",
-        "durationSeconds": 150,
-        "publishedAt": "2026-12-30T18:00:32.000+08:00",
-        "fetchedAt": "2027-01-03T00:10:31.761+08:00",
+        "videoId": "OUHJxXHLeGI",
+        "title": "NOZEO｜2027 新年快樂！謝謝一路有你 #Shorts",
+        "url": "https://www.youtube.com/watch?v=OUHJxXHLeGI",
+        "thumbnail": "https://i.ytimg.com/vi/OUHJxXHLeGI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHOBYACgAqKAgwIABABGHIgVyg-MA8=&rs=AOn4CLAvs3fQ0RTV7fsKgWcbYkpYL7MZhw",
+        "durationSeconds": 170,
+        "publishedAt": "2026-12-31T12:00:16.000+08:00",
+        "fetchedAt": "2027-01-03T00:25:31.345+08:00",
         "genre": "其他/無法判斷 Other",
-        "genreConfidence": 0.42
+        "genreConfidence": 0.91
       }
     },
     {
