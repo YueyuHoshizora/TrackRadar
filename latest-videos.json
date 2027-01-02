@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T21:25:32.840+08:00",
+  "updatedAt": "2027-01-02T21:30:30.242+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -529,15 +529,15 @@
       "channelId": "UCTbgQbhGLJ-GFacytL9F1Ng",
       "channelTitle": "空音 Ѕкуℓιηє",
       "latestVideo": {
-        "videoId": "CyWmuMXH7TU",
-        "title": "空音 x 橙雨 x 紫羅蘭「剛好的溫柔」Official Music Video",
-        "url": "https://www.youtube.com/watch?v=CyWmuMXH7TU",
-        "thumbnail": "https://i.ytimg.com/vi_webp/CyWmuMXH7TU/maxresdefault.webp",
-        "durationSeconds": 228,
-        "publishedAt": "2027-01-02T16:23:17.000+08:00",
-        "fetchedAt": "2027-01-02T17:25:24.623+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.29
+        "videoId": "Svh-RHnaDyo",
+        "title": "立春：雪滴花 ｜空音｜第一個敢相信春風｜愛情粵語流行曲MV",
+        "url": "https://www.youtube.com/watch?v=Svh-RHnaDyo",
+        "thumbnail": "https://i.ytimg.com/vi/Svh-RHnaDyo/maxresdefault.jpg",
+        "durationSeconds": 235,
+        "publishedAt": "2027-01-02T21:27:46.000+08:00",
+        "fetchedAt": "2027-01-02T21:30:26.520+08:00",
+        "genre": "流行 Pop",
+        "genreConfidence": 0.65
       }
     },
     {
