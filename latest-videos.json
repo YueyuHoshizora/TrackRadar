@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:50:22.408+08:00",
+  "updatedAt": "2027-01-02T12:55:22.888+08:00",
   "channels": [
     {
       "channelId": "UC4sQ-mQ_AiZrNtSOEzqY7FA",
@@ -154,15 +154,15 @@
       "channelId": "UCTyJuFjiImTIMqzs-pIjgfw",
       "channelTitle": "筠芙得利",
       "latestVideo": {
-        "videoId": "ynJudk4HEGs",
-        "title": "台語大帝國｜俊豪《後擺是佗一擺》｜一首唱給後座那個人的台語情歌｜再也沒人嫌我騎太快，我卻越騎越慢｜筠芙得利【Official MV】",
-        "url": "https://www.youtube.com/watch?v=ynJudk4HEGs",
-        "thumbnail": "https://i.ytimg.com/vi/ynJudk4HEGs/maxresdefault.jpg",
-        "durationSeconds": 210,
-        "publishedAt": "2027-01-01T14:45:03.000+08:00",
-        "fetchedAt": "2027-01-01T14:45:08.400+08:00",
-        "genre": "抒情/情歌 Ballad",
-        "genreConfidence": 0.95
+        "videoId": "U5fdziCKb9M",
+        "title": "台語大帝國｜李多娜《歌攏煞矣》｜Despacito風格的台語拉丁舞曲！性感慵懶的夏日律動｜筠芙得利【Official MV】",
+        "url": "https://www.youtube.com/watch?v=U5fdziCKb9M",
+        "thumbnail": "https://i.ytimg.com/vi_webp/U5fdziCKb9M/maxresdefault.webp",
+        "durationSeconds": 275,
+        "publishedAt": "2027-01-02T12:50:45.000+08:00",
+        "fetchedAt": "2027-01-02T12:55:08.386+08:00",
+        "genre": "拉丁 Latin",
+        "genreConfidence": 1
       }
     },
     {
